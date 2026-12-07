@@ -50,7 +50,7 @@ Then open http://localhost:8000. Or open `index.html` directly in any browser. N
 | Ford Motor Company of Canada, Ltd. (modelled pilot) | An automotive and space R&D and manufacturing site with a workforce training and simulation facility and 19 synthetic competency models from `workforce-efile/`. Modelled, tier S; entity names are used for identification only and imply no relationship or endorsement (see the viewer footnote) | Built (tier S) |
 | Role views | Procurement, chief-of-staff and executive-objectives views (illustrative) | Built (preview) |
 | Alerts, what-if scenarios, record editing | | Planned (undated) |
-| Privacy-preserving contribution route | An optional way for organisations to contribute evidence without handing over raw records. Interface stub only; no method published | Planned (undated) |
+| Privacy-preserving contribution route | An optional way for organisations to contribute evidence without handing over raw records, using federated learning with poisoning defence, designed for pre- and post-quantum security in regulated systems. Interface stub only; no method published | R&D, TRL 4 to 5, in build |
 
 ## Naming a company
 
