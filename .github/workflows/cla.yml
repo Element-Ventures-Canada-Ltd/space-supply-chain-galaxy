@@ -1,6 +1,10 @@
 # CLA bot: each contributor signs CLA.md once by comment; signatures are stored on the
 # `cla-signatures` branch (leave that branch unprotected). Organizations that signed the
 # CCLA are added to the allowlist below.
+# `claude` is the GitHub login linked to commits made by Claude (Anthropic) agent
+# sessions that TLS-sys directs. TLS-sys is the contributor of that work. These
+# commits are SSH-signed and protect-main rejects unsigned commits, so an
+# unsigned commit spoofing this login cannot reach main.
 # Action pinned to the full commit SHA of release v2.6.1 (a moved tag would run with write access).
 name: CLA
 
@@ -28,6 +32,6 @@ jobs:
           path-to-signatures: signatures/cla.json
           path-to-document: https://github.com/${{ github.repository }}/blob/main/CLA.md
           branch: cla-signatures
-          allowlist: TLS-sys,dependabot[bot],github-actions[bot]
+          allowlist: TLS-sys,claude,dependabot[bot],github-actions[bot]
           lock-pullrequest-aftermerge: false
 
