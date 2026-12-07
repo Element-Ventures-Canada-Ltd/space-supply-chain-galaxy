@@ -17,9 +17,8 @@ copyright license, patent license, and moral-rights waiver (to the extent the
 Corporation can grant or procure it) set out in sections 2 to 4 of the
 Individual CLA (CLA.md), including EV's right to license Contributions under
 any terms, including proprietary and commercial terms. Section 12 of the
-Individual CLA (Rewards and Funded Work) applies to the Corporation and its
-Designated Contributors, with the Corporation assigning where a Funded
-Deliverable requires it.
+Individual CLA (No Compensation) applies to the Corporation and its Designated
+Contributors.
 
 ## 2. Designated Contributors
 

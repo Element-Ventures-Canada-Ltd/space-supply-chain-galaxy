@@ -20,9 +20,7 @@ any AI system, including a generative model or an autonomous or semi-autonomous
 agent, to produce, modify, or submit any part of a Contribution. "Responsible
 Person" means You: the natural person who reviews, approves, and answers for a
 Contribution. A Contribution made by or through an AI agent is made by the
-Responsible Person who authorized that agent. "Ledger Entry" means an entry
-recorded for accepted work under BOUNTIES.md. "Funded Deliverable" means a
-bounty issue that states, before it is claimed, that it is a Funded Deliverable.
+Responsible Person who authorized that agent.
 
 ## 2. Copyright License
 
@@ -131,36 +129,18 @@ version stay under that version.
    note that it was AI-assisted. Input that is not a Contribution is covered by
    FEEDBACK.md.
 
-## 12. Rewards and Funded Work
+## 12. No Compensation
 
-1. **No other compensation.** Contributions are made voluntarily. You receive no
-   payment, fee, or other consideration for a Contribution except a Ledger
-   Entry, and only for accepted work on a published bounty issue.
-2. **Express terms.** This Agreement and BOUNTIES.md, as in force when Your work
-   is accepted, are the only terms on which You may be rewarded. Nothing said
-   in an issue, comment, label, or message creates any other obligation to pay,
-   assign, or reward. If BOUNTIES.md and this Agreement conflict, this Agreement
-   governs.
-3. **Nature of a Ledger Entry.** A Ledger Entry is a fixed nominal amount for
-   accepted work. It is not wages, salary, or a fee for employment or services.
-   It is not equity, an option, a security, a token, a loan, or a share of
-   revenue or profit, and it gives You no interest in EV, its revenue, or its
-   assets. You are not making an investment, and You do not contribute in
-   expectation of profit from the efforts of others. A Ledger Entry carries no
-   interest, cannot be transferred, and is payable only as BOUNTIES.md section 4
-   provides.
-4. **Source of funds.** Whether an entry is paid from a financing, from funds
-   designated by a funder, or from revenue does not change the licences in this
-   Agreement or the ownership of any Contribution, and gives You no rights
-   against any funder or customer.
-5. **Delivery to funders and customers.** Under section 2, EV may deliver Your
+1. **Voluntary.** Contributions are made voluntarily. You receive no payment,
+   fee, or other consideration for a Contribution, and nothing said in an
+   issue, comment, label, or message creates any obligation to pay, assign, or
+   reward.
+2. **Source of funds.** Whether EV's work on the Project is financed from a
+   financing, from funds designated by a funder, or from revenue does not
+   change the licences in this Agreement or the ownership of any Contribution,
+   and gives You no rights against any funder or customer.
+3. **Delivery to funders and customers.** Under section 2, EV may deliver Your
    Contributions to any funder, customer, or government, and may grant it a
    perpetual, irrevocable, royalty-free licence to use, modify, and publish
-   them. You keep the copyright in Your Contributions, subject to item 6.
-6. **Funded Deliverables.** For a Funded Deliverable only, You assign to EV,
-   on acceptance, the copyright in the Contribution made for that issue. EV
-   grants You back a perpetual, worldwide, royalty-free, non-exclusive licence
-   to use, modify, and distribute that Contribution, and releases it under the
-   Project's licence. You will sign any document reasonably needed to confirm
-   the assignment. If an issue does not say it is a Funded Deliverable before
-   You claim it, no assignment applies.
+   them. You keep the copyright in Your Contributions, unless You and EV agree
+   in writing to an assignment of a named Contribution.
