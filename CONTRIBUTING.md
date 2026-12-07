@@ -4,7 +4,8 @@ Handling: Unclassified — public
 
 1. **Sign once.** On your first pull request the CLA bot asks you to post a one-line signing statement; that covers all your later contributions ([CLA.md](CLA.md)). If you contribute for an organization, it signs [CCLA.md](CCLA.md) first and its contributors are allowlisted.
 2. **Pick an issue.** Start with `good first issue`, or any open issue. Contributions are unpaid; there are no bounties. Comment to claim it before you start.
-3. **Open a pull request** from a branch. CI runs the validator and the data-handling guard; the CLA bot checks your signature.
+3. **Open a pull request** from a branch on your fork. CI runs the validator and the data-handling guard; the CLA bot checks your signature. A maintainer approves the first CI run of a first-time contributor.
+4. **Commit signing is optional.** Pull requests are squash-merged, and GitHub signs the resulting commit on `main`.
 
 ## Rules
 
