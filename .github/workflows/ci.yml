@@ -1,0 +1,10 @@
+name: ci
+on: [pull_request, push]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: git ls-files > changed_files.txt && python3 .github/scripts/data_handling_guard.py changed_files.txt
+      - run: python3 workforce-efile/validate_workforce_efile.py > /dev/null
+      - run: python3 workforce-efile/test_workforce_efile.py > /dev/null
