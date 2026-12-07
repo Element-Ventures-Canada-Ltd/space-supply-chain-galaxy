@@ -14,7 +14,7 @@ One HTML file. No server, no account, no outbound calls. Your own records stay i
 
 [Run it](#run-it) · [Contribute a record](#contributing) · [Correct a record](#naming-a-company) · [Status by layer](docs/status.md)
 
-Mapping of public sources. Not a platform, rating service, determination of ownership or control, source of export-controlled or technical data, or legal advice.
+Mapping of public sources. Not a platform, scoring service, determination of ownership or control, source of export-controlled or technical data, or legal advice.
 
 ## What you get
 
@@ -41,7 +41,7 @@ Real public names appear because the map records public facts with citations. A 
 
 ## What is not here, by design
 
-Ratings, scales and criteria, risk scores, prices, client material, technical data on how any part is designed, made or performs (see CONTRIBUTION-SCOPE.md), and any trade dataset whose licence does not allow redistribution.
+No risk scores, criteria, scales, prices, client material, technical data on how any part is designed, made or performs (see CONTRIBUTION-SCOPE.md), and any trade dataset whose licence does not allow redistribution. Build, Partner or Buy bands are graded readings, not determinations.
 
 ## Open and closed
 
@@ -66,7 +66,7 @@ See also [docs/crosswalk.md](docs/crosswalk.md) (mapping to FollowTheMoney, the 
 |---|---|---|
 | An organisation | Runs it on its own machine. May share public-source records or corrections. Keeps its own data local | A dated, graded public map to start from, with its own data on top. No server, account or outbound calls |
 | A contributor | A cited public-source record, a correction or code. Signs the CLA once. Contributions are unpaid; there are no bounties | Credit in the repository history. A map that others correct and extend. A shared record format |
-| Together | Evidence, dated and cited | One open, evidence-graded picture of the space supply chain, with a right of correction for every record. Mapping only: no ratings, criteria or prices |
+| Together | Evidence, dated and cited | One open, evidence-graded picture of the space supply chain, with a right of correction for every record. Mapping only: no risk scores, criteria or prices |
 
 ## Contributing
 
