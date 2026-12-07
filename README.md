@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/fb637256-1f28-4db2-84d6-43fee11042dc
-
 Handling: Unclassified — public
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/ev-mark-water-dark.svg"><img src="brand/ev-mark-water.svg" alt="Element Ventures mark" width="96" height="96"></picture></p>
@@ -15,6 +11,8 @@ One HTML file. No server, no account, no outbound calls. Your own records stay i
 **Status, 7 Dec 2026.** Viewer: Built (public preview). Scoring, alerts and agent-proposed records: Planned, undated. A seed map, not a census.
 
 [![The map opens on Canada: launch companies, suppliers and control jurisdictions as one graph. Click to watch the 4 min 35 s demo reel.](docs/media/reel-poster.png)](docs/media/v11-demo-reel.mp4)
+
+https://github.com/user-attachments/assets/fb637256-1f28-4db2-84d6-43fee11042dc
 
 *The map opens on Canada. Click the image to watch the demo reel (4 min 35 s, 11 MB, no audio; GitHub plays it in the file viewer).*
 
