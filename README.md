@@ -47,10 +47,10 @@ Then open http://localhost:8000. Or open `index.html` directly in any browser. N
 | Explorer loop | Sense, Make sense, Decide, Act, Learn are clickable. Sense opens the cluster picker; Make sense opens a node card; Decide shows the Build, Partner or Buy position on record; Act and Learn describe their Planned steps | Sense and Make sense Built; Decide In build; Act and Learn Planned |
 | Modelled capital ranges | Yearly capital ranges and FID, COD and launch milestones, placed by date on the Time lens. They are Element Ventures estimates (evidence tier S, speculative), not company statements and not forecasts of any firm's spending. The stated public capital need (about C$500M over 5 to 10 years, tier AS, to verify at source) is shown separately | Built (as at 6 Dec 2026) |
 | Guided walk | Opens on Canada, then the five workflows through Sense, Make sense, Decide, Act and Learn, then the Ford pilot and reference launchers (SpaceX, Blue Origin, ULA, Rocket Lab, Relativity: public facts only, each sourced and dated). Skip any time; free exploring stays open | Built |
-| Ford pilot (modelled facility) | An automotive and space R&D and manufacturing site with a workforce training and simulation facility and 19 synthetic competency models from `workforce-efile/`. Modelled, tier S, built around Ford; Ford has not agreed to or endorsed it and no relationship is implied | Built (tier S) |
+| Ford Motor Company of Canada, Ltd. (modelled pilot) | An automotive and space R&D and manufacturing site with a workforce training and simulation facility and 19 synthetic competency models from `workforce-efile/`. Modelled, tier S; entity names are used for identification only and imply no relationship or endorsement (see the viewer footnote) | Built (tier S) |
 | Role views | Procurement, chief-of-staff and executive-objectives views (illustrative) | Built (preview) |
 | Alerts, what-if scenarios, record editing | | Planned (undated) |
-| Privacy-preserving contribution route | An optional way for organisations to contribute evidence without handing over raw records. Interface stub only; no method published | Planned (undated) |
+| Privacy-preserving contribution route | An optional way for organisations to contribute evidence without handing over raw records, using federated learning with poisoning defence, designed for pre- and post-quantum security in regulated systems. Interface stub only; no method published | R&D, TRL 4 to 5, in build |
 
 ## Naming a company
 
