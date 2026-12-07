@@ -1,5 +1,7 @@
 Handling: Unclassified — public
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/ev-mark-water-dark.svg"><img src="brand/ev-mark-water.svg" alt="Element Ventures mark" width="96" height="96"></picture></p>
+
 # Space Supply Chain Second Brain (public preview)
 
 An open map and grammar for space and launch supply chains: who supplies what, and who owns and controls each supplier, with the evidence behind every record.
