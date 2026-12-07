@@ -83,10 +83,10 @@ Three pillars, mutually exclusive, together covering what a reader needs to deci
 > Limit: seed map, not a census; names are candidate stakeholders.
 > Open: [repository link]. Corrections welcome.
 
-## 6. Demo reel (v10)
+## 6. Demo reel (v11)
 
-- **Role:** the v10 reel is the one-minute proof for Runners and Readers. It follows the guided walk: Canada, the five workflows (Sense, Make sense, Decide, Act, Learn), then the Auto-Space Launch Pilot (modelled) and the reference launchers.
-- **Hosting:** the reel is hosted in this repository at `docs/media/v10-demo-reel.mp4` (12 MB, 4 min 35 s, 1600 by 900, no audio track). Do not link a private address from this repository.
+- **Role:** the v11 reel is the one-minute proof for Runners and Readers. It follows the guided walk: Canada, the five workflows (Sense, Make sense, Decide, Act, Learn), then the Auto-Space Launch Pilot (modelled) and the reference launchers.
+- **Hosting:** the reel is hosted in this repository at `docs/media/v11-demo-reel.mp4` (11 MB, 4 min 35 s, 1600 by 900, no audio track). Do not link a private address from this repository.
 - **Cut rules:** show only public-source records; keep the "modelled, tier S" label on screen for the pilot; end on the "not a census" line and the repository address.
 - **Status:** file added 7 Dec 2026. It still shows the earlier pilot name and a named host company in some frames; re-record or caption before external promotion.
 
