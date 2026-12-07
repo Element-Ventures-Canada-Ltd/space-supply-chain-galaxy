@@ -9,3 +9,5 @@ Trade context uses data from the Atlas of Economic Complexity, Growth Lab at Har
 TP-MLV-REF reference turbopump (data/reference/tp-mlv-ref/): company-neutral, notional parts list v0.2.2 and drawing set rev C (public draft, 11 Nov 2026), (c) 2026 Element Ventures (Canada) Ltd. Illustrative reference from public sources; not engineering data. Not reviewed by a qualified turbomachinery engineer.
 
 three.js r128 and OrbitControls (MIT, Copyright three.js authors) are inlined in data/reference/tp-mlv-ref/tp-mlv-ref-viewer.html; licence text in data/reference/tp-mlv-ref/LICENSE-three.txt.
+
+GLEIF Level 2 (ultimate parent) readings for ten entities: data from the Global Legal Entity Identifier Foundation, published under CC0 1.0. Read 7 Dec 2026 via api.gleif.org.

@@ -3,7 +3,8 @@
   "source": "Element Ventures registry, public-source records only",
   "selection": "organisations with a public https evidence link; public-tier fields only",
   "exported": "2026-12-06",
-  "note": "Presence in this list says nothing about any supply relationship, ownership or control."
+  "note": "Presence in this list says nothing about any supply relationship, ownership or control.",
+  "gleif": "10 ultimate-parent readings from GLEIF level-2 data (exact-name match, read 7 Dec 2026); legal address is not control; 321 entities have no record."
  },
  "entities": [
   {
@@ -74,7 +75,13 @@
    "as_of": "2026-11-16",
    "source": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
    "jurisdiction": null,
-   "ultimate_parent": null
+   "ultimate_parent": "(주) 엘지화학",
+   "lei": "984500A6A566BB511M79",
+   "parent_country": "KR",
+   "parent_grade": "reported",
+   "parent_source": "https://search.gleif.org/#/record/984500A6A566BB511M79",
+   "parent_as_of": "2026-12-07",
+   "gleif_record_updated": "2026-08-29"
   },
   {
    "id": "RG-0164",
@@ -874,7 +881,13 @@
    "as_of": "2026-11-25",
    "source": "https://www.usaspending.gov/award/CONT_AWD_INP17PX00225_1443_-NONE-_-NONE-",
    "jurisdiction": null,
-   "ultimate_parent": null
+   "ultimate_parent": "FERGUSON ENTERPRISES INC.",
+   "lei": "549300TPG2K2831LBC80",
+   "parent_country": "US",
+   "parent_grade": "reported",
+   "parent_source": "https://search.gleif.org/#/record/549300TPG2K2831LBC80",
+   "parent_as_of": "2026-12-07",
+   "gleif_record_updated": "2026-10-26"
   },
   {
    "id": "SA-0070",
@@ -1174,7 +1187,13 @@
    "as_of": "2026-11-25",
    "source": "https://www.usaspending.gov/award/CONT_AWD_W9128F22P0066_9700_-NONE-_-NONE-",
    "jurisdiction": null,
-   "ultimate_parent": null
+   "ultimate_parent": "Andritz AG",
+   "lei": "549300OKFWW4YJF17X67",
+   "parent_country": "AT",
+   "parent_grade": "reported",
+   "parent_source": "https://search.gleif.org/#/record/549300OKFWW4YJF17X67",
+   "parent_as_of": "2026-12-07",
+   "gleif_record_updated": "2025-12-16"
   },
   {
    "id": "SA-0100",
@@ -1524,7 +1543,13 @@
    "as_of": "2026-11-25",
    "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV21P0052_9700_-NONE-_-NONE-",
    "jurisdiction": null,
-   "ultimate_parent": null
+   "ultimate_parent": "R.D. OFFUTT COMPANY",
+   "lei": "549300TCYD9HHB431N61",
+   "parent_country": "US",
+   "parent_grade": "reported",
+   "parent_source": "https://search.gleif.org/#/record/549300TCYD9HHB431N61",
+   "parent_as_of": "2026-12-07",
+   "gleif_record_updated": "2026-05-05"
   },
   {
    "id": "SA-0135",
@@ -1764,7 +1789,13 @@
    "as_of": "2026-11-25",
    "source": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q22C0034_9700_-NONE-_-NONE-",
    "jurisdiction": null,
-   "ultimate_parent": null
+   "ultimate_parent": "RTX CORPORATION",
+   "lei": "549300DWDKLW4TJOZ102",
+   "parent_country": "US",
+   "parent_grade": "reported",
+   "parent_source": "https://search.gleif.org/#/record/549300DWDKLW4TJOZ102",
+   "parent_as_of": "2026-12-07",
+   "gleif_record_updated": "2025-12-08"
   },
   {
    "id": "SA-0159",
@@ -1934,7 +1965,13 @@
    "as_of": "2026-11-25",
    "source": "https://www.usaspending.gov/award/CONT_AWD_NNA10DA46C_8000_-NONE-_-NONE-",
    "jurisdiction": null,
-   "ultimate_parent": null
+   "ultimate_parent": "Vantor Parent Inc.",
+   "lei": "549300HTCU6FROHRCC85",
+   "parent_country": "US",
+   "parent_grade": "reported",
+   "parent_source": "https://search.gleif.org/#/record/549300HTCU6FROHRCC85",
+   "parent_as_of": "2026-12-07",
+   "gleif_record_updated": "2026-08-13"
   },
   {
    "id": "SA-0176",
@@ -3054,7 +3091,13 @@
    "as_of": "2026-11-25",
    "source": "https://www.usaspending.gov/award/CONT_AWD_N0002420C4201_9700_-NONE-_-NONE-",
    "jurisdiction": null,
-   "ultimate_parent": null
+   "ultimate_parent": "MTU Aero Engines AG",
+   "lei": "529900Z904XJTBNUJ876",
+   "parent_country": "DE",
+   "parent_grade": "reported",
+   "parent_source": "https://search.gleif.org/#/record/529900Z904XJTBNUJ876",
+   "parent_as_of": "2026-12-07",
+   "gleif_record_updated": "2026-08-18"
   },
   {
    "id": "SA-0288",
@@ -3334,7 +3377,13 @@
    "as_of": "2026-11-25",
    "source": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q20C0016_9700_-NONE-_-NONE-",
    "jurisdiction": null,
-   "ultimate_parent": null
+   "ultimate_parent": "LEIDOS HOLDINGS, INC.",
+   "lei": "5493006I78VIN6J1BQ95",
+   "parent_country": "US",
+   "parent_grade": "reported",
+   "parent_source": "https://search.gleif.org/#/record/5493006I78VIN6J1BQ95",
+   "parent_as_of": "2026-12-07",
+   "gleif_record_updated": "2026-01-12"
   },
   {
    "id": "SA-0316",
@@ -3864,7 +3913,13 @@
    "as_of": "2026-11-25",
    "source": "https://www.usaspending.gov/award/CONT_AWD_W912HQ15C0002_9700_-NONE-_-NONE-",
    "jurisdiction": null,
-   "ultimate_parent": null
+   "ultimate_parent": "L3HARRIS TECHNOLOGIES, INC.",
+   "lei": "894500NYJYF2702V0514",
+   "parent_country": "US",
+   "parent_grade": "reported",
+   "parent_source": "https://search.gleif.org/#/record/894500NYJYF2702V0514",
+   "parent_as_of": "2026-12-07",
+   "gleif_record_updated": "2026-01-13"
   },
   {
    "id": "SA-0369",
@@ -3904,7 +3959,13 @@
    "as_of": "2026-11-25",
    "source": "https://www.usaspending.gov/award/CONT_AWD_FA881416C0009_9700_-NONE-_-NONE-",
    "jurisdiction": null,
-   "ultimate_parent": null
+   "ultimate_parent": "NORTHROP GRUMMAN CORPORATION",
+   "lei": "549300KYOZYCZII5OX23",
+   "parent_country": "US",
+   "parent_grade": "reported",
+   "parent_source": "https://search.gleif.org/#/record/549300KYOZYCZII5OX23",
+   "parent_as_of": "2026-12-07",
+   "gleif_record_updated": "2026-09-09"
   },
   {
    "id": "SA-0373",
