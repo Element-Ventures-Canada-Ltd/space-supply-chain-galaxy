@@ -1,0 +1,146 @@
+# Handling: Unclassified — working
+#
+# resign-commits: fixes "Commits must have verified signatures" on pull
+# requests into main (ruleset `protect-main` requires signed commits).
+#
+# What it does, in order:
+# 1. Looks at every commit on the pull request. If all are Verified, it stops.
+# 2. Otherwise it squashes the pull request into ONE new commit that has the
+#    same tree as the current head (no file changes), is parented on the
+#    merge base, and is created through the GitHub API with a GitHub App
+#    token. GitHub signs API commits made by an App, so the new commit is
+#    Verified.
+# 3. It checks that the new commit really is Verified. Only then does it move
+#    the pull request branch to it. If not, the branch is left alone and the
+#    job fails.
+# 4. It comments on the pull request. Moving the branch is a new commit, so
+#    RED-zone pull requests need the owner to approve again (by design).
+#
+# Scope limits: same-repository branches only (never forks), and only pull
+# requests opened by the owner account below. Pull requests from anyone else
+# keep the manual path.
+#
+# Setup (owner, one time). Without it this workflow does nothing and says so:
+#   1. Create a GitHub App owned by the organization with repository
+#      permissions Contents: write and Pull requests: write. Install it on
+#      this repository only.
+#   2. Add repository variable RESIGN_APP_CLIENT_ID and repository secret
+#      RESIGN_APP_PRIVATE_KEY.
+#   3. Add the app's bot login (`<app-slug>[bot]`) to the CLA allowlist in
+#      cla.yml. The squash commit is authored by the app.
+#   An App token is required (not GITHUB_TOKEN, not a personal token): only
+#   App-made API commits are signed, and only a non-GITHUB_TOKEN push makes
+#   the checks run again on the new head.
+#
+# Security note: this runs on pull_request_target, so GitHub always uses the
+# copy of this file on main, never a copy edited inside a pull request. It
+# never checks out or runs pull request code. It reads commit metadata and
+# the tree id through the API only, and passes every value through
+# environment variables or API fields, never pasted into a shell. Actions are
+# pinned to full commit SHAs.
+
+name: resign-commits
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  group: resign-commits-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  resign:
+    # Same-repository branches opened by the owner account only.
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login == 'TLS-sys' &&
+      github.event.pull_request.draft != true
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check setup
+        id: cfg
+        env:
+          CLIENT_ID: ${{ vars.RESIGN_APP_CLIENT_ID }}
+          KEY_SET: ${{ secrets.RESIGN_APP_PRIVATE_KEY != '' }}
+        run: |
+          if [ -n "$CLIENT_ID" ] && [ "$KEY_SET" = "true" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::resign-commits is not set up (RESIGN_APP_CLIENT_ID / RESIGN_APP_PRIVATE_KEY missing). Skipping."
+          fi
+
+      - name: Create app token
+        if: steps.cfg.outputs.enabled == 'true'
+        id: app
+        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        with:
+          client-id: ${{ vars.RESIGN_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RESIGN_APP_PRIVATE_KEY }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - name: Squash and sign if any commit is unverified
+        if: steps.cfg.outputs.enabled == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          BRANCH: ${{ github.event.pull_request.head.ref }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+
+          unverified=$(gh api "repos/$REPO/pulls/$PR_NUMBER/commits" --paginate \
+            --jq '.[] | select(.commit.verification.verified != true) | .sha[0:7]')
+          if [ -z "$unverified" ]; then
+            echo "All commits are verified. Nothing to do."
+            exit 0
+          fi
+          echo "Unverified commits: $(printf '%s ' $unverified)"
+
+          # The branch must still be at the commit this run was started for.
+          current=$(gh api "repos/$REPO/git/ref/heads/$BRANCH" --jq .object.sha)
+          if [ "$current" != "$HEAD_SHA" ]; then
+            echo "::warning::Branch moved since this run started. A newer run will handle it."
+            exit 0
+          fi
+
+          merge_base=$(gh api "repos/$REPO/compare/$BASE_SHA...$HEAD_SHA" --jq .merge_base_commit.sha)
+          tree=$(gh api "repos/$REPO/git/commits/$HEAD_SHA" --jq .tree.sha)
+          title=$(gh api "repos/$REPO/pulls/$PR_NUMBER" --jq .title)
+          count=$(gh api "repos/$REPO/pulls/$PR_NUMBER/commits" --paginate --jq '.[].sha' | wc -l)
+          squashed=$(gh api "repos/$REPO/pulls/$PR_NUMBER/commits" --paginate --jq '.[] | "- \(.sha[0:7]) \(.commit.message | split("\n")[0])"')
+          coauthors=$(gh api "repos/$REPO/pulls/$PR_NUMBER/commits" --paginate \
+            --jq '.[] | "Co-authored-by: \(.commit.author.name) <\(.commit.author.email)>"' | sort -u)
+
+          msg=$(printf '%s\n\nSquashed %s commits into one signed commit (same tree, no file changes) by resign-commits:\n%s\n\n%s\n' \
+            "$title" "$count" "$squashed" "$coauthors")
+
+          new=$(gh api "repos/$REPO/git/commits" \
+            -f message="$msg" -f tree="$tree" -f "parents[]=$merge_base" --jq .sha)
+
+          verified=$(gh api "repos/$REPO/git/commits/$new" --jq .verification.verified)
+          if [ "$verified" != "true" ]; then
+            echo "::error::New commit $new is not Verified. Branch left unchanged."
+            exit 1
+          fi
+
+          # Same tree, different history: confirm before moving the branch.
+          new_tree=$(gh api "repos/$REPO/git/commits/$new" --jq .tree.sha)
+          [ "$new_tree" = "$tree" ] || { echo "::error::Tree mismatch. Branch left unchanged."; exit 1; }
+
+          current=$(gh api "repos/$REPO/git/ref/heads/$BRANCH" --jq .object.sha)
+          [ "$current" = "$HEAD_SHA" ] || { echo "::warning::Branch moved. Not updating."; exit 0; }
+
+          gh api -X PATCH "repos/$REPO/git/refs/heads/$BRANCH" -f sha="$new" -F force=true
+
+          gh pr comment "$PR_NUMBER" --repo "$REPO" --body \
+            "resign-commits: $count commits had unverified signatures. Replaced them with one Verified commit ${new:0:7} (identical tree). Previous head: ${HEAD_SHA:0:7}. A RED-zone pull request needs owner approval again."
