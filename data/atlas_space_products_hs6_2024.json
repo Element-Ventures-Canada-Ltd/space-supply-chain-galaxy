@@ -1,0 +1,1496 @@
+{
+ "meta": {
+  "source": "Growth Lab at Harvard University, The Atlas of Economic Complexity",
+  "licence": "CC0 1.0 (Harvard Dataverse doi:10.7910/DVN/T4CHWJ, files hs92_country_product_year_6 and hs92_product_year_6)",
+  "hs_revision": "HS 1992, 6-digit",
+  "year": 2024,
+  "retrieved": "2026-12-07",
+  "note": "Derived selection of space-relevant products: top 6 exporters each, as reported in the Atlas. Product names are short plain-English labels written by Element Ventures. Families are Element Ventures groupings, tier S. Mapping only, not a determination."
+ },
+ "families": {
+  "Turbomachinery": [
+   {
+    "code": "841191",
+    "name": "Parts of turbojets and turbopropellers",
+    "world_exports_usd": 57974903983,
+    "top": [
+     {
+      "iso3": "GBR",
+      "usd": 14641621228,
+      "share": 0.2526
+     },
+     {
+      "iso3": "FRA",
+      "usd": 9037255449,
+      "share": 0.1559
+     },
+     {
+      "iso3": "SGP",
+      "usd": 6251105878,
+      "share": 0.1078
+     },
+     {
+      "iso3": "JPN",
+      "usd": 2950316606,
+      "share": 0.0509
+     },
+     {
+      "iso3": "USA",
+      "usd": 2643054340,
+      "share": 0.0456
+     },
+     {
+      "iso3": "POL",
+      "usd": 2617529416,
+      "share": 0.0451
+     }
+    ],
+    "canada": {
+     "rank": 7,
+     "usd": 2419005351,
+     "share": 0.0417
+    }
+   },
+   {
+    "code": "841199",
+    "name": "Parts of gas turbines",
+    "world_exports_usd": 25026475503,
+    "top": [
+     {
+      "iso3": "USA",
+      "usd": 6268152952,
+      "share": 0.2505
+     },
+     {
+      "iso3": "DEU",
+      "usd": 2595186648,
+      "share": 0.1037
+     },
+     {
+      "iso3": "ITA",
+      "usd": 2387955471,
+      "share": 0.0954
+     },
+     {
+      "iso3": "MEX",
+      "usd": 1482390461,
+      "share": 0.0592
+     },
+     {
+      "iso3": "GBR",
+      "usd": 1405917288,
+      "share": 0.0562
+     },
+     {
+      "iso3": "SGP",
+      "usd": 1213101214,
+      "share": 0.0485
+     }
+    ],
+    "canada": {
+     "rank": 10,
+     "usd": 829034623,
+     "share": 0.0331
+    }
+   },
+   {
+    "code": "841381",
+    "name": "Pumps for liquids, other",
+    "world_exports_usd": 3393480746,
+    "top": [
+     {
+      "iso3": "ITA",
+      "usd": 624696967,
+      "share": 0.1841
+     },
+     {
+      "iso3": "USA",
+      "usd": 535227643,
+      "share": 0.1577
+     },
+     {
+      "iso3": "DEU",
+      "usd": 236593147,
+      "share": 0.0697
+     },
+     {
+      "iso3": "GBR",
+      "usd": 213120203,
+      "share": 0.0628
+     },
+     {
+      "iso3": "NLD",
+      "usd": 180456956,
+      "share": 0.0532
+     },
+     {
+      "iso3": "TWN",
+      "usd": 135243827,
+      "share": 0.0399
+     }
+    ],
+    "canada": {
+     "rank": 21,
+     "usd": 43357575,
+     "share": 0.0128
+    }
+   },
+   {
+    "code": "841391",
+    "name": "Parts of pumps for liquids",
+    "world_exports_usd": 15777662974,
+    "top": [
+     {
+      "iso3": "CHN",
+      "usd": 2854166837,
+      "share": 0.1809
+     },
+     {
+      "iso3": "USA",
+      "usd": 2272683436,
+      "share": 0.144
+     },
+     {
+      "iso3": "DEU",
+      "usd": 1981434405,
+      "share": 0.1256
+     },
+     {
+      "iso3": "ITA",
+      "usd": 898633162,
+      "share": 0.057
+     },
+     {
+      "iso3": "JPN",
+      "usd": 664854281,
+      "share": 0.0421
+     },
+     {
+      "iso3": "NLD",
+      "usd": 646070685,
+      "share": 0.0409
+     }
+    ],
+    "canada": {
+     "rank": 12,
+     "usd": 350338178,
+     "share": 0.0222
+    }
+   },
+   {
+    "code": "841480",
+    "name": "Air, vacuum and gas pumps and compressors, other",
+    "world_exports_usd": 24582652379,
+    "top": [
+     {
+      "iso3": "CHN",
+      "usd": 4696546606,
+      "share": 0.1911
+     },
+     {
+      "iso3": "DEU",
+      "usd": 3392315233,
+      "share": 0.138
+     },
+     {
+      "iso3": "USA",
+      "usd": 2293975377,
+      "share": 0.0933
+     },
+     {
+      "iso3": "MEX",
+      "usd": 1254784966,
+      "share": 0.051
+     },
+     {
+      "iso3": "ITA",
+      "usd": 1247748305,
+      "share": 0.0508
+     },
+     {
+      "iso3": "BEL",
+      "usd": 1024983756,
+      "share": 0.0417
+     }
+    ],
+    "canada": {
+     "rank": 17,
+     "usd": 417726742,
+     "share": 0.017
+    }
+   },
+   {
+    "code": "848110",
+    "name": "Pressure-reducing valves",
+    "world_exports_usd": 3503474169,
+    "top": [
+     {
+      "iso3": "DEU",
+      "usd": 477829481,
+      "share": 0.1364
+     },
+     {
+      "iso3": "USA",
+      "usd": 467879509,
+      "share": 0.1335
+     },
+     {
+      "iso3": "CHN",
+      "usd": 372777852,
+      "share": 0.1064
+     },
+     {
+      "iso3": "ITA",
+      "usd": 337228955,
+      "share": 0.0963
+     },
+     {
+      "iso3": "MEX",
+      "usd": 245838045,
+      "share": 0.0702
+     },
+     {
+      "iso3": "GBR",
+      "usd": 183373242,
+      "share": 0.0523
+     }
+    ],
+    "canada": {
+     "rank": 14,
+     "usd": 56271347,
+     "share": 0.0161
+    }
+   },
+   {
+    "code": "848120",
+    "name": "Valves for hydraulic or pneumatic systems",
+    "world_exports_usd": 12943040004,
+    "top": [
+     {
+      "iso3": "DEU",
+      "usd": 3404891007,
+      "share": 0.2631
+     },
+     {
+      "iso3": "USA",
+      "usd": 1815214828,
+      "share": 0.1402
+     },
+     {
+      "iso3": "ITA",
+      "usd": 1088755916,
+      "share": 0.0841
+     },
+     {
+      "iso3": "JPN",
+      "usd": 988820519,
+      "share": 0.0764
+     },
+     {
+      "iso3": "MEX",
+      "usd": 712126548,
+      "share": 0.055
+     },
+     {
+      "iso3": "GBR",
+      "usd": 608392481,
+      "share": 0.047
+     }
+    ],
+    "canada": {
+     "rank": 26,
+     "usd": 53900354,
+     "share": 0.0042
+    }
+   },
+   {
+    "code": "848130",
+    "name": "Check valves",
+    "world_exports_usd": 3410434489,
+    "top": [
+     {
+      "iso3": "CHN",
+      "usd": 643395887,
+      "share": 0.1887
+     },
+     {
+      "iso3": "USA",
+      "usd": 623281433,
+      "share": 0.1828
+     },
+     {
+      "iso3": "DEU",
+      "usd": 442503408,
+      "share": 0.1298
+     },
+     {
+      "iso3": "GBR",
+      "usd": 246301076,
+      "share": 0.0722
+     },
+     {
+      "iso3": "ITA",
+      "usd": 170055424,
+      "share": 0.0499
+     },
+     {
+      "iso3": "JPN",
+      "usd": 130722986,
+      "share": 0.0383
+     }
+    ],
+    "canada": {
+     "rank": 11,
+     "usd": 69735732,
+     "share": 0.0204
+    }
+   },
+   {
+    "code": "848140",
+    "name": "Safety and relief valves",
+    "world_exports_usd": 4656957319,
+    "top": [
+     {
+      "iso3": "USA",
+      "usd": 895555914,
+      "share": 0.1923
+     },
+     {
+      "iso3": "DEU",
+      "usd": 642533410,
+      "share": 0.138
+     },
+     {
+      "iso3": "CHE",
+      "usd": 478146692,
+      "share": 0.1027
+     },
+     {
+      "iso3": "CHN",
+      "usd": 309115741,
+      "share": 0.0664
+     },
+     {
+      "iso3": "ITA",
+      "usd": 277380868,
+      "share": 0.0596
+     },
+     {
+      "iso3": "JPN",
+      "usd": 238242273,
+      "share": 0.0512
+     }
+    ],
+    "canada": {
+     "rank": 12,
+     "usd": 90421417,
+     "share": 0.0194
+    }
+   },
+   {
+    "code": "848180",
+    "name": "Taps, cocks and valves, other",
+    "world_exports_usd": 61900544633,
+    "top": [
+     {
+      "iso3": "CHN",
+      "usd": 15330698639,
+      "share": 0.2477
+     },
+     {
+      "iso3": "USA",
+      "usd": 7398752508,
+      "share": 0.1195
+     },
+     {
+      "iso3": "DEU",
+      "usd": 6990797422,
+      "share": 0.1129
+     },
+     {
+      "iso3": "ITA",
+      "usd": 5766556996,
+      "share": 0.0932
+     },
+     {
+      "iso3": "MEX",
+      "usd": 1988175344,
+      "share": 0.0321
+     },
+     {
+      "iso3": "GBR",
+      "usd": 1779790932,
+      "share": 0.0288
+     }
+    ],
+    "canada": {
+     "rank": 21,
+     "usd": 654453558,
+     "share": 0.0106
+    }
+   },
+   {
+    "code": "848190",
+    "name": "Parts of taps, cocks and valves",
+    "world_exports_usd": 19471819448,
+    "top": [
+     {
+      "iso3": "CHN",
+      "usd": 4876331007,
+      "share": 0.2504
+     },
+     {
+      "iso3": "USA",
+      "usd": 2607621537,
+      "share": 0.1339
+     },
+     {
+      "iso3": "DEU",
+      "usd": 2005134445,
+      "share": 0.103
+     },
+     {
+      "iso3": "ITA",
+      "usd": 1266006360,
+      "share": 0.065
+     },
+     {
+      "iso3": "IND",
+      "usd": 818015732,
+      "share": 0.042
+     },
+     {
+      "iso3": "JPN",
+      "usd": 679435243,
+      "share": 0.0349
+     }
+    ],
+    "canada": {
+     "rank": 14,
+     "usd": 284684985,
+     "share": 0.0146
+    }
+   }
+  ],
+  "Bearings and seals": [
+   {
+    "code": "848210",
+    "name": "Ball bearings",
+    "world_exports_usd": 12581916120,
+    "top": [
+     {
+      "iso3": "CHN",
+      "usd": 3071777262,
+      "share": 0.2441
+     },
+     {
+      "iso3": "DEU",
+      "usd": 1660123478,
+      "share": 0.1319
+     },
+     {
+      "iso3": "JPN",
+      "usd": 1397180501,
+      "share": 0.111
+     },
+     {
+      "iso3": "USA",
+      "usd": 853205850,
+      "share": 0.0678
+     },
+     {
+      "iso3": "ITA",
+      "usd": 661671882,
+      "share": 0.0526
+     },
+     {
+      "iso3": "FRA",
+      "usd": 621670529,
+      "share": 0.0494
+     }
+    ],
+    "canada": {
+     "rank": 16,
+     "usd": 155821205,
+     "share": 0.0124
+    }
+   },
+   {
+    "code": "848220",
+    "name": "Tapered roller bearings",
+    "world_exports_usd": 4310465820,
+    "top": [
+     {
+      "iso3": "USA",
+      "usd": 631647845,
+      "share": 0.1465
+     },
+     {
+      "iso3": "CHN",
+      "usd": 604232823,
+      "share": 0.1402
+     },
+     {
+      "iso3": "DEU",
+      "usd": 511078300,
+      "share": 0.1186
+     },
+     {
+      "iso3": "JPN",
+      "usd": 467387308,
+      "share": 0.1084
+     },
+     {
+      "iso3": "FRA",
+      "usd": 297207067,
+      "share": 0.0689
+     },
+     {
+      "iso3": "ROU",
+      "usd": 282982232,
+      "share": 0.0657
+     }
+    ],
+    "canada": {
+     "rank": 20,
+     "usd": 27279151,
+     "share": 0.0063
+    }
+   },
+   {
+    "code": "848230",
+    "name": "Spherical roller bearings",
+    "world_exports_usd": 1799830066,
+    "top": [
+     {
+      "iso3": "SWE",
+      "usd": 296375358,
+      "share": 0.1647
+     },
+     {
+      "iso3": "DEU",
+      "usd": 283112823,
+      "share": 0.1573
+     },
+     {
+      "iso3": "CHN",
+      "usd": 244055946,
+      "share": 0.1356
+     },
+     {
+      "iso3": "JPN",
+      "usd": 177381992,
+      "share": 0.0986
+     },
+     {
+      "iso3": "USA",
+      "usd": 149937913,
+      "share": 0.0833
+     },
+     {
+      "iso3": "ROU",
+      "usd": 111806217,
+      "share": 0.0621
+     }
+    ],
+    "canada": {
+     "rank": 23,
+     "usd": 6785746,
+     "share": 0.0038
+    }
+   },
+   {
+    "code": "848240",
+    "name": "Needle roller bearings",
+    "world_exports_usd": 1242809425,
+    "top": [
+     {
+      "iso3": "CHN",
+      "usd": 237003552,
+      "share": 0.1907
+     },
+     {
+      "iso3": "DEU",
+      "usd": 229486010,
+      "share": 0.1847
+     },
+     {
+      "iso3": "JPN",
+      "usd": 181935345,
+      "share": 0.1464
+     },
+     {
+      "iso3": "USA",
+      "usd": 144312193,
+      "share": 0.1161
+     },
+     {
+      "iso3": "SVK",
+      "usd": 119408100,
+      "share": 0.0961
+     },
+     {
+      "iso3": "FRA",
+      "usd": 46594645,
+      "share": 0.0375
+     }
+    ],
+    "canada": {
+     "rank": 13,
+     "usd": 14836172,
+     "share": 0.0119
+    }
+   },
+   {
+    "code": "848250",
+    "name": "Cylindrical roller bearings",
+    "world_exports_usd": 3359259167,
+    "top": [
+     {
+      "iso3": "DEU",
+      "usd": 861649911,
+      "share": 0.2565
+     },
+     {
+      "iso3": "USA",
+      "usd": 415790858,
+      "share": 0.1238
+     },
+     {
+      "iso3": "CHN",
+      "usd": 382919189,
+      "share": 0.114
+     },
+     {
+      "iso3": "JPN",
+      "usd": 315930948,
+      "share": 0.094
+     },
+     {
+      "iso3": "FRA",
+      "usd": 190405773,
+      "share": 0.0567
+     },
+     {
+      "iso3": "ROU",
+      "usd": 143725551,
+      "share": 0.0428
+     }
+    ],
+    "canada": {
+     "rank": 7,
+     "usd": 112367044,
+     "share": 0.0335
+    }
+   },
+   {
+    "code": "848280",
+    "name": "Bearings, other",
+    "world_exports_usd": 1096216694,
+    "top": [
+     {
+      "iso3": "CHN",
+      "usd": 198463854,
+      "share": 0.181
+     },
+     {
+      "iso3": "DEU",
+      "usd": 150184861,
+      "share": 0.137
+     },
+     {
+      "iso3": "USA",
+      "usd": 106941162,
+      "share": 0.0976
+     },
+     {
+      "iso3": "ITA",
+      "usd": 98863721,
+      "share": 0.0902
+     },
+     {
+      "iso3": "SGP",
+      "usd": 97718712,
+      "share": 0.0891
+     },
+     {
+      "iso3": "FRA",
+      "usd": 61743924,
+      "share": 0.0563
+     }
+    ],
+    "canada": {
+     "rank": 28,
+     "usd": 5989177,
+     "share": 0.0055
+    }
+   },
+   {
+    "code": "848410",
+    "name": "Metal-layered gaskets and joints",
+    "world_exports_usd": 2767398764,
+    "top": [
+     {
+      "iso3": "USA",
+      "usd": 448037601,
+      "share": 0.1619
+     },
+     {
+      "iso3": "DEU",
+      "usd": 398404736,
+      "share": 0.144
+     },
+     {
+      "iso3": "CHN",
+      "usd": 372381390,
+      "share": 0.1346
+     },
+     {
+      "iso3": "JPN",
+      "usd": 284057143,
+      "share": 0.1026
+     },
+     {
+      "iso3": "GBR",
+      "usd": 163687281,
+      "share": 0.0591
+     },
+     {
+      "iso3": "FRA",
+      "usd": 113248062,
+      "share": 0.0409
+     }
+    ],
+    "canada": {
+     "rank": 26,
+     "usd": 12784114,
+     "share": 0.0046
+    }
+   },
+   {
+    "code": "848490",
+    "name": "Gasket sets and similar joints",
+    "world_exports_usd": 2093113005,
+    "top": [
+     {
+      "iso3": "DEU",
+      "usd": 496284142,
+      "share": 0.2371
+     },
+     {
+      "iso3": "USA",
+      "usd": 312196821,
+      "share": 0.1492
+     },
+     {
+      "iso3": "FRA",
+      "usd": 150713478,
+      "share": 0.072
+     },
+     {
+      "iso3": "NLD",
+      "usd": 116150071,
+      "share": 0.0555
+     },
+     {
+      "iso3": "CHN",
+      "usd": 109281866,
+      "share": 0.0522
+     },
+     {
+      "iso3": "ITA",
+      "usd": 102908731,
+      "share": 0.0492
+     }
+    ],
+    "canada": {
+     "rank": 25,
+     "usd": 11876391,
+     "share": 0.0057
+    }
+   }
+  ],
+  "Vehicle and engine": [
+   {
+    "code": "841210",
+    "name": "Reaction engines, other than turbojets",
+    "world_exports_usd": 346038204,
+    "top": [
+     {
+      "iso3": "SAU",
+      "usd": 213796362,
+      "share": 0.6178
+     },
+     {
+      "iso3": "FRA",
+      "usd": 47529569,
+      "share": 0.1374
+     },
+     {
+      "iso3": "USA",
+      "usd": 26194187,
+      "share": 0.0757
+     },
+     {
+      "iso3": "DEU",
+      "usd": 13390786,
+      "share": 0.0387
+     },
+     {
+      "iso3": "GBR",
+      "usd": 11956797,
+      "share": 0.0346
+     },
+     {
+      "iso3": "ITA",
+      "usd": 6793822,
+      "share": 0.0196
+     }
+    ],
+    "canada": {
+     "rank": 10,
+     "usd": 2292869,
+     "share": 0.0066
+    }
+   },
+   {
+    "code": "880250",
+    "name": "Spacecraft, satellites and launch vehicles (HS92 code)",
+    "world_exports_usd": 2806098101,
+    "top": [
+     {
+      "iso3": "DEU",
+      "usd": 1030374822,
+      "share": 0.3672
+     },
+     {
+      "iso3": "USA",
+      "usd": 418864368,
+      "share": 0.1493
+     },
+     {
+      "iso3": "FRA",
+      "usd": 388922785,
+      "share": 0.1386
+     },
+     {
+      "iso3": "CHN",
+      "usd": 235832720,
+      "share": 0.084
+     },
+     {
+      "iso3": "ISR",
+      "usd": 183775332,
+      "share": 0.0655
+     },
+     {
+      "iso3": "KOR",
+      "usd": 141654656,
+      "share": 0.0505
+     }
+    ],
+    "canada": {
+     "rank": 33,
+     "usd": 83157,
+     "share": 0.0
+    }
+   },
+   {
+    "code": "880240",
+    "name": "Aeroplanes over 15,000 kg",
+    "world_exports_usd": 96526022816,
+    "top": [
+     {
+      "iso3": "FRA",
+      "usd": 27268530468,
+      "share": 0.2825
+     },
+     {
+      "iso3": "DEU",
+      "usd": 21893234929,
+      "share": 0.2268
+     },
+     {
+      "iso3": "USA",
+      "usd": 8917101955,
+      "share": 0.0924
+     },
+     {
+      "iso3": "IRL",
+      "usd": 6558546394,
+      "share": 0.0679
+     },
+     {
+      "iso3": "CAN",
+      "usd": 6323316522,
+      "share": 0.0655
+     },
+     {
+      "iso3": "IND",
+      "usd": 5968015783,
+      "share": 0.0618
+     }
+    ],
+    "canada": {
+     "rank": 5,
+     "usd": 6323316522,
+     "share": 0.0655
+    }
+   }
+  ],
+  "Metals and alloys": [
+   {
+    "code": "760110",
+    "name": "Aluminium, unwrought, not alloyed",
+    "world_exports_usd": 32207285169,
+    "top": [
+     {
+      "iso3": "CAN",
+      "usd": 4886805553,
+      "share": 0.1517
+     },
+     {
+      "iso3": "RUS",
+      "usd": 4684890037,
+      "share": 0.1455
+     },
+     {
+      "iso3": "IND",
+      "usd": 3487018077,
+      "share": 0.1083
+     },
+     {
+      "iso3": "AUS",
+      "usd": 2790070441,
+      "share": 0.0866
+     },
+     {
+      "iso3": "MYS",
+      "usd": 1945288822,
+      "share": 0.0604
+     },
+     {
+      "iso3": "ARE",
+      "usd": 1862803360,
+      "share": 0.0578
+     }
+    ],
+    "canada": {
+     "rank": 1,
+     "usd": 4886805553,
+     "share": 0.1517
+    }
+   },
+   {
+    "code": "760120",
+    "name": "Aluminium alloys, unwrought",
+    "world_exports_usd": 34798532962,
+    "top": [
+     {
+      "iso3": "ARE",
+      "usd": 4041855826,
+      "share": 0.1162
+     },
+     {
+      "iso3": "CAN",
+      "usd": 3243580251,
+      "share": 0.0932
+     },
+     {
+      "iso3": "NOR",
+      "usd": 2726544342,
+      "share": 0.0784
+     },
+     {
+      "iso3": "MYS",
+      "usd": 2695333530,
+      "share": 0.0775
+     },
+     {
+      "iso3": "BHR",
+      "usd": 2234801289,
+      "share": 0.0642
+     },
+     {
+      "iso3": "RUS",
+      "usd": 1595970077,
+      "share": 0.0459
+     }
+    ],
+    "canada": {
+     "rank": 2,
+     "usd": 3243580251,
+     "share": 0.0932
+    }
+   },
+   {
+    "code": "750400",
+    "name": "Nickel powders and flakes",
+    "world_exports_usd": 1141318858,
+    "top": [
+     {
+      "iso3": "CAN",
+      "usd": 304697671,
+      "share": 0.267
+     },
+     {
+      "iso3": "JPN",
+      "usd": 126808194,
+      "share": 0.1111
+     },
+     {
+      "iso3": "USA",
+      "usd": 121631135,
+      "share": 0.1066
+     },
+     {
+      "iso3": "CHN",
+      "usd": 118361125,
+      "share": 0.1037
+     },
+     {
+      "iso3": "GBR",
+      "usd": 113884860,
+      "share": 0.0998
+     },
+     {
+      "iso3": "DEU",
+      "usd": 73572530,
+      "share": 0.0645
+     }
+    ],
+    "canada": {
+     "rank": 1,
+     "usd": 304697671,
+     "share": 0.267
+    }
+   },
+   {
+    "code": "810890",
+    "name": "Titanium articles, other",
+    "world_exports_usd": 6391578815,
+    "top": [
+     {
+      "iso3": "USA",
+      "usd": 1938857961,
+      "share": 0.3033
+     },
+     {
+      "iso3": "CHN",
+      "usd": 868428366,
+      "share": 0.1359
+     },
+     {
+      "iso3": "GBR",
+      "usd": 810338233,
+      "share": 0.1268
+     },
+     {
+      "iso3": "RUS",
+      "usd": 605937341,
+      "share": 0.0948
+     },
+     {
+      "iso3": "DEU",
+      "usd": 497669068,
+      "share": 0.0779
+     },
+     {
+      "iso3": "FRA",
+      "usd": 486156296,
+      "share": 0.0761
+     }
+    ],
+    "canada": {
+     "rank": 17,
+     "usd": 39168749,
+     "share": 0.0061
+    }
+   }
+  ],
+  "Propellants": [
+   {
+    "code": "271111",
+    "name": "Liquefied natural gas",
+    "world_exports_usd": 150053398034,
+    "top": [
+     {
+      "iso3": "AUS",
+      "usd": 32381060045,
+      "share": 0.2158
+     },
+     {
+      "iso3": "USA",
+      "usd": 28316515803,
+      "share": 0.1887
+     },
+     {
+      "iso3": "QAT",
+      "usd": 17420225708,
+      "share": 0.1161
+     },
+     {
+      "iso3": "RUS",
+      "usd": 14904633019,
+      "share": 0.0993
+     },
+     {
+      "iso3": "MYS",
+      "usd": 12630209111,
+      "share": 0.0842
+     },
+     {
+      "iso3": "IDN",
+      "usd": 6314551851,
+      "share": 0.0421
+     }
+    ],
+    "canada": {
+     "rank": 58,
+     "usd": 228999,
+     "share": 0.0
+    }
+   },
+   {
+    "code": "271121",
+    "name": "Natural gas, gaseous",
+    "world_exports_usd": 130221166411,
+    "top": [
+     {
+      "iso3": "NOR",
+      "usd": 36778286065,
+      "share": 0.2824
+     },
+     {
+      "iso3": "RUS",
+      "usd": 18332508104,
+      "share": 0.1408
+     },
+     {
+      "iso3": "DZA",
+      "usd": 10429891997,
+      "share": 0.0801
+     },
+     {
+      "iso3": "TKM",
+      "usd": 8571703771,
+      "share": 0.0658
+     },
+     {
+      "iso3": "BEL",
+      "usd": 8393281025,
+      "share": 0.0645
+     },
+     {
+      "iso3": "FRA",
+      "usd": 6137791003,
+      "share": 0.0471
+     }
+    ],
+    "canada": {
+     "rank": 7,
+     "usd": 5868952124,
+     "share": 0.0451
+    }
+   },
+   {
+    "code": "280440",
+    "name": "Oxygen",
+    "world_exports_usd": 218813391,
+    "top": [
+     {
+      "iso3": "FRA",
+      "usd": 60896471,
+      "share": 0.2783
+     },
+     {
+      "iso3": "BEL",
+      "usd": 18689256,
+      "share": 0.0854
+     },
+     {
+      "iso3": "DEU",
+      "usd": 11389173,
+      "share": 0.052
+     },
+     {
+      "iso3": "USA",
+      "usd": 11147497,
+      "share": 0.0509
+     },
+     {
+      "iso3": "AUT",
+      "usd": 8070978,
+      "share": 0.0369
+     },
+     {
+      "iso3": "NLD",
+      "usd": 7663854,
+      "share": 0.035
+     }
+    ],
+    "canada": {
+     "rank": 56,
+     "usd": 319211,
+     "share": 0.0015
+    }
+   },
+   {
+    "code": "280410",
+    "name": "Hydrogen",
+    "world_exports_usd": 159314383,
+    "top": [
+     {
+      "iso3": "CAN",
+      "usd": 65044554,
+      "share": 0.4083
+     },
+     {
+      "iso3": "USA",
+      "usd": 24562093,
+      "share": 0.1542
+     },
+     {
+      "iso3": "NLD",
+      "usd": 20953280,
+      "share": 0.1315
+     },
+     {
+      "iso3": "DEU",
+      "usd": 11496356,
+      "share": 0.0722
+     },
+     {
+      "iso3": "FRA",
+      "usd": 7697254,
+      "share": 0.0483
+     },
+     {
+      "iso3": "BEL",
+      "usd": 6256811,
+      "share": 0.0393
+     }
+    ],
+    "canada": {
+     "rank": 1,
+     "usd": 65044554,
+     "share": 0.4083
+    }
+   }
+  ],
+  "Avionics and range": [
+   {
+    "code": "852610",
+    "name": "Radar apparatus",
+    "world_exports_usd": 6965310567,
+    "top": [
+     {
+      "iso3": "DEU",
+      "usd": 1407571518,
+      "share": 0.2021
+     },
+     {
+      "iso3": "USA",
+      "usd": 1249443370,
+      "share": 0.1794
+     },
+     {
+      "iso3": "SGP",
+      "usd": 392985655,
+      "share": 0.0564
+     },
+     {
+      "iso3": "CHN",
+      "usd": 341498910,
+      "share": 0.049
+     },
+     {
+      "iso3": "MEX",
+      "usd": 338522106,
+      "share": 0.0486
+     },
+     {
+      "iso3": "HUN",
+      "usd": 335993612,
+      "share": 0.0482
+     }
+    ],
+    "canada": {
+     "rank": 11,
+     "usd": 228001750,
+     "share": 0.0327
+    }
+   },
+   {
+    "code": "852691",
+    "name": "Radio navigational aid apparatus",
+    "world_exports_usd": 9971851960,
+    "top": [
+     {
+      "iso3": "CHN",
+      "usd": 1519004811,
+      "share": 0.1523
+     },
+     {
+      "iso3": "POL",
+      "usd": 1322542477,
+      "share": 0.1326
+     },
+     {
+      "iso3": "USA",
+      "usd": 765693505,
+      "share": 0.0768
+     },
+     {
+      "iso3": "VNM",
+      "usd": 656486023,
+      "share": 0.0658
+     },
+     {
+      "iso3": "DEU",
+      "usd": 519638604,
+      "share": 0.0521
+     },
+     {
+      "iso3": "GBR",
+      "usd": 450369002,
+      "share": 0.0452
+     }
+    ],
+    "canada": {
+     "rank": 12,
+     "usd": 250083874,
+     "share": 0.0251
+    }
+   },
+   {
+    "code": "901420",
+    "name": "Space and aeronautical navigation instruments",
+    "world_exports_usd": 3171198457,
+    "top": [
+     {
+      "iso3": "GBR",
+      "usd": 707504693,
+      "share": 0.2231
+     },
+     {
+      "iso3": "FRA",
+      "usd": 413573671,
+      "share": 0.1304
+     },
+     {
+      "iso3": "USA",
+      "usd": 330221541,
+      "share": 0.1041
+     },
+     {
+      "iso3": "DEU",
+      "usd": 277794915,
+      "share": 0.0876
+     },
+     {
+      "iso3": "NLD",
+      "usd": 217568894,
+      "share": 0.0686
+     },
+     {
+      "iso3": "SGP",
+      "usd": 216178995,
+      "share": 0.0682
+     }
+    ],
+    "canada": {
+     "rank": 7,
+     "usd": 161683482,
+     "share": 0.051
+    }
+   },
+   {
+    "code": "901480",
+    "name": "Other navigation instruments",
+    "world_exports_usd": 2256459851,
+    "top": [
+     {
+      "iso3": "USA",
+      "usd": 385213501,
+      "share": 0.1707
+     },
+     {
+      "iso3": "GBR",
+      "usd": 263353295,
+      "share": 0.1167
+     },
+     {
+      "iso3": "FRA",
+      "usd": 207880097,
+      "share": 0.0921
+     },
+     {
+      "iso3": "TWN",
+      "usd": 171742698,
+      "share": 0.0761
+     },
+     {
+      "iso3": "NOR",
+      "usd": 154777023,
+      "share": 0.0686
+     },
+     {
+      "iso3": "NLD",
+      "usd": 152123341,
+      "share": 0.0674
+     }
+    ],
+    "canada": {
+     "rank": 16,
+     "usd": 26787528,
+     "share": 0.0119
+    }
+   }
+  ],
+  "Magnets": [
+   {
+    "code": "850511",
+    "name": "Permanent magnets, metal",
+    "world_exports_usd": 4795206445,
+    "top": [
+     {
+      "iso3": "CHN",
+      "usd": 3093096650,
+      "share": 0.645
+     },
+     {
+      "iso3": "JPN",
+      "usd": 381731191,
+      "share": 0.0796
+     },
+     {
+      "iso3": "VNM",
+      "usd": 242201156,
+      "share": 0.0505
+     },
+     {
+      "iso3": "DEU",
+      "usd": 217367635,
+      "share": 0.0453
+     },
+     {
+      "iso3": "USA",
+      "usd": 147150304,
+      "share": 0.0307
+     },
+     {
+      "iso3": "PHL",
+      "usd": 132769860,
+      "share": 0.0277
+     }
+    ],
+    "canada": {
+     "rank": 26,
+     "usd": 8741120,
+     "share": 0.0018
+    }
+   }
+  ]
+ }
+}
