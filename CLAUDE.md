@@ -4,15 +4,14 @@ Handling: Unclassified — public
 
 Instructions for AI coding agents working in this repository. Human contributors: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Commit identity and signing
+## Commit identity
 
-`main` requires signed, verified commits and a signed CLA. A pull request whose commits fail either rule cannot merge, and opening a replacement pull request does not fix it. Follow these rules on every branch.
+`main` requires a signed CLA, passing checks and, for red-zone changes, the owner's approval. Pull request commits do not need to be signed: `main` accepts squash merges only, and GitHub signs every squash commit it creates.
 
-1. **Author commits as the Responsible Person.** [CLA.md](CLA.md) treats a contribution made through an AI agent as made by the person who authorized it. Set the author to that person's GitHub identity, for example `git commit --author="TLS-sys <330289023+TLS-sys@users.noreply.github.com>"`. Never leave the author as the agent's own identity.
+1. **Author commits as the Responsible Person.** [CLA.md](CLA.md) treats a contribution made through an AI agent as made by the person who authorized it. Set the author to that person's GitHub identity, for example `git commit --author="TLS-sys <330289023+TLS-sys@users.noreply.github.com>"`. Never leave the author as the agent's own identity: the CLA bot does not allowlist it.
 2. **Credit the agent as co-author.** End the commit message with a `Co-Authored-By:` trailer naming the agent.
-3. **Sign every commit.** Use the signing key the session provides. Do not disable `commit.gpgsign`. Do not use `--no-verify`.
-4. **Keep each pull request to one commit** unless the history is meant to be kept. If a pull request holds unverified commits, squash them into one signed commit with the same tree and force-push that feature branch with `--force-with-lease`.
-5. **Fix a failing pull request on its own branch.** Do not open a replacement pull request for a signing or CLA failure.
+3. **Do not use `--no-verify`.** Signing commits is welcome where the session provides a key, but it is not a merge requirement.
+4. **Fix a failing pull request on its own branch.** Do not open a replacement pull request for a CLA or check failure.
 
 ## Branches and merging
 
@@ -22,4 +21,4 @@ Instructions for AI coding agents working in this repository. Human contributors
 
 ## Checks to confirm before reporting a pull request ready
 
-CLA, merge-gate, Red zone, Owner approval and `ci` all pass, and the head commit shows as verified.
+CLA, merge-gate, Red zone, Owner approval, `ci` and Scorecard all pass.
