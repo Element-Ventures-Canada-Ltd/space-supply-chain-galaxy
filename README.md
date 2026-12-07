@@ -56,7 +56,7 @@ Then open http://localhost:8000. Or open `index.html` directly in any browser. N
 
 **Registry node.** Ford Motor Company of Canada, Ltd. is Backbone record RG-0175 (public source: NHTSA manufacturer record; parent Ford Motor Company, reported, 7 Dec 2026). It is named as a candidate host-site operator for the Auto-Space Launch Pilot, as a registry node only: no relationship, engagement or endorsement is asserted.
 
-**Automotive crossover.** Seven of the 16 Atlas product classes (pumps and impellers 8413, valves 8481, bearings 8482, seals 8484, magnets 8505, aluminium 7601, chips 8542) link to both the pilot's automotive line and its space hall as inferred overlaps, to verify. A shared product class shows where the two lines draw on the same supply base. It does not show that any firm supplies either line. Adding automotive-only classes (for example HS 8708, vehicle parts) needs a further Atlas pull.
+**Automotive crossover.** Seven of the 16 Atlas product classes (pumps and impellers 8413, valves 8481, bearings 8482, seals 8484, magnets 8505, aluminium 7601, chips 8542) link to both the pilot's automotive line and its space hall as inferred overlaps, to verify. A shared product class shows where the two lines draw on the same supply base. It does not show that any firm supplies either line. Twelve of the 19 competency roles (for example propulsion engineer, aerospace welder, additive manufacturing technician) link to the classes they work with, as inferred links from the occupation title, to verify. Adding automotive-only classes (for example HS 8708, vehicle parts) needs a further Atlas pull.
 
 ## Naming a company
 
