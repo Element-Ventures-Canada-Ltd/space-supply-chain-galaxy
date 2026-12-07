@@ -2,7 +2,7 @@ Handling: Unclassified — public
 
 # Positioning and outreach
 
-This note sets how the project describes itself and how it is found. It holds no ratings, criteria, prices or client material, and names organisations as candidate placeholders.
+This note sets how the project describes itself and how it is found. It holds no ratings, criteria, prices or client material, and names organisations as candidate stakeholders.
 
 ## 1. The argument in one pyramid
 
@@ -38,7 +38,7 @@ Three pillars, mutually exclusive, together covering what a reader needs to deci
 
 1. **Name the limit before the reader does.** Open every external piece with what the project is not: not a platform, not a rating service, not export-controlled data, not legal advice.
 2. **Show the Status % with its method.** Quote the README figure only with the sentence that scope built is not data coverage.
-3. **Use entity names for identification only.** Label a company "candidate placeholder" wherever it appears as a candidate or registry node.
+3. **Use entity names for identification only.** Label a company "candidate stakeholder" wherever it appears as a candidate or registry node.
 4. **Prefer one verifiable number to an adjective.** Use counts the repository can reproduce (51 registry organisations, 16 product classes, 19 competency models).
 5. **Date everything.** Posts and pages carry an as-at date that matches the README.
 6. **Keep the closed/open line sharp.** Open: grammar, schema, validator, viewer, mapping data. Closed: evidence engine and criteria, decision platform, ratings, prices, client work. Never imply the closed layer is available here.
@@ -66,7 +66,7 @@ Three pillars, mutually exclusive, together covering what a reader needs to deci
 | Step | Rule | Owner |
 |---|---|---|
 | 1. Draft | One claim per post, one source, one as-at date. Pyramid: finding first, proof second | Drafter |
-| 2. Scrub | Run the public-safe check: no ratings, prices, client material, export-controlled data or non-public term. Candidate names carry "candidate placeholder" | Drafter |
+| 2. Scrub | Run the public-safe check: no ratings, prices, client material, export-controlled data or non-public term. Candidate names carry "candidate stakeholder" | Drafter |
 | 3. Voice | Plain, active, quantified; no "leverage", "unlock", "robust"; no emoji | Drafter |
 | 4. Approve | Owner approves every post that names an organisation or states a number | Owner |
 | 5. Publish | Link to the README anchor, not to a private page | Owner |
@@ -80,7 +80,7 @@ Three pillars, mutually exclusive, together covering what a reader needs to deci
 
 > Finding: [one declarative sentence with a number].
 > Evidence: [grade], as at [date], source: [public link].
-> Limit: seed map, not a census; names are candidate placeholders.
+> Limit: seed map, not a census; names are candidate stakeholders.
 > Open: [repository link]. Corrections welcome.
 
 ## 6. Demo reel (v10)

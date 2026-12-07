@@ -25,7 +25,7 @@ Mapping of public sources. Not a platform, scoring service, determination of own
 
 Detail on every layer, with counts and status: [docs/status.md](docs/status.md). Notes tools: [docs/notes-integration.md](docs/notes-integration.md).
 
-A modelled automotive-and-space launch pilot (tier S) shows how a workforce plan reads on the map. It is a model; host companies are candidate placeholders. See [docs/pilot-model.md](docs/pilot-model.md).
+A modelled automotive-and-space launch pilot (tier S) shows how a workforce plan reads on the map. It is a model; host companies are candidate stakeholders. See [docs/pilot-model.md](docs/pilot-model.md).
 
 ## Run it
 
@@ -37,7 +37,7 @@ Then open http://localhost:8000. Or open `index.html` directly in any browser. U
 
 ## Naming a company
 
-Real public names appear because the map records public facts with citations. A name is never a finding. Where a firm is only a candidate, the text says "candidate placeholder". To correct or remove a record, open an issue or write to the address in SECURITY.md.
+Real public names appear because the map records public facts with citations. A name is never a finding. Where a firm is only a candidate, the text says "candidate stakeholder". To correct or remove a record, open an issue or write to the address in SECURITY.md.
 
 ## What is not here, by design
 
