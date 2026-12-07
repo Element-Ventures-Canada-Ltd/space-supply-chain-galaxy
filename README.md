@@ -1,6 +1,6 @@
 Handling: Unclassified — public
 
-# Global Space Supply Chain Galaxy (public preview)
+# Space Supply Chain Second Brain (public preview)
 
 An open map and grammar for space and launch supply chains: who supplies what, and who owns and controls each supplier, with the evidence behind every record.
 
