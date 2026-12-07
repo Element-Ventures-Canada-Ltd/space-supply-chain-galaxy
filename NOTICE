@@ -5,3 +5,5 @@ This product includes software licensed under the Apache License, Version 2.0.
 Documentation and data are licensed under the Open Government Licence – Canada 2.0.
 
 Trade context uses data from the Atlas of Economic Complexity, Growth Lab at Harvard University (CC0 1.0), including data/atlas_space_inputs_2024.json and data/atlas_space_products_hs6_2024.json (derived selections). Cited as a courtesy.
+
+TP-MLV-REF reference turbopump (data/reference/tp-mlv-ref/): company-neutral, notional parts list v0.2.2 and drawing set rev C (public draft, 11 Nov 2026), (c) 2026 Element Ventures (Canada) Ltd. Illustrative reference from public sources; not engineering data. Not reviewed by a qualified turbomachinery engineer.
