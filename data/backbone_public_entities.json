@@ -194,6 +194,20 @@
    "ultimate_parent": null
   },
   {
+   "id": "RG-0175",
+   "name": "Ford Motor Company of Canada, Ltd.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-12-07",
+   "source": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/977",
+   "jurisdiction": null,
+   "ultimate_parent": "Ford Motor Company",
+   "parent_country": "US",
+   "parent_grade": "reported",
+   "parent_source": "https://en.wikipedia.org/wiki/Ford_Motor_Company_of_Canada",
+   "parent_as_of": "2026-12-07"
+  },
+  {
    "id": "SA-0001",
    "name": "MODY LLC",
    "grade": "reported",
