@@ -2,61 +2,38 @@ Handling: Unclassified — public
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/ev-mark-water-dark.svg"><img src="brand/ev-mark-water.svg" alt="Element Ventures mark" width="96" height="96"></picture></p>
 
-# Middle Powers Space Supply Chain Second Brain (public preview)
+# Middle Powers Space Supply Chain Second Brain
 
-An open map and grammar for space and launch supply chains: who supplies what, and who owns and controls each supplier, with the evidence behind every record.
+An open map of space and launch supply chains. It shows who supplies what, who owns and controls each supplier, and the dated, graded evidence behind each record.
 
-**What it is not:** not a platform, not a rating or scoring service, not a source of export-controlled or technical data, and not legal advice. It holds no ratings, criteria, prices or client material.
+One HTML file. No server, no account, no outbound calls. Your own records stay in your browser.
 
-A single-file, offline viewer that draws a supply chain as a knowledge graph: companies, subsystems, suppliers, inputs with customs (HS) codes, funders and workforce roles. Every object carries an evidence grade (Confirmed, Reported, Inferred, Speculative), an as-at date and a source. Colour is the grade, read as a likelihood, never as a certainty.
+**Status, 7 Dec 2026.** Viewer: Built (public preview). Scoring, alerts and agent-proposed records: Planned, undated. A seed map, not a census.
 
-**Status (6 Dec 2026):** viewer Built (public preview). A seed map, not a census, in six clusters: a worked example (the Canada Rocket Company chain, public sources as at 5 Dec 2026); the public registry of the Canadian space sector (`data/registry`, 51 organisations); 397 further organisations from the Element Ventures registry that have a public evidence link (`data/backbone_public_entities.json`; about 380 come from US federal contracting records, shown with no supply link, and presence says nothing about any relationship); two US launchers with public digital-thread records (`data/digital-thread`); and global trade in 16 space-relevant product classes (pumps, bearings, seals, valves, engines, nickel, titanium, cobalt, aluminium, spacecraft and parts, chips, navigation), with the top six exporting economies for each in 2024 (`data/atlas_space_inputs_2024.json`). Diamonds mark jurisdictions of ownership and control. Coverage outside Canada and the US is thin: contributions of other countries' chains are open. No relationship with, or endorsement by, any company shown. Not a determination of ownership or control. Every record carries a right of correction: open an issue.
+![The Home view: a knowledge graph of the Canada Rocket Company chain, with the five workflows, the Explorer loop and the evidence ledger](docs/media/galaxy-home.png)
 
-## What an organisation gets
+[Run it](#run-it) · [Contribute a record](#contributing) · [Correct a record](#naming-a-company) · [Status by layer](docs/status.md)
 
-Any organisation in the space supply chain (a launch company such as Canada Rocket Company, a defence research body, a programme office) can run this on its own machine. It is one HTML file with no server, no account and no outbound calls.
+Mapping of public sources. Not a platform, rating service, determination of ownership or control, source of export-controlled or technical data, or legal advice.
 
-- **A public-source map to start from.** Five source layers (worked example, Canadian registry, US launchers and reference launchers, global trade, a modelled pilot facility) plus a Backbone layer, each record dated and graded Confirmed, Reported, Inferred or Speculative.
-- **Your own data on top, kept local.** The Palette icons (supplier, part, service, technology, input, compliance) add your records to the map for the session. Link each to any object and to one of the five workflows, and set its export status and compliance status. Records stay in your browser tab; export them as JSON to keep them. Nothing is uploaded.
-- **Drill-down from any object.** The node card steps through subsystem, supplier, input, customs code, part, service and technology, then export and compliance status, by icon.
-- **A shared grammar.** Exported records follow the repository's record pattern, so a contribution to the open map can start from your export once you choose to share it.
-- **Ownership and control beyond shares.** Records can carry related-party and governance signals (shared director, shared registered office, nominee) as graded indicators, never determinations. See [docs/ownership-and-control.md](docs/ownership-and-control.md).
-- **Chokepoints and the exploded view.** Additive manufacturing, raw materials, bearings and seals, competitor or adversary dependency, and workforce simulation are mapped as bottlenecks with Build, Partner or Buy options. The turbopump shows reference-model part codes and names only.
-- **Your notes tools.** Export any object as Markdown for Foam or SilverBullet: [docs/notes-integration.md](docs/notes-integration.md).
-- **Planned, not built:** API feeds and agent-proposed records (shown as disabled icons), and scoring (Planned, undated).
+## What you get
 
-## Run it (one command)
+- **A dated, graded map to start from.** Every object carries an evidence grade (Confirmed, Reported, Inferred, Speculative), an as-at date and a source. Colour is the grade, read as a likelihood, never as a certainty. Diamonds mark jurisdictions of ownership and control.
+- **Your own data on top, kept local.** Add suppliers, parts, services and technologies for the session, link them to any object, then export as JSON. Nothing is uploaded.
+- **Drill-down and chokepoints.** Step from subsystem to supplier, input, customs code and part. Chokepoints carry Build, Partner or Buy options. The turbopump shows reference-model part codes and names only.
+- **Ownership and control beyond shares.** Related-party and governance signals appear as graded indicators, never determinations. See [docs/ownership-and-control.md](docs/ownership-and-control.md).
+
+Detail on every layer, with counts and status: [docs/status.md](docs/status.md). Notes tools: [docs/notes-integration.md](docs/notes-integration.md).
+
+A modelled automotive-and-space launch pilot (tier S) shows how a workforce plan reads on the map. It is a model: no host company relationship is implied. See [docs/pilot-model.md](docs/pilot-model.md).
+
+## Run it
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000. Or open `index.html` directly in any browser. No install, no network calls. Use "Download data (JSON)" to export the graph in an open format.
-
-## What is in the map
-
-| Layer | Content | Status | Status % |
-|---|---|---|---|
-| Company, subsystems | Public descriptions of the company and its subsystems | Built | 100% |
-| Organisations | Named suppliers, candidates, funders and partners, with ownership-and-control notes and "To verify" where unchecked | Built | 100% |
-| Inputs | Input categories with customs (HS) codes, mappings marked "to verify"; Atlas of Economic Complexity data (CC0, HS92 4-digit, 2024, retrieved 6 Dec 2026): complexity index, top exporters with shares, Canada's rank | Built | 100% |
-| Jurisdictions | Each organisation linked to the jurisdiction that owns and controls it; foreign parents ringed | Built | 100% |
-| Other countries' chains | Contribute under `data/` with a provenance file | Planned (undated) | 0% |
-| Workforce roles | Public job-board roles, including the Supply Chain and Procurement Manager role | Built | 100% |
-| Home lenses | Capital, Critical input, Supply node, Value at risk, Time. Value at risk shows only an observable fact (foreign parent on record); no scores | Built (scoring Planned) | 83% (5 of 6) |
-| Explorer loop | Sense, Make sense, Decide, Act, Learn are clickable. Sense opens the cluster picker; Make sense opens a node card; Decide shows the Build, Partner or Buy position on record; Act and Learn describe their Planned steps | Sense and Make sense Built; Decide In build; Act and Learn Planned | 40% (2 of 5) |
-| Modelled capital ranges | Yearly capital ranges and FID, COD and launch milestones, placed by date on the Time lens. They are Element Ventures estimates (evidence tier S, speculative), not company statements and not forecasts of any firm's spending. The stated public capital need (about C$500M over 5 to 10 years, tier AS, to verify at source) is shown separately | Built (as at 6 Dec 2026) | 100% |
-| Guided walk | Opens on Canada, then the five workflows through Sense, Make sense, Decide, Act and Learn, then the Auto-Space Launch Pilot (modelled) and reference launchers (SpaceX, Blue Origin, ULA, Rocket Lab, Relativity: public facts only, each sourced and dated). Skip any time; free exploring stays open | Built | 100% |
-| Auto-Space Launch Pilot (modelled) | A modelled launch pilot at a candidate automotive host site: an automotive and space R&D and manufacturing site with a workforce training and simulation facility, 19 synthetic competency models from `workforce-efile/`, and a workspace for workforce, skills gaps, plan and finances. The workforce figure (about 380 roles by 2032) is modelled from the MLV reference model (tier S), not a plan of any host company or launch company. A training and simulation model compares cost, efficiency and engineering speed to market (direction only, no figures published) against a modelled orbital MLV target of 2030, which differs from the company-stated 2032. Simulation Canada, CAE, Calian and Cohere are named as stakeholders only, with no relationship implied. Skills gaps, plan and finances are Planned. Twelve organisations appear as candidate placeholders for founding seats (CRC, Reaction Dynamics, NordSpace, Launch Canada, NASI, 3 Canadian Space Division, Pratt & Whitney Canada, MDA Space, Kepler, NorthStar, Magellan, Calian); no seat is signed and no approach is implied. Entity names are used for identification only and imply no relationship or endorsement (see the viewer footnote) | Built (tier S) | 63% (5 of 8) |
-| Role views | Procurement, chief-of-staff and executive-objectives views (illustrative) | Built (preview) | 100% (preview) |
-| Alerts, what-if scenarios, record editing | | Planned (undated) | 0% (0 of 3) |
-| Privacy-preserving contribution route | An optional way for organisations to contribute evidence without handing over raw records, using federated learning with poisoning defence, designed for pre- and post-quantum security in regulated systems. Interface stub only; no method published | R&D, TRL 4 to 5, in build | Not scored (R&D) |
-
-**Status % reads as scope built, not data coverage.** Each figure is the share of a layer's stated components that are Built on 7 Dec 2026 (Built components divided by stated components). Eight of 13 scored layers are fully built, three are partial and two have not started; the privacy-preserving route is R&D and carries no percentage. A built layer is still a seed map, not a census. Coverage outside Canada and the US is thin.
-
-**Registry node.** Ford Motor Company of Canada, Ltd. is Backbone record RG-0175 (public source: NHTSA manufacturer record; parent Ford Motor Company, reported, 7 Dec 2026). It is named as a candidate host-site operator for the Auto-Space Launch Pilot, as a registry node only: no relationship, engagement or endorsement is asserted.
-
-**Automotive crossover.** Seven of the 16 Atlas product classes (pumps and impellers 8413, valves 8481, bearings 8482, seals 8484, magnets 8505, aluminium 7601, chips 8542) link to both the pilot's automotive line and its space hall as inferred overlaps, to verify. A shared product class shows where the two lines draw on the same supply base. It does not show that any firm supplies either line. Twelve of the 19 competency roles (for example propulsion engineer, aerospace welder, additive manufacturing technician) link to the classes they work with, as inferred links from the occupation title, to verify. Adding automotive-only classes (for example HS 8708, vehicle parts) needs a further Atlas pull.
+Then open http://localhost:8000. Or open `index.html` directly in any browser. Use "Download data (JSON)" to export the graph in an open format.
 
 ## Naming a company
 
@@ -81,13 +58,7 @@ Open (Apache-2.0 code, OGL-Canada-2.0 data): grammar, schema, validator, this vi
 
 The code and the data licences are separate. See NOTICE and LICENSING.md. The code has no AGPL dependency: it is plain JavaScript in one file.
 
-## Crosswalk
-
-See [docs/crosswalk.md](docs/crosswalk.md) for how records map to FollowTheMoney, the Beneficial Ownership Data Standard and the Legal Entity Identifier.
-
-## Positioning and outreach
-
-See [docs/positioning-and-outreach.md](docs/positioning-and-outreach.md) for message pillars, audiences, the search, bot and social procedure, and the v10 demo reel plan.
+See also [docs/crosswalk.md](docs/crosswalk.md) (mapping to FollowTheMoney, the Beneficial Ownership Data Standard and the Legal Entity Identifier) and [docs/positioning-and-outreach.md](docs/positioning-and-outreach.md).
 
 ## The trade
 
