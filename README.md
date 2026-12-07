@@ -79,6 +79,14 @@ The code and the data licences are separate. See NOTICE and LICENSING.md. The co
 
 See [docs/crosswalk.md](docs/crosswalk.md) for how records map to FollowTheMoney, the Beneficial Ownership Data Standard and the Legal Entity Identifier.
 
+## The trade
+
+| | Gives | Gets |
+|---|---|---|
+| An organisation | Runs it on its own machine. May share public-source records or corrections. Keeps its own data local | A dated, graded public map to start from, with its own data on top. No server, account or outbound calls |
+| A contributor | A cited public-source record, a correction or code. Signs the CLA once. Contributions are unpaid; there are no bounties | Credit in the repository history. A map that others correct and extend. A shared record format |
+| Together | Evidence, dated and cited | One open, evidence-graded picture of the space supply chain, with a right of correction for every record. Mapping only: no ratings, criteria or prices |
+
 ## Contributing
 
 Contributions arrive as structured records, each with an ID, a public source, an as-of date and an evidence grade, and pass maintainer review (the pattern used by open supply-map projects). Read CONTRIBUTING.md and CONTRIBUTION-SCOPE.md. Sign the CLA on your first pull request. Export-control questions follow EXPORT-CONTROL.md. A contribution never carries ratings, criteria or client material. No steering committee exists yet. Useful first contributions: a public citation for a record, a customs-code check, a missing public supplier, a translation of a source.
