@@ -18,6 +18,9 @@ Any organisation in the space supply chain (a launch company such as Canada Rock
 - **Your own data on top, kept local.** The Palette icons (supplier, part, service, technology, input, compliance) add your records to the map for the session. Link each to any object and to one of the five workflows, and set its export status and compliance status. Records stay in your browser tab; export them as JSON to keep them. Nothing is uploaded.
 - **Drill-down from any object.** The node card steps through subsystem, supplier, input, customs code, part, service and technology, then export and compliance status, by icon.
 - **A shared grammar.** Exported records follow the repository's record pattern, so a contribution to the open map can start from your export once you choose to share it.
+- **Ownership and control beyond shares.** Records can carry related-party and governance signals (shared director, shared registered office, nominee) as graded indicators, never determinations. See [docs/ownership-and-control.md](docs/ownership-and-control.md).
+- **Chokepoints and the exploded view.** Additive manufacturing, raw materials, bearings and seals, competitor or adversary dependency, and workforce simulation are mapped as bottlenecks with Build, Partner or Buy options. The turbopump shows reference-model part codes and names only.
+- **Your notes tools.** Export any object as Markdown for Foam or SilverBullet: [docs/notes-integration.md](docs/notes-integration.md).
 - **Planned, not built:** API feeds and agent-proposed records (shown as disabled icons), and scoring (Planned, undated).
 
 ## Run it (one command)
