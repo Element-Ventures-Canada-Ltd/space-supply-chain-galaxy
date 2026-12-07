@@ -87,6 +87,8 @@ See [docs/crosswalk.md](docs/crosswalk.md) for how records map to FollowTheMoney
 
 ## Positioning and outreach
 
+Demo reel (v10.1, 4 min 25 s, captioned): [docs/media/v10.1-demo-reel.mp4](docs/media/v10.1-demo-reel.mp4).
+
 See [docs/positioning-and-outreach.md](docs/positioning-and-outreach.md) for message pillars, audiences, the search, bot and social procedure, and the v10 demo reel plan.
 
 ## The trade

@@ -86,9 +86,9 @@ Three pillars, mutually exclusive, together covering what a reader needs to deci
 ## 6. Demo reel (v10)
 
 - **Role:** the v10 reel is the one-minute proof for Runners and Readers. It follows the guided walk: Canada, the five workflows (Sense, Make sense, Decide, Act, Learn), then the Auto-Space Launch Pilot (modelled) and the reference launchers.
-- **Hosting:** the reel is hosted in this repository at `docs/media/v10-demo-reel.mp4` (12 MB, 4 min 35 s, 1600 by 900, no audio track). Do not link a private address from this repository.
+- **Hosting:** the reel is hosted in this repository at [`docs/media/v10.1-demo-reel.mp4`](media/v10.1-demo-reel.mp4) (9 MB, 4 min 25 s, 1600 by 900, captioned, no audio track). Do not link a private address from this repository.
 - **Cut rules:** show only public-source records; keep the "modelled, tier S" label on screen for the pilot; end on the "not a census" line and the repository address.
-- **Status:** file added 7 Dec 2026. It still shows the earlier pilot name and a named host company in some frames; re-record or caption before external promotion.
+- **Status:** v10.1 recorded 7 Dec 2026 from the current viewer (35-step guided walk, then the automotive crossover and competency-role links). It replaces v10, which showed the earlier pilot name. Add narration before external promotion.
 
 ## 7. Checks before this note changes
 
