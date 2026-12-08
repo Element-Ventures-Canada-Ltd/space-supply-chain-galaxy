@@ -12,7 +12,7 @@ The Canadian Department of National Defence Supply Chain Control Tower request f
 | Sources: number, provenance, refresh | Public sources cited per record; refresh is manual | Built (manual) |
 | Confidence testing | Evidence grade and date; no third-party testing on record | Built (partial) |
 | Open formats and export of raw data | YAML, JSON Schema, JSON export from the viewer | Built |
-| Accessibility, no install | Single HTML file, works offline | Built |
+| Accessibility, no install | Single HTML file, no install | Built |
 | Risk assessment, scenarios, alerts, mitigation | Not in the open tier | Planned (undated) |
 | Data and digital sovereignty, security measures | Open code runs on any host; hosting claims belong to a deployment, not to this repository | To verify |
 | AI and machine-learning use | The viewer contains no model and sends no data anywhere | Built |

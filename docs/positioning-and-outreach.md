@@ -6,7 +6,7 @@ This note sets how the project describes itself and how it is found. It holds no
 
 ## 1. The argument in one pyramid
 
-**Governing thought.** Space supply chains are opaque at the point that matters: who owns and controls each supplier. An open, evidence-graded map that any organisation can run offline closes that gap without asking anyone to hand over data.
+**Governing thought.** Space supply chains are opaque at the point that matters: who owns and controls each supplier. An open, evidence-graded map that any organisation can run locally closes that gap without asking anyone to hand over data.
 
 | Key line | Supporting points (each checkable in the repository) |
 |---|---|
@@ -24,7 +24,7 @@ Three pillars, mutually exclusive, together covering what a reader needs to deci
 |---|---|---|---|
 | **Evidence** | Can I trust a record? | Grade, as-at date and source on every object | "verified", "audited", "complete" |
 | **Control** | Who really owns this supplier? | Jurisdiction diamonds; foreign parents ringed | "risk score", "rating", "determination" |
-| **Sovereignty of use** | What happens to my data? | Offline, no account, local export | "platform", "cloud", "we host" |
+| **Sovereignty of use** | What happens to my data? | No account, local export | "platform", "cloud", "we host" |
 
 ## 3. Audiences (MECE by relationship to the map)
 
@@ -49,8 +49,8 @@ Three pillars, mutually exclusive, together covering what a reader needs to deci
 ### 5.1 Search (SEO)
 
 - **Primary term set:** "space supply chain map", "launch supply chain ownership and control", "open supply chain knowledge graph", "Canadian space sector registry". Use each once in the README opening, the repository description and the social preview.
-- **Repository description (350 characters or fewer):** "Open, offline map of space and launch supply chains: who supplies what, who owns and controls each supplier, and the evidence behind every record. Public sources only."
-- **Topics:** space, supply-chain, knowledge-graph, open-data, ownership-and-control, canada, offline-first.
+- **Repository description (350 characters or fewer):** "Open map of space and launch supply chains: who supplies what, who owns and controls each supplier, and the evidence behind every record. Public sources only."
+- **Topics:** space, supply-chain, knowledge-graph, open-data, ownership-and-control, canada.
 - **Social preview:** keep `brand/social-preview-2560x1280.png`; do not recolour the mark (see `brand/README.md`).
 - **Structure:** one H1, action-title H2s, tables with a takeaway line. Add `CITATION.cff` so the project is cited the same way every time.
 
