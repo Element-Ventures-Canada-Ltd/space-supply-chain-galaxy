@@ -107,7 +107,7 @@ const TN={"cmp": "Milestone (modelled)","fund": "Funder or capital","card": "Ris
 const CN={C:'Worked example',G:'Registry',U:'US launchers',T:'Global trade',F:'Illustrative facility',B:'Backbone registry'};
 let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
 const nodes=D.nodes,links=D.links,byId={};nodes.forEach(n=>byId[n.id]=n);
-const ANC={C:[-480,-60],G:[380,-120],U:[-20,420],T:[520,430],F:[-40,-420],B:[-700,-500]};
+const ANC={C:[-130,-150],G:[380,-120],U:[-20,420],T:[520,430],F:[-40,-420],B:[-700,-500]};
 nodes.forEach(n=>{const a=ANC[n.c[0]],ang=rnd()*6.283,r=60+rnd()*200*(n.c[0]==='B'?2.6:1);n.x=a[0]+Math.cos(ang)*r;n.y=a[1]+Math.sin(ang)*r;n.vx=n.vy=0;n.ph=rnd()*6.28;
  n.size=n.t==='co'?15:n.t==='sub'||n.big?10:n.t==='card'?7:n.t==='pool'?10:n.t==='in'?5:n.t==='cmp'?7:5.5;n.pin=n.t==='co';if(n.pin){n.x=ANC[n.c[0]][0];n.y=ANC[n.c[0]][1]}
  n.shared=n.c.length>1&&n.t!=='in'});
