@@ -32,9 +32,10 @@ Organisation database  --(read-only query)-->  Connector (on their computer)
                                      Map: "Your data" layer, graded and dated
 ```
 
-1. **Connector** (`tools/feed-connector.py`, phase 2). Runs a SQL query file the organisation writes, maps columns to the record schema, validates, and writes `feeds/<name>.json` plus `feeds/index.json`. Uses a read-only database account. Credentials come from environment variables or the operating system's credential store, never from a file in the repository.
-2. **Local server** (`tools/serve-map.ps1`, extended). Adds one allowlisted route, `GET /feed/[A-Za-z0-9._-]+\.json`, served from the `feeds/` folder. Stays GET-only and bound to `127.0.0.1`.
-3. **Map** (`index.html`). On load, fetches `/feed/index.json`. If present, it validates each record and merges it as a "Your data" layer, using the same fields, grades and dates as the "Add your data" form. If absent, the map behaves exactly as today.
+1. **Feed files** (phase 1). Users place CSV (default) or JSON files in `feeds/`. A blank `feeds/template.csv` ships with the column headers, so no one needs to know JSON.
+2. **Connector** (`tools/feed-connector.py`, phase 2). Runs a SQL query file the organisation writes, maps columns to the record schema, validates, and writes `feeds/<name>.json` plus `feeds/index.json`. Uses a read-only database account. Credentials come from environment variables or the operating system's credential store, never from a file in the repository.
+3. **Local server** (`tools/serve-map.ps1`, extended). Adds one allowlisted route, `GET /feed/[A-Za-z0-9._-]+\.json`, served from the `feeds/` folder. Stays GET-only and bound to `127.0.0.1`.
+4. **Map** (`index.html`). On load, fetches `/feed/index.json`. If present, it validates each record and merges it as a "Your data" layer, using the same fields, grades and dates as the "Add your data" form. If absent, the map behaves exactly as today.
 
 ## Record schema (`galaxy-feed/v1`)
 
@@ -46,7 +47,8 @@ Same fields as the "Add your data" form, so one format serves the form, the expo
 | `handling` | yes | Handling mark (on the file), for example `Unclassified — internal` |
 | `id` | yes | Stable ID from the source system |
 | `name` | yes | Text, up to 200 characters |
-| `linkTo` | no | ID of an existing map node, for example `crc` |
+| `linkTo` | no | ID of the record this one supplies: an existing map node (for example `crc`) or another record in the same feed. Chaining records builds tier 1 to tier N. |
+| `relation` | no | `supplies` (default), `owns`, `controls`, `funds`, `trains` |
 | `workflow` | no | `1` to `5` |
 | `grade` | yes | `speculative`, `inferred`, `reported`, `confirmed` |
 | `asAt` | yes | ISO date |
@@ -54,6 +56,17 @@ Same fields as the "Add your data" form, so one format serves the form, the expo
 | `hs` | no | Customs (HS) code |
 | `exportStatus` | no | `not-recorded`, `no-licence`, `licence-required`, `controlled`, `under-review` |
 | `compliance` | no | `not-recorded`, `evidence-on-file`, `gap-found`, `under-review` |
+
+**Tier 1 to tier N.** The feed builds supply chains of any depth. Each record names the record it supplies (`linkTo`). A supplier linked to a map node is tier 1. A supplier linked to that tier-1 record is tier 2, and so on to tier N. Users never type a tier number: the map computes it by counting links back to the prime or programme node, so tiers stay correct when a link is added or corrected. One CSV row is one link, so a deep chain is simply more rows.
+
+- **Drill-down.** Clicking a node opens its next tier down; the path back up stays visible. This extends the map's existing subsystem, supplier, input and customs-code drill-down past its current fixed depth.
+- **Weakest link wins.** A tier-N chain is only as strong as its weakest evidence grade and oldest as-at date; the map shows both for the whole path.
+- **Guards.** Loops (A supplies B supplies A) are flagged in the "Rejected" panel, not drawn. A record whose `linkTo` target is missing is shown as an orphan to fix. The view opens three tiers at a time to stay readable; deeper tiers open on click.
+- **Bottlenecks.** The existing bottleneck mark (single source, or no Canadian-controlled source) is applied at every tier, not only tier 1.
+
+**Formats.** CSV is the default: one row per record, headers matching the field names, UTF-8, with the handling mark in a first line `# Handling: ...`. JSON carries the same fields in a `records` array. Excel (.xlsx) is accepted from phase 2.
+
+**Handling mark.** A label that tells anyone holding the file how they may share it. Default for feed files: `Unclassified — internal` (not secret; for the owning organisation only). The owner may change it per file, for example to `Unclassified — public` before contributing to the open map. The map shows the mark on the "Your data" layer and carries it into every export. Files bearing any government security marking are rejected: that data stays out of this tool.
 
 Unknown fields are dropped. Records that fail validation are listed in a "Rejected" panel with the reason. They are not drawn.
 
@@ -65,6 +78,7 @@ Unknown fields are dropped. Records that fail validation are listed in a "Reject
 - **No credentials in the map, the feed files or the repository.** The connector reads them from the environment or the credential store.
 - **Never committed.** Add `feeds/` to `.gitignore`. The data-handling guard in CI should also fail any pull request that adds a file under `feeds/`.
 - **Render as text.** Feed values are escaped before display; no HTML from feed data reaches the page.
+- **CSV formula injection.** Cells beginning `=`, `+`, `-` or `@` are shown as text, and the leading character is neutralised on export, so a shared CSV cannot run a formula when opened in a spreadsheet.
 - **Size limits.** Cap each file (for example 20 MB) and each record count (for example 50,000), so a bad export cannot freeze the map.
 - **Export control.** Records marked `controlled` or `licence-required` are drawn locally but left out of "Download data (JSON)" unless the user confirms it. Any export keeps the file's handling mark.
 
@@ -72,13 +86,23 @@ Unknown fields are dropped. Records that fail validation are listed in a "Reject
 
 | Phase | Scope | Unlocks |
 |---|---|---|
-| 1. File drop | Server route, `.gitignore`, map loader and validator, "Rejected" panel. Users write `feeds/*.json` by hand or from any CSV export. | Any organisation can load its own data the same day. |
-| 2. Connector kit | `tools/feed-connector.py` with a sample query file; reads PostgreSQL, SQL Server and any ODBC source; writes `galaxy-feed/v1`. Tests in `tools/`. | Repeatable pulls straight from their database. |
+| 1. File drop | Server route, `.gitignore`, `feeds/template.csv`, CSV and JSON loader and validator, "Rejected" panel. Users fill the template or export CSV from Excel or their ERP. | Any organisation can load its own data the same day. |
+| 2. Connector kit | `tools/feed-connector.py` with a sample query file; writes `galaxy-feed/v1`; adds Excel (.xlsx) input. Sources in priority order below. Tests in `tools/`. | Repeatable pulls straight from their database. |
 | 3. Live refresh | Map re-reads `index.json` on a timer (ETag); the connector runs on a schedule. The Time lens shows what changed. | Feeds the planned **Learn** stage: re-graded links with new as-at dates. |
 | Later | Optional, consented contribution of selected records to the public map, by pull request as today. Still no hosted API. | Community growth without EV holding data. |
 
-## Open decisions for the owner
+## Decisions (owner, 9 Dec 2026)
 
-- Default handling mark for feed files.
-- Which databases the phase 2 connector supports first.
-- Whether phase 1 also accepts CSV directly, or JSON only.
+1. **Formats.** Phase 1 accepts CSV and JSON. CSV is the default, with a blank template. Excel (.xlsx) follows in phase 2.
+2. **Default handling mark.** `Unclassified — internal`, changeable per file by the owner.
+3. **Connector sources, in order.** Order reflects the expected users (Canadian launch firms, mid-size suppliers and machine shops, government buyers); it is an Element Ventures judgment, not market-share data.
+
+| Priority | Source | Why |
+|---|---|---|
+| 1 | Excel / CSV export | Every supplier can produce it, whatever system they run. Phase 1. |
+| 2 | Microsoft SQL Server | Common database behind mid-market manufacturing ERP systems (for example Dynamics, Epicor, SYSPRO, SAP Business One), where supplier, part and purchase-order data usually sits. |
+| 3 | PostgreSQL | Common in newer firms' own systems and the likely choice for Element Ventures tools. |
+| 4 | Generic ODBC | One driver path for Oracle, MySQL and others without per-database code. |
+| Later | Cloud systems (for example SAP S/4HANA Cloud, NetSuite, Salesforce) | Web APIs with their own sign-in handling, not databases. Deferred until a user asks. |
+
+The connector uses a read-only login and runs only the query the organisation writes. It never touches an ERP's write paths.
