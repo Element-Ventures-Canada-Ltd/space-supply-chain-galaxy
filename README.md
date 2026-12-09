@@ -37,6 +37,10 @@ Then open http://localhost:8000. Or open `index.html` directly in any browser. U
 
 On Windows, the notes vault opens with one double-click on `Start Supply Chain Galaxy.cmd`. Check what you download first: [Verify before you run](docs/verify-and-bill-of-materials.md).
 
+## Ownership layer
+
+An ownership layer lists who owns and controls each entry, with the jurisdiction of ownership and control, the evidence tier and the as-at date: [ownership-layer.html](ownership-layer.html), [data/backbone_ownership_layer.json](data/backbone_ownership_layer.json), [docs/ownership-layer.md](docs/ownership-layer.md). 11 entries, 9 Dec 2026.
+
 ## Naming a company
 
 Real public names appear because the map records public facts with citations. A name is never a finding. Where a firm is only a candidate, the text says "candidate stakeholder". To correct or remove a record, open an issue or write to the address in SECURITY.md.
