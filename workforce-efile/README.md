@@ -4,6 +4,10 @@ Handling: Unclassified — public
 
 An open schema for recording, in one traceable file, how a person's workplace competence is assessed in simulation and supervised practice: occupations, competency models, a 0 to 3 scoring rubric with critical-failure rules, scenarios, fixtures, assessments, review packets and credential decisions. Built for space and healthcare workforces. Status (6 Dec 2026): schema, validator and synthetic fixtures Built. No real learners, assessors or employers are in this repository, and no issuer, partner or sponsor has accepted it.
 
+## Canonical home
+
+The canonical home of the E-FILE schema is the Workforce Simulation Accreditation Map repository of Element Ventures (Canada) Ltd. (Built 9 Dec 2026: core schema, evidence block, validator and report card). Health and defence workforces share one schema there. This folder is the earlier synthetic demonstrator and is kept for reference. A link to the repository will be added when it opens to the public (Planned, undated).
+
 ## Run it
 
 ```bash
