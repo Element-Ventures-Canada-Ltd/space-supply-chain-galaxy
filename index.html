@@ -271,8 +271,8 @@ function addForm(type,link){const o=type||'supplier';sel=null;const base=link||(
  '<label>'+ic('export',16)+' Export status<select id="ux">'+XS.map((x,i)=>'<option value="'+i+'">'+x+'</option>').join('')+'</select></label>'+
  '<label>'+ic('compliance',16)+' Compliance<select id="uc">'+CS.map((x,i)=>'<option value="'+i+'">'+x+'</option>').join('')+'</select></label>'+
  '<button id="uadd" class="nb">'+ic('add',16)+' Add to the galaxy</button></div>'+
- '<div class="row" style="display:flex;gap:8px"><button class="ub" id="usv" title="Export my records (JSON)">'+ic('save',20)+'</button><button class="ub" id="uld" title="Load records (JSON)">'+ic('load',20)+'</button><input id="uf" type="file" accept=".json" style="display:none"><span class="ub dis" title="API feed (Planned)">'+ic('api',20)+'</span><span class="ub dis" title="Agent (Planned)">'+ic('agent',20)+'</span></div>'+
- '<p class="mut">API feeds and agents are Planned, undated. Your records export as JSON with a handling mark; nothing is sent anywhere.</p>';
+ '<div class="row" style="display:flex;gap:8px"><button class="ub" id="usv" title="Export my records (JSON)">'+ic('save',20)+'</button><button class="ub" id="uld" title="Load records (CSV or JSON)">'+ic('load',20)+'</button><input id="uf" type="file" accept=".json,.csv" style="display:none"><button class="ub" id="ufr" title="API feed: local folder (In build)">'+ic('api',20)+'</button><span class="ub dis" title="Agent (Planned)">'+ic('agent',20)+'</span></div>'+
+ '<p class="mut">Load records reads CSV or JSON. The API feed reads the feeds folder on this computer (In build). Agents are Planned, undated. Your records export as JSON with a handling mark; nothing is sent anywhere.</p>';
  const sel0=document.querySelector('#ul');const cur=window.__lastSel;if(cur&&byId[cur]&&cur!==lk)sel0.insertAdjacentHTML('beforeend','<option value="'+cur+'">'+esc(byId[cur].l.slice(0,60))+' (selected)</option>');
  let ty=o;const mark=()=>document.querySelectorAll('#atype .ub').forEach(b=>b.classList.toggle('on',b.dataset.k===ty));mark();
  document.querySelectorAll('#atype .ub').forEach(b=>b.onclick=()=>{ty=b.dataset.k;mark()});
@@ -280,10 +280,9 @@ function addForm(type,link){const o=type||'supplier';sel=null;const base=link||(
  const fmt=v=>{const d=new Date(v+'T00:00:00Z');return d.getUTCDate()+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.getUTCMonth()]+' '+d.getUTCFullYear()};
  document.getElementById('uadd').onclick=()=>{const nm=document.getElementById('un').value.trim();if(!nm){document.getElementById('un').focus();return}
   const n=addUser({type:ty,name:nm,link:document.getElementById('ul').value,wf:document.getElementById('uw').value,grade:document.getElementById('ug').value,asat:fmt(document.getElementById('ud').value||dt.toISOString().slice(0,10)),source:document.getElementById('us').value.trim(),hs:document.getElementById('uh').value.trim(),xs:+document.getElementById('ux').value,cs:+document.getElementById('uc').value});select(n)};
- document.getElementById('usv').onclick=()=>{const rec=UREC.map(n=>({id:n.id,type:n.utype,name:n.l,grade:n.g,as_at:n.a,source:n.s,hs:n.hs.length?n.hs[0][0]:'',export_status:XS[n.xs],compliance_status:CS[n.cs],workflow:n.wf,links:nb[n.id].map(p=>p[0].id)}));
-  const b=new Blob([JSON.stringify({handling:'User-supplied, unverified, not a determination. Generated in a browser session.',records:rec},null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-galaxy-records.json';a.click()};
+ document.getElementById('usv').onclick=()=>{const up=n=>nb[n.id].filter(p=>p[1].a===n.id);const ctl=n=>n.xs===2||n.xs===3,keep=!UREC.some(ctl)||confirm('Some records are marked Licence required or Controlled item. Select OK to include them in the export file, or Cancel to leave them out.');const rec=UREC.filter(n=>keep||!ctl(n)).map(n=>({id:n.fid||n.id,type:n.utype,name:n.l,link:(up(n)[0]||[{}])[0].fid||(up(n)[0]||[{}])[0].id||'',relation:(up(n)[0]||[0,{}])[1].lab||'supplies',tier:n.tier==null?'':n.tier,grade:n.g,as_at:n.a,source:n.s,hs:n.hs.length?n.hs[0][0]:'',export_status:XS[n.xs],compliance_status:CS[n.cs],workflow:n.wf,links:up(n).map(p=>p[0].fid||p[0].id)}));const b=new Blob([JSON.stringify({schema:'galaxy-feed/v1',handling:'Unclassified — internal',note:'User-supplied, unverified, not a determination. Generated in a browser session.',records:rec},null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-galaxy-records.json';a.click()};
  document.getElementById('uld').onclick=()=>document.getElementById('uf').click();
- document.getElementById('uf').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const j=JSON.parse(t);(j.records||[]).slice(0,200).forEach(r=>{if(!r.name||!UT[r.type])return;addUser({type:r.type,name:String(r.name).slice(0,120),link:(byId[(r.links||[])[0]]?r.links[0]:''),wf:r.workflow||'',grade:'SIRC'.includes(r.grade)&&r.grade?r.grade:'S',asat:String(r.as_at||'').slice(0,20),source:String(r.source||'').slice(0,300),hs:String(r.hs||'').slice(0,10),xs:Math.max(0,XS.indexOf(r.export_status)),cs:Math.max(0,CS.indexOf(r.compliance_status))})});panel()}catch(x){document.getElementById('uf').value=''}})}}
+ document.getElementById('uf').onchange=e=>{const f=e.target.files[0];if(!f)return;if(f.size>20e6){document.getElementById('uf').value='';return}f.text().then(t=>{loadFeedText(f.name,t,'Load records: '+f.name.slice(0,80));document.getElementById('uf').value=''})};document.getElementById('ufr').onclick=()=>feedReport()}
 const STG=[['sub','Subsystem',n=>n.t==='sub'],['supplier','Supplier',n=>n.t==='org'||n.t==='co'],['input','Input',n=>n.t==='in'],['hs','Customs code',n=>n.hs&&n.hs.length],['part','Part',n=>n.t==='part'],['service','Service',n=>n.t==='svc'],['tech','Technology',n=>n.t==='tech']];
 window.drill=function(n){window.__lastSel=n.id;const here=[n,...nb[n.id].map(p=>p[0])];
  let h='<div class="row"><b>Drill down</b><div class="dr">'+STG.map(([k,l,f])=>{const m=here.filter(f);return '<button class="ub'+(m.length?'':' dis')+'" data-s="'+k+'" title="'+l+(m.length?' ('+m.length+')':' (none on record)')+'">'+ic(k,20)+(m.length?'<i>'+m.length+'</i>':'')+'</button>'}).join('')+
@@ -415,4 +414,112 @@ const b=document.createElement('button');b.textContent='Guided walk';b.onclick=w
 addEventListener('keydown',e=>{if(!active)return;if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1);if(e.key==='Escape')end()});
 window.startTour();
 })();
-</script><script>(function(){const f=()=>{const c=document.getElementById('cr');if(c)document.documentElement.style.setProperty('--crh',c.offsetHeight+'px')};addEventListener('resize',f);addEventListener('load',()=>{f();setTimeout(f,600)})})()</script></body></html>
+</script><script>(function(){const f=()=>{const c=document.getElementById('cr');if(c)document.documentElement.style.setProperty('--crh',c.offsetHeight+'px')};addEventListener('resize',f);addEventListener('load',()=>{f();setTimeout(f,600)})})()</script><script>
+/* Local feed, phase 1 (docs/api-feed.md). Reads CSV or JSON records from the feeds/ folder through the
+   local map server (127.0.0.1 only) and from "Load records". Records chain through `link` to build
+   tier 1 to tier N; the tier is computed, never typed. Nothing is sent anywhere. */
+(function(){
+const MAXREC=50000,DEFMARK='Unclassified — internal';
+const GOVMARK=/\b(top\s+secret|secret|protected\s*[abc]|confidential|noforn)\b/i;
+const GR={S:'S',I:'I',R:'R',C:'C',speculative:'S',inferred:'I',reported:'R',confirmed:'C'},GORD='SIRC';
+const REL=['supplies','owns','controls','funds','trains'];
+const FEED={files:[],ok:0,rej:[],ids:new Map()};window.FEED=FEED;
+const T=(v,n)=>String(v==null?'':v).trim().slice(0,n);
+/* RFC 4180 CSV: quoted fields, doubled quotes, CRLF. Lines starting with # are comments (handling mark). */
+function parseCSV(text){let mark='';const rows=[];let row=[],f='',q=false,i=0;text=text.replace(/^﻿/,'');
+ while(i<text.length&&text[i]==='#'){const e=text.indexOf('\n',i);const ln=text.slice(i+1,e<0?text.length:e).trim();const m=/^handling\s*:\s*(.+)$/i.exec(ln);if(m)mark=m[1].trim();i=e<0?text.length:e+1}
+ for(;i<text.length;i++){const ch=text[i];
+  if(q){if(ch==='"'){if(text[i+1]==='"'){f+='"';i++}else q=false}else f+=ch}
+  else if(ch==='"')q=true;else if(ch===','){row.push(f);f=''}
+  else if(ch==='\n'||ch==='\r'){if(ch==='\r'&&text[i+1]==='\n')i++;row.push(f);f='';if(row.some(x=>x.trim()))rows.push(row);row=[]}
+  else f+=ch}
+ row.push(f);if(row.some(x=>x.trim()))rows.push(row);
+ if(!rows.length)return{mark,records:[]};
+ const H=rows[0].map(h=>h.trim().toLowerCase().replace(/[\s-]+/g,'_'));
+ return{mark,records:rows.slice(1).map(r=>{const o={};H.forEach((h,j)=>{o[h]=r[j]==null?'':r[j]});return o})}}
+function parseJSON(text){const j=JSON.parse(text);const recs=Array.isArray(j)?j:(j.records||[]);
+ return{mark:T(j.handling,200),records:recs.map(r=>Object.assign({},r,{link:r.link!=null?r.link:(Array.isArray(r.links)?r.links[0]:''),extra:Array.isArray(r.links)?r.links.slice(1):[]}))}}
+window.parseFeed=function(name,text){return /\.csv$/i.test(name)?parseCSV(text):parseJSON(text)};
+function wfKey(v){v=T(v,40);if(!v)return'';if(/^[1-5]$/.test(v))return(WFS[+v-1]||{}).k||'';return WFS.some(w=>w.k===v)?v:''}
+function idx(list,v){v=T(v,40).toLowerCase();if(!v)return 0;const i=list.findIndex(x=>x.toLowerCase()===v||x.toLowerCase().replace(/\s+/g,'-')===v);return i<0?0:i}
+const XK=['not-recorded','no-licence','licence-required','controlled','under-review'],CK=['not-recorded','evidence-on-file','gap-found','under-review'];
+function xsOf(v){const k=XK.indexOf(T(v,40).toLowerCase());return k>=0?k:idx(XS,v)}
+function csOf(v){const k=CK.indexOf(T(v,40).toLowerCase());return k>=0?k:idx(CS,v)}
+/* Ingest one parsed file. Returns {ok, rejected:[{row,id,why}]}. */
+window.ingestRecords=function(parsed,origin){
+ const mark=parsed.mark||DEFMARK,rej=[],out={ok:0,rejected:rej,mark,origin};
+ if(GOVMARK.test(mark)){rej.push({row:0,id:'',why:'File carries a government security marking ("'+mark+'"). That data stays out of this tool.'});return out}
+ const recs=parsed.records.slice(0,MAXREC);if(parsed.records.length>MAXREC)rej.push({row:0,id:'',why:'Only the first '+MAXREC+' records were read.'});
+ /* Group rows by id: one row per link, so a supplier serving two customers is two rows. */
+ const G=new Map();recs.forEach((r,k)=>{const row=k+2;const id=T(r.id,80)||('row'+row),name=T(r.name,120);
+  if(!name){rej.push({row,id,why:'No name.'});return}
+  const gv=T(r.grade,20),g=GR[gv.toLowerCase()]||(gv.length===1?GR[gv.toUpperCase()]:'');if(!g){rej.push({row,id,why:'Evidence grade must be speculative, inferred, reported or confirmed.'});return}
+  const asat=T(r.as_at||r.asat,20);if(!asat){rej.push({row,id,why:'No as-at date.'});return}
+  const src=T(r.source,300);if(!src){rej.push({row,id,why:'No source.'});return}
+  const rel=T(r.relation,20).toLowerCase()||'supplies';if(!REL.includes(rel)){rej.push({row,id,why:'Relation must be one of: '+REL.join(', ')+'.'});return}
+  let e=G.get(id);if(!e){e={id,row,r:{type:UT[T(r.type,20).toLowerCase()]?T(r.type,20).toLowerCase():'supplier',name,wf:wfKey(r.workflow),grade:g,asat,source:src,hs:T(r.hs,10),xs:xsOf(r.export_status),cs:csOf(r.compliance_status)},to:[]};G.set(id,e)}
+  [T(r.link,80)].concat((r.extra||[]).map(x=>T(x,80))).forEach(t=>{if(t)e.to.push({t,rel,row})})});
+ /* Resolve in passes: a record is placed once one of its targets is on the map or already placed. */
+ const placed=new Map(),tgt=t=>placed.has(t)?placed.get(t):G.has(t)?null:(FEED.ids.get(t)||byId[t]||null);
+ let todo=[...G.values()],prog=true;
+ while(todo.length&&prog){prog=false;todo=todo.filter(e=>{
+  if(!e.to.length){e.to=[{t:'',rel:'supplies',row:e.row}]}
+  const first=e.to.find(x=>!x.t||tgt(x.t));if(!first)return true;
+  const base=first.t?tgt(first.t):null;
+  const n=addUser(Object.assign({},e.r,{link:base?base.id:''}));
+  n.d='From '+origin+'. Supplied by your organisation; not verified by Element Ventures. Not a determination.';n.feed=origin;n.fid=e.id;n.mark=mark;
+  const L0=links.find(l=>l.a===n.id&&(!base||l.b===base.id));if(L0)L0.lab=first.rel;
+  e.n=n;e.done=[first];placed.set(e.id,n);FEED.ids.set(e.id,n);out.ok++;prog=true;return false})}
+ todo.forEach(e=>{const miss=e.to.filter(x=>x.t&&!G.has(x.t)&&!FEED.ids.has(x.t)&&!byId[x.t]);
+  rej.push({row:e.row,id:e.id,why:miss.length?'Links to "'+miss[0].t+'", which is not on the map or in this file.':'Part of a loop (A supplies B supplies A). Break the loop to place it.'})});
+ /* Extra links (second customer, owner, funder) once every record is placed. */
+ G.forEach(e=>{if(!e.n)return;e.to.forEach(x=>{if(e.done.includes(x)||!x.t)return;const B=tgt(x.t);if(!B){rej.push({row:x.row,id:e.id,why:'Extra link to "'+x.t+'" not found; record kept, link skipped.'});return}
+  if(B===e.n||isAbove(B,e.n)){rej.push({row:x.row,id:e.id,why:'Link to "'+x.t+'" would make a loop; skipped.'});return}
+  const l={a:e.n.id,b:B.id,k:'own',g:e.n.g,i:0,lab:x.rel,A:e.n,B};links.push(l);nb[l.a].push([B,l]);nb[l.b].push([e.n,l])})});
+ retier();return out};
+/* Tier = links back to the nearest node that is not your data. Map nodes are tier 0. */
+function ups(n){return(nb[n.id]||[]).filter(([o,l])=>l.a===n.id&&l.lab!=='workflow').map(([o])=>o)}
+function downs(n){return(nb[n.id]||[]).filter(([o,l])=>l.b===n.id&&l.lab!=='workflow'&&o.c&&o.c.includes('M')).map(([o,l])=>[o,l])}
+function isAbove(a,b){const seen=new Set(),st=[a];while(st.length){const x=st.pop();if(x===b)return true;if(seen.has(x.id))continue;seen.add(x.id);ups(x).forEach(y=>st.push(y))}return false}
+function retier(){const U=nodes.filter(n=>n.c.includes('M'));U.forEach(n=>n.tier=null);let ch=true,k=0;
+ while(ch&&k++<200){ch=false;U.forEach(n=>{let best=null;ups(n).forEach(p=>{const t=p.c.includes('M')?p.tier:0;if(t!=null&&(best==null||t+1<best))best=t+1});if(best!=null&&best!==n.tier){n.tier=best;ch=true}})}}
+window.retierFeed=retier;
+/* Path up to the map, with the weakest grade and oldest date along it. */
+function pathUp(n){const P=[n];let x=n,g=0;while(x.c.includes('M')&&g++<100){const u=ups(x).sort((a,b)=>(a.c.includes('M')?a.tier:0)-(b.c.includes('M')?b.tier:0))[0];if(!u)break;P.push(u);x=u}return P}
+function feedRow(n){const P=pathUp(n),U=P.filter(p=>p.c.includes('M'));
+ const wg=U.reduce((m,p)=>GORD.indexOf(p.g)<GORD.indexOf(m)?p.g:m,'C');
+ const dates=U.map(p=>p.a).filter(Boolean).sort(),old=dates[0]||'undated';
+ const D=downs(n),rel=(l)=>esc(l.lab||'supplies');
+ let h='<div class="row" id="feedrow"><b>Tier '+(n.tier==null?'unplaced':n.tier)+(P.length>1?' to '+esc(P[P.length-1].l):'')+'</b>';
+ h+='<div class="mut">Path: '+P.slice().reverse().map((p,i)=>i===P.length-1?'<b>'+esc(p.l)+'</b>':'<a href="#" data-go="'+esc(p.id)+'">'+esc(p.l)+'</a>').join(' &rsaquo; ')+'</div>';
+ h+='<div class="mut">Whole path: weakest grade '+esc(GN[wg]||wg)+', oldest as-at '+esc(old)+'.</div>';
+ if(n.mark)h+='<div class="mut">Handling: '+esc(n.mark)+(n.feed?' · '+esc(n.feed):'')+'</div>';
+ const sup=D.filter(([o,l])=>(l.lab||'supplies')==='supplies');
+ if(sup.length===1)h+='<div class="mut"><span style="color:#B3261E;font-weight:700">!</span> Single source on record at the next tier down.</div>';
+ if(D.length){h+='<div style="margin-top:6px"><b>Next tier down (tier '+((n.tier||0)+1)+')</b></div>'+D.map(([o,l])=>'<button class="nb" data-go="'+esc(o.id)+'">'+esc(o.l)+' <span class="mut">· '+rel(l)+'</span></button>').join('')}
+ else h+='<div class="mut">No deeper tier on record. Add rows that link to "'+esc(n.fid||n.id)+'" to go down.</div>';
+ return h+'</div>'}
+function mapRow(n){const D=downs(n);if(!D.length)return'';return '<div class="row" id="feedrow"><b>Your data: tier 1 below this node</b>'+D.map(([o,l])=>'<button class="nb" data-go="'+esc(o.id)+'">'+esc(o.l)+' <span class="mut">· '+esc(l.lab||'supplies')+'</span></button>').join('')+'</div>'}
+const P0=window.panel;window.panel=panel=function(){P0.apply(this,arguments);const s=document.getElementById('side');if(!s||!sel||!s.firstElementChild)return;
+ const h=sel.c.includes('M')?feedRow(sel):mapRow(sel);if(!h)return;const d=document.createElement('div');d.innerHTML=h;const box=d.firstElementChild;
+ const h2=s.querySelector('h2');(h2&&h2.nextElementSibling?h2.nextElementSibling:s.firstElementChild).after(box);
+ box.querySelectorAll('[data-go]').forEach(a=>a.onclick=ev=>{ev.preventDefault();const t=byId[a.dataset.go];if(t)select(t)})};
+/* Report of what loaded and what was rejected. */
+window.feedReport=function(){sel=null;const s=document.getElementById('side');
+ let h='<h2>Your feed</h2><p class="mut">Read from the feeds folder on this computer, or from Load records. Nothing is uploaded.</p>';
+ FEED.files.forEach(f=>{h+='<div class="row"><b>'+esc(f.origin)+'</b><span class="mut">Handling: '+esc(f.mark)+' · '+f.ok+' placed, '+f.rejected.length+' rejected</span>'+(f.rejected.length?'<ul style="margin:6px 0 0;padding-left:18px;font-size:13px">'+f.rejected.slice(0,200).map(r=>'<li>'+(r.row?'Row '+r.row+(r.id?' ('+esc(r.id)+')':'')+': ':'')+esc(r.why)+'</li>').join('')+'</ul>':'')+'</div>'});
+ if(!FEED.files.length)h+='<p class="mut">No feed files found. Put CSV or JSON files in the feeds folder, using feeds/template.csv, then reload.</p>';
+ s.innerHTML=h};
+function note(res){FEED.files.push(res);FEED.ok+=res.ok;FEED.rej.push(...res.rejected);
+ let b=document.getElementById('feedbtn');if(!b){b=document.createElement('button');b.id='feedbtn';b.type='button';b.onclick=window.feedReport;const fl=document.getElementById('flt');if(fl)fl.appendChild(b)}
+ b.title='Feed report: '+FEED.ok+' placed, '+FEED.rej.length+' rejected';b.innerHTML=ic('api',22)+'<span>Feed</span><small>'+FEED.ok+' in'+(FEED.rej.length?' · '+FEED.rej.length+' out':'')+'</small>';if(FEED.rej.length)b.style.borderColor='#B3261E'}
+window.loadFeedText=function(name,text,origin){let res;try{res=ingestRecords(parseFeed(name,text),origin||name)}catch(e){res={ok:0,rejected:[{row:0,id:'',why:'Could not read the file: '+String(e.message||e).slice(0,120)}],mark:'',origin:origin||name}}note(res);if(typeof panel==='function')panel();return res};
+/* API feed tile: Planned -> In build (local folder). */
+document.querySelectorAll('#pal button.pt, #rail button.pt').forEach(b=>{if(b.title===IL.api){b.title='API feed: local folder (In build)';const e=b.querySelector('em');if(e)e.textContent='In build';b.onclick=window.feedReport}});
+/* Local server only: list feeds/, then read each file. Absent anywhere else, so a hosted copy is unchanged. */
+if(/^https?:$/.test(location.protocol)&&/^(127\.0\.0\.1|localhost)$/.test(location.hostname)){
+ fetch('/feed/',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!Array.isArray(j.files))return;
+  return j.files.filter(f=>/^[A-Za-z0-9._-]+\.(csv|json)$/i.test(f.name)).reduce((p,f)=>p.then(()=>fetch('/feed/'+encodeURIComponent(f.name),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{if(t)loadFeedText(f.name,t,'feeds/'+f.name)})),Promise.resolve())}).catch(()=>{})}
+})();
+</script>
+</body></html>

@@ -1,0 +1,6 @@
+# Handling: Unclassified - public
+# Your own feed files stay on your computer. Only the template and the guide are tracked.
+feeds/*
+!feeds/README.md
+!feeds/template.csv
+__pycache__/

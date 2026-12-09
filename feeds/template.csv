@@ -1,0 +1,5 @@
+# Handling: Unclassified — internal
+id,type,name,link,relation,grade,as_at,source,hs,export_status,compliance_status,workflow
+EXAMPLE-T1,supplier,EXAMPLE Tier 1 Machining Ltd (delete this row),crc-pr,supplies,reported,2026-12-01,Purchase order PO-0001,8412,no-licence,evidence-on-file,1
+EXAMPLE-T2,supplier,EXAMPLE Tier 2 Castings Inc (delete this row),EXAMPLE-T1,supplies,inferred,2026-11-15,Supplier questionnaire,7325,not-recorded,not-recorded,1
+EXAMPLE-T3,input,EXAMPLE Tier 3 Nickel alloy bar (delete this row),EXAMPLE-T2,supplies,speculative,2026-10-01,Mill certificate,7505,not-recorded,not-recorded,1
