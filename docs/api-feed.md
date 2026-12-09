@@ -2,7 +2,7 @@ Handling: Unclassified — public
 
 # API feed: local-only design (recommended)
 
-Status: design, for owner review. The `API feed` tile stays **Planned** until phase 1 ships.
+Status: phase 1 (file drop) built; the `API feed` tile reads **In build**. Phases 2 and 3 are design only.
 
 ## Answer first
 
@@ -39,29 +39,30 @@ Organisation database  --(read-only query)-->  Connector (on their computer)
 
 ## Record schema (`galaxy-feed/v1`)
 
-Same fields as the "Add your data" form, so one format serves the form, the export and the feed.
+Same fields as the "Add your data" form and its "Export my records" file, so one format serves the form, the export and the feed. Field names are the ones the map already exports. The user guide is `feeds/README.md`.
 
 | Field | Required | Values |
 |---|---|---|
 | `schema` | yes | `galaxy-feed/v1` (on the file) |
 | `handling` | yes | Handling mark (on the file), for example `Unclassified — internal` |
 | `id` | yes | Stable ID from the source system |
-| `name` | yes | Text, up to 200 characters |
-| `linkTo` | no | ID of the record this one supplies: an existing map node (for example `crc`) or another record in the same feed. Chaining records builds tier 1 to tier N. |
+| `type` | no | `supplier` (default), `part`, `service`, `tech`, `input`, `compliance` |
+| `name` | yes | Text, up to 120 characters |
+| `link` | no | ID of the record this one supplies: an existing map node (for example `crc-pr`) or another record in any feed file. Empty means Canada Rocket Company, as in the form. Chaining records builds tier 1 to tier N. |
 | `relation` | no | `supplies` (default), `owns`, `controls`, `funds`, `trains` |
 | `workflow` | no | `1` to `5` |
 | `grade` | yes | `speculative`, `inferred`, `reported`, `confirmed` |
-| `asAt` | yes | ISO date |
+| `as_at` | yes | ISO date |
 | `source` | yes | Link or citation |
 | `hs` | no | Customs (HS) code |
-| `exportStatus` | no | `not-recorded`, `no-licence`, `licence-required`, `controlled`, `under-review` |
-| `compliance` | no | `not-recorded`, `evidence-on-file`, `gap-found`, `under-review` |
+| `export_status` | no | `not-recorded`, `no-licence`, `licence-required`, `controlled`, `under-review` |
+| `compliance_status` | no | `not-recorded`, `evidence-on-file`, `gap-found`, `under-review` |
 
-**Tier 1 to tier N.** The feed builds supply chains of any depth. Each record names the record it supplies (`linkTo`). A supplier linked to a map node is tier 1. A supplier linked to that tier-1 record is tier 2, and so on to tier N. Users never type a tier number: the map computes it by counting links back to the prime or programme node, so tiers stay correct when a link is added or corrected. One CSV row is one link, so a deep chain is simply more rows.
+**Tier 1 to tier N.** The feed builds supply chains of any depth. Each record names the record it supplies (`link`). A supplier linked to a map node is tier 1. A supplier linked to that tier-1 record is tier 2, and so on to tier N. Users never type a tier number: the map computes it by counting links back to the prime or programme node, so tiers stay correct when a link is added or corrected. One CSV row is one link, so a deep chain is simply more rows.
 
 - **Drill-down.** Clicking a node opens its next tier down; the path back up stays visible. This extends the map's existing subsystem, supplier, input and customs-code drill-down past its current fixed depth.
 - **Weakest link wins.** A tier-N chain is only as strong as its weakest evidence grade and oldest as-at date; the map shows both for the whole path.
-- **Guards.** Loops (A supplies B supplies A) are flagged in the "Rejected" panel, not drawn. A record whose `linkTo` target is missing is shown as an orphan to fix. The view opens three tiers at a time to stay readable; deeper tiers open on click.
+- **Guards.** Loops (A supplies B supplies A) are flagged in the "Rejected" panel, not drawn. A record whose `link` target is missing is shown as an orphan to fix. Drill-down runs one tier at a time from the side panel. Collapsing the canvas view to three tiers is deferred to phase 3.
 - **Bottlenecks.** The existing bottleneck mark (single source, or no Canadian-controlled source) is applied at every tier, not only tier 1.
 
 **Formats.** CSV is the default: one row per record, headers matching the field names, UTF-8, with the handling mark in a first line `# Handling: ...`. JSON carries the same fields in a `records` array. Excel (.xlsx) is accepted from phase 2.
@@ -76,11 +77,11 @@ Unknown fields are dropped. Records that fail validation are listed in a "Reject
 - **No CORS headers.** Other origins cannot read the feed.
 - **Read-only everywhere.** GET and HEAD only on the server; a read-only account on the database; the map never writes back.
 - **No credentials in the map, the feed files or the repository.** The connector reads them from the environment or the credential store.
-- **Never committed.** Add `feeds/` to `.gitignore`. The data-handling guard in CI should also fail any pull request that adds a file under `feeds/`.
+- **Never committed.** Add `feeds/` to `.gitignore`. The data-handling guard in CI should also fail any pull request that adds a file under `feeds/` other than `README.md` and `template.csv` (a `.github/` change: owner to make).
 - **Render as text.** Feed values are escaped before display; no HTML from feed data reaches the page.
-- **CSV formula injection.** Cells beginning `=`, `+`, `-` or `@` are shown as text, and the leading character is neutralised on export, so a shared CSV cannot run a formula when opened in a spreadsheet.
+- **CSV formula injection.** Cells beginning `=`, `+`, `-` or `@` are shown as text; the map exports JSON only, so no spreadsheet formula can run from a map export. If CSV export is added, the leading character must be neutralised.
 - **Size limits.** Cap each file (for example 20 MB) and each record count (for example 50,000), so a bad export cannot freeze the map.
-- **Export control.** Records marked `controlled` or `licence-required` are drawn locally but left out of "Download data (JSON)" unless the user confirms it. Any export keeps the file's handling mark.
+- **Export control.** Records marked `controlled` or `licence-required` are drawn locally but left out of "Export my records" unless the user confirms it. Any export keeps the file's handling mark.
 
 ## Phases
 
