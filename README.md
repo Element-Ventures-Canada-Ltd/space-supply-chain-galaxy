@@ -2,7 +2,7 @@ Handling: Unclassified — public
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/ev-mark-water-dark.svg"><img src="brand/ev-mark-water.svg" alt="Element Ventures mark" width="96" height="96"></picture></p>
 
-# Middle Powers Space Supply Chain Second Brain
+# Middle Powers Space Supply Chain Map
 
 An open map of space and launch supply chains. It shows who supplies what, who owns and controls each supplier, and the dated, graded evidence behind each record.
 
