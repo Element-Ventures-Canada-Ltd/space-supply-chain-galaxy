@@ -35,6 +35,8 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. Or open `index.html` directly in any browser. Use "Download data (JSON)" to export the graph in an open format.
 
+On Windows, the notes vault opens with one double-click on `Start Supply Chain Galaxy.cmd`. Check what you download first: [Verify before you run](docs/verify-and-bill-of-materials.md).
+
 ## Naming a company
 
 Real public names appear because the map records public facts with citations. A name is never a finding. Where a firm is only a candidate, the text says "candidate stakeholder". To correct or remove a record, open an issue or write to the address in SECURITY.md.
