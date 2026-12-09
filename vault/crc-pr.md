@@ -22,6 +22,7 @@ Engine. Design in-house (observed). Valves, regulators and pressure vessels: mak
 - Evidence grade: Not graded
 - As at: 28 Nov 2026
 - Source: Element Ventures public-source intake, 28 Nov 2026
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=crc-pr) (works while Start Supply Chain Galaxy is running)
 - Make, partner or buy (as stated): Build (stated); valves and COPVs undisclosed
 
 ## Build, Partner or Buy reading

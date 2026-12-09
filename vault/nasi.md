@@ -22,6 +22,7 @@ Canadian space-technician school founded in 2025 by a former Canadian Space Agen
 - Evidence grade: Reported
 - As at: 11 Feb 2026
 - Source: SpaceQ, 18 Nov 2025 (https://spaceq.ca/the-north-american-space-institute-nasi-prepares-for-its-first-cohort/); SpaceQ, 11 Feb 2026 (https://spaceq.ca/canadian-space-institute-targets-continental-workforce-with-us-expansion/) (AS)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=nasi) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Canadian space-technician school; ownership and control not checked.
 
 ## Build, Partner or Buy reading

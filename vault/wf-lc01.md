@@ -22,6 +22,7 @@ Competency model for this occupation. Focus: Readiness evidence and escalation. 
 - Evidence grade: Speculative
 - As at: 6 Dec 2026
 - Source: Open workforce e-file schema, synthetic dataset (tier S)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=wf-lc01) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

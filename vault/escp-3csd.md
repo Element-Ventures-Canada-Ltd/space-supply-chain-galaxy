@@ -22,6 +22,7 @@ RCAF division established 22 Jul 2022 in Ottawa. Its stated mission is to develo
 - Evidence grade: Confirmed
 - As at: 22 Jul 2022
 - Source: 3 Canadian Space Division page and DND news release of 22 Jul 2022 (canada.ca)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=escp-3csd) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

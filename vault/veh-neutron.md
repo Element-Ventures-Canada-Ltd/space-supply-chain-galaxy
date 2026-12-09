@@ -22,6 +22,7 @@ Stated payload 13 tonnes to low Earth orbit reusable, 15 tonnes expendable. Reus
 - Evidence grade: Reported
 - As at: 30 Mar 2026
 - Source: newspaceeconomy.ca, 30 Mar 2026 (reads Rocket Lab statements)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=veh-neutron) (works while Start Supply Chain Galaxy is running)
 - Launch class: Medium
 
 ## Build, Partner or Buy reading

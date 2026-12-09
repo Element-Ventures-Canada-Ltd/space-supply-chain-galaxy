@@ -22,6 +22,7 @@ Named partner at launch. Scope undisclosed.
 - Evidence grade: Reported
 - As at: 16 Jan 2026
 - Source: SpaceQ, 16 Jan 2026 (AS)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=mmi) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Canada (BC), to verify
 
 ## Build, Partner or Buy reading

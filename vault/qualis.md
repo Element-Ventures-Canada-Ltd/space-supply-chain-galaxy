@@ -22,6 +22,7 @@ Aerospace mechanical seals, high-speed. US-controlled, so not a Canadian source.
 - Evidence grade: Inferred
 - As at: 5 Dec 2026
 - Source: Element Ventures public-source scan, 5 Dec 2026 (AS; no registry check); Technetics release, 3 Aug 2022
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=qualis) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: United States: wholly owned by EnPro Industries (NYSE); plant in Harwood Heights, Illinois
 
 ## Build, Partner or Buy reading

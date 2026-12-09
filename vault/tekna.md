@@ -22,6 +22,7 @@ Candidate metal-powder supplier; supplies Burloak (4 Nov 2025). Depends on Burlo
 - Evidence grade: Inferred
 - As at: 4 Nov 2025
 - Source: Tekna release, 4 Nov 2025 (P, Tekna to Burloak only); https://arendalsfossekompani.no/en/news/fourth-quarter-financial-results-focusing-and-de-risking-the-portfolio
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=tekna) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: To verify (Oslo-listed)
 
 ## Build, Partner or Buy reading

@@ -22,6 +22,7 @@ Awarded to Telesat LEO ULC, announced 4 Aug 2026 by the Defence Investment Agenc
 - Evidence grade: Confirmed
 - As at: 4 Aug 2026
 - Source: Defence Investment Agency news release, 4 Aug 2026 (canada.ca); Breaking Defense, 4 Aug 2026; Defence Capabilities Blueprint project page
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=escp-award) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

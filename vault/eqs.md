@@ -22,6 +22,7 @@ Ottawa. Metal powder for additive manufacturing; aerospace certification of powd
 - Evidence grade: Inferred
 - As at: 5 Dec 2026
 - Source: Element Ventures public-source scan, 5 Dec 2026 (AS; no registry check); BDC portfolio page; 3DPI 30 Apr 2020
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=eqs) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Privately held; investors include HG Ventures, Lockheed Martin and BDC (control not fully stated)
 
 ## Build, Partner or Buy reading

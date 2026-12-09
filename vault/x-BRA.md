@@ -22,6 +22,7 @@ Country as an exporter in the Atlas of Economic Complexity, 2024.
 - Evidence grade: Reported
 - As at: 2024 data
 - Source: Harvard Growth Lab Atlas of Economic Complexity, CC0 1.0, HS92 6-digit, 2024, retrieved 7 Dec 2026; family grouping by Element Ventures (tier S)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=x-BRA) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Exporting economy in Atlas trade data. Says nothing about the ownership or control of any firm there.
 
 ## Build, Partner or Buy reading

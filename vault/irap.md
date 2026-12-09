@@ -22,6 +22,7 @@ Contribution C$75,000, agreement 1041206, 27 Mar 2026 to 28 Feb 2027.
 - Evidence grade: Confirmed
 - As at: 27 Mar 2026
 - Source: Element Ventures public-source intake (P)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=irap) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Government of Canada
 
 ## Build, Partner or Buy reading

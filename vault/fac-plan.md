@@ -22,6 +22,7 @@ Planned: a phased plan for training and simulation capacity against the mileston
 - Evidence grade: Speculative
 - As at: 7 Dec 2026
 - Source: Modelled by Element Ventures from the open reference model (tier S); not a company plan
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=fac-plan) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

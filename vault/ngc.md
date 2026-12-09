@@ -22,6 +22,7 @@ Named partner at launch. Scope undisclosed; points to guidance, navigation and c
 - Evidence grade: Reported
 - As at: 16 Jan 2026
 - Source: SpaceQ, 16 Jan 2026 (AS)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=ngc) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Canada (QC), to verify
 
 ## Build, Partner or Buy reading

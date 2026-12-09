@@ -22,6 +22,7 @@ Invest Ontario, 1 Oct 2026. Planned, not Built.
 - Evidence grade: Confirmed
 - As at: 1 Oct 2026
 - Source: Invest Ontario (P)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=crcw18) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

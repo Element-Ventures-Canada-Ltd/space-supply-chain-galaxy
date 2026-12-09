@@ -21,6 +21,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from urllib.parse import quote
 from collections import defaultdict
 from pathlib import Path
 
@@ -31,6 +32,7 @@ HANDLING = "Handling: Unclassified — public"
 TITLE = "Milky Way"
 LEGAL = "Element Ventures (Canada) Ltd."
 REPO = "https://github.com/element-ventures-canada-ltd/space-supply-chain-galaxy"
+MAP_URL = "http://127.0.0.1:3101/"  # the local map server started by "Start Supply Chain Galaxy.cmd"
 DEFAULT_ASOF = "7 Dec 2026"  # as-at date the viewer prints on every Build/Partner/Buy reading
 
 GRADE = {"C": "Confirmed", "R": "Reported", "I": "Inferred", "S": "Speculative", "": "Not graded"}
@@ -105,6 +107,7 @@ def node_page(n, by_id, nb, cat, ex):
     out += "- Type: %s\n" % TYPE.get(n["t"], n["t"])
     out += "- Workflow: [[%s|%s]]\n" % (wpage, wname)
     out += "- Evidence grade: %s\n- As at: %s\n- Source: %s\n" % (grade, n["a"], n["s"])
+    out += "- On the map: [Open this record on the map](%s#object=%s) (works while Start Supply Chain Galaxy is running)\n" % (MAP_URL, quote(n["id"], safe=""))
     if n.get("ctl"):
         out += "- Ownership and control: %s\n" % n["ctl"]
     if n.get("mb"):
@@ -207,6 +210,7 @@ def build():
     home += "## Start from a workflow\n\n"
     for i, w in enumerate(wfs, 1):
         home += "%d. [[%s|%s]]: %s\n" % (i, wf_file(i, w), w["n"], w["o"])
+    home += "\n[Open the map](%s) (works while Start Supply Chain Galaxy is running). Each record page links back to its place on the map, and the map opens each record's note here.\n" % MAP_URL
     home += "\n## Dates to watch\n\n"
     for x in watch:
         home += "- %s: %s %s\n" % (x["w"], x["t"], wl(by_id, x["n"]))

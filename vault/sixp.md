@@ -22,6 +22,7 @@ Metal additive services (powder bed, wire-laser directed energy, wire arc); aero
 - Evidence grade: Inferred
 - As at: 5 Dec 2026
 - Source: Element Ventures public-source scan, 5 Dec 2026 (AS; no registry check); Canada Makes, 10 Jun 2026
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=sixp) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: To verify (control not stated)
 
 ## Build, Partner or Buy reading

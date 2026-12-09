@@ -22,6 +22,7 @@ Code to verify. Share not yet loaded. Trade context, product class HS 8413 (Pump
 - Evidence grade: Speculative
 - As at: 3 Dec 2026
 - Source: Element Ventures analyst mapping (AS; HS mapping to verify); Harvard Growth Lab Atlas of Economic Complexity, CC0 1.0, HS92 4-digit, retrieved 4 Dec 2026
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=hs-imp) (works while Start Supply Chain Galaxy is running)
 - Customs code: 8413.91
 
 ## Build, Partner or Buy reading

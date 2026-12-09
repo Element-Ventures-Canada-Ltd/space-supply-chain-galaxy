@@ -22,6 +22,7 @@ Candidate launch-site host. No public agreement with CRC.
 - Evidence grade: Inferred
 - As at: 21 Sep 2026
 - Source: Element Ventures public-source intake (P/AS)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=mls) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Canada (NS), control holders to verify
 
 ## Build, Partner or Buy reading

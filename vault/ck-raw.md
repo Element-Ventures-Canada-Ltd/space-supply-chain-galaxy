@@ -22,6 +22,7 @@ No supplier of alloys or powders is established for CRC in public sources. Trade
 - Evidence grade: Speculative
 - As at: 7 Dec 2026
 - Source: Element Ventures reading of public sources, tier S (self-assessed); not a determination
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=ck-raw) (works while Start Supply Chain Galaxy is running)
 - Make, partner or buy (as stated): Options to examine: qualify a second source, hold buffer stock, or partner upstream.
 
 ## Build, Partner or Buy reading

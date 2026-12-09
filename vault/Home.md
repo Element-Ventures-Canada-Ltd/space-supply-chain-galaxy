@@ -18,6 +18,8 @@ Milky Way is the Middle Powers Space Supply Chain Map as linked notes. An open m
 4. [[Workflow-4-workforce-and-training|Workforce and training]]: Workforce Training
 5. [[Workflow-5-export-control|Export control]]: Capital formation
 
+[Open the map](http://127.0.0.1:3101/) (works while Start Supply Chain Galaxy is running). Each record page links back to its place on the map, and the map opens each record's note here.
+
 ## Dates to watch
 
 - 10 Dec 2026: CRC London site: federal-lands comment period closes (P). [[crc-ts|Test and ground]]

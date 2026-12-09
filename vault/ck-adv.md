@@ -22,6 +22,7 @@ Where a critical input is sold by a competitor affiliate or by a firm controlled
 - Evidence grade: Speculative
 - As at: 7 Dec 2026
 - Source: Element Ventures reading of public sources, tier S (self-assessed); not a determination
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=ck-adv) (works while Start Supply Chain Galaxy is running)
 - Make, partner or buy (as stated): Options to examine: diversify the source, add contractual protections, or hold the capability in-house.
 
 ## Build, Partner or Buy reading

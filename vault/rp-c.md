@@ -22,6 +22,7 @@ Synthetic example of a registered-office provider shared by many entities.
 - Evidence grade: Speculative
 - As at: 7 Dec 2026
 - Source: Synthetic illustration (tier S). Not a real organisation.
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=rp-c) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

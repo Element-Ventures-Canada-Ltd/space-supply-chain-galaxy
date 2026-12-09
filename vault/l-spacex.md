@@ -22,6 +22,7 @@ Reference launcher. Falcon 9 and Falcon Heavy use Merlin engines; Starship uses 
 - Evidence grade: Reported
 - As at: 3 Jun 2026
 - Source: SpaceX S-1/A, 3 Jun 2026 (https://sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm) (P)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=l-spacex) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Incorporated: United States (Texas). Public since a June 2026 IPO; its filing describes it as a controlled company, with one founder holding about 82% of votes. Read as a reference, not a determination.
 
 ## Build, Partner or Buy reading

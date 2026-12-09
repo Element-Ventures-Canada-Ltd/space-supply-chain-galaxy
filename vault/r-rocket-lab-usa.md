@@ -22,6 +22,7 @@ Space-sector organisation on record. Public digital-thread record in data/digita
 - Evidence grade: Confirmed
 - As at: 26 Feb 2026
 - Source: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm (registry extract)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=r-rocket-lab-usa) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Incorporated: United States. Controlled from: United States.
 - Launch class: Light, Medium
 

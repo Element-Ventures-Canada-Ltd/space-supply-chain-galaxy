@@ -22,6 +22,7 @@ Candidate for liquid oxygen, nitrogen and helium for test and launch. Capability
 - Evidence grade: Inferred
 - As at: 28 Nov 2026
 - Source: Linde space page (P, capability only)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=linde) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: To verify
 
 ## Build, Partner or Buy reading

@@ -22,6 +22,7 @@ Stated payload 23.5 tonnes to low Earth orbit with downrange landing, 33.5 tonne
 - Evidence grade: Reported
 - As at: 6 Dec 2026
 - Source: relativityspace.com/terran-r, page read 6 Dec 2026
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=veh-terran-r) (works while Start Supply Chain Galaxy is running)
 - Launch class: Medium, Heavy
 
 ## Build, Partner or Buy reading

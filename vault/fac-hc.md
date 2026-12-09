@@ -22,6 +22,7 @@ Modelled from the MLV reference model (tier S): about 380 roles by 2032, using t
 - Evidence grade: Speculative
 - As at: 7 Dec 2026
 - Source: Modelled by Element Ventures from the open reference model (tier S); not a company plan
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=fac-hc) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

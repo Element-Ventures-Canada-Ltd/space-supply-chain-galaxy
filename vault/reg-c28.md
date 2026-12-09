@@ -22,6 +22,7 @@ Bill to amend the Aeronautics Act: permits for launch and re-entry, certified la
 - Evidence grade: Confirmed
 - As at: 8 Dec 2026
 - Source: LEGISinfo, bill C-28, 45th Parliament, 1st session; first-reading text, 21 Apr 2026 (parl.ca)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=reg-c28) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Parliament of Canada
 
 ## Build, Partner or Buy reading

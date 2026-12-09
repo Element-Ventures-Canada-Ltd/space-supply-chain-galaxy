@@ -22,6 +22,7 @@ Competency model for this occupation. Focus: Method/level/sector and sign-off li
 - Evidence grade: Speculative
 - As at: 6 Dec 2026
 - Source: Open workforce e-file schema, synthetic dataset (tier S)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=wf-na05) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

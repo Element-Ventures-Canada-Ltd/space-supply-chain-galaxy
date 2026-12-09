@@ -22,6 +22,7 @@ US rules that follow US-origin items and technology abroad, including into Canad
 - Evidence grade: Confirmed
 - As at: 8 Dec 2026
 - Source: eCFR, 15 CFR 730-774 and 22 CFR 120-130 (ecfr.gov)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=reg-us) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Government of the United States
 
 ## Build, Partner or Buy reading

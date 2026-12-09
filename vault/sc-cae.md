@@ -22,6 +22,7 @@ Named as a stakeholder in training and simulation only (our reading, tier S).
 - Evidence grade: Speculative
 - As at: 7 Dec 2026
 - Source: Public company information; control to verify
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=sc-cae) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Canada (to verify)
 
 ## Build, Partner or Buy reading

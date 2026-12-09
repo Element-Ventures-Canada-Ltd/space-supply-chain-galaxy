@@ -22,6 +22,7 @@ Stakeholder in workforce and range practice (people, not parts).
 - Evidence grade: Reported
 - As at: 28 Nov 2026
 - Source: Element Ventures public-source intake (AS/P)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=lc) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Canada (national non-profit)
 
 ## Build, Partner or Buy reading

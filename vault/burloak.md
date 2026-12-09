@@ -22,6 +22,7 @@ Metal additive-manufacturing company. Outside capability candidate; supply relat
 - Evidence grade: Inferred
 - As at: 28 Nov 2026
 - Source: public-source intake (capability only); https://www.i3dmfg.com/i3d-news-press/i3d-acquires-burloak-technologies/
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=burloak) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Control on record: United States, outside Canada. Citation to be added before release. Ultimate parent on record: BTX Precision (https://www.samuel.com/en/news/2026/samuel-announces-sale-burloak-technologies-i3d-manufacturing).
 
 ## Build, Partner or Buy reading

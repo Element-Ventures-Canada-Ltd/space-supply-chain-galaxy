@@ -22,6 +22,7 @@ Federal law requiring an export permit for listed goods and technology. The Expo
 - Evidence grade: Confirmed
 - As at: 8 Dec 2026
 - Source: Export Control List, SOR/89-202 (laws-lois.justice.gc.ca); Global Affairs Canada export controls handbook
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=reg-epa) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Government of Canada
 
 ## Build, Partner or Buy reading

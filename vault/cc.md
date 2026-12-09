@@ -22,6 +22,7 @@ Candidate for ground-station work through an Eagle Flight Network MoU. No CRC li
 - Evidence grade: Inferred
 - As at: 14 May 2024
 - Source: C-CORE release, 14 May 2024 (P, EFN link only)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=cc) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Canada (NL), to verify
 
 ## Build, Partner or Buy reading

@@ -22,6 +22,7 @@ Named partner at launch. Scope undisclosed.
 - Evidence grade: Reported
 - As at: 16 Jan 2026
 - Source: BetaKit, 16 Jan 2026 (AS)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=mcs) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Canada (ON), states 100% Canadian-owned
 
 ## Build, Partner or Buy reading
