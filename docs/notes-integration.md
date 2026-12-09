@@ -10,6 +10,10 @@ Foam and SilverBullet are open-source (MIT) note tools that read plain Markdown 
 
 The `vault/` folder holds the whole map as linked notes: one page per record and a Home page per workflow, with a `[[wikilink]]` for every link on the map. It is generated from the map data in `index.html` only, and CI fails if it drifts from that data.
 
+**One click (Windows).** Double-click `Start Supply Chain Galaxy.cmd` in the repository root. Your browser opens the vault at http://localhost:3100/. It is read-only, needs no account and listens on this computer only. The first run downloads SilverBullet 3.0.1 from its official release and checks its SHA-256 before use; nothing is installed system-wide. Stop it with `tools\start-galaxy.ps1 -Stop`. Status: Built (Windows only; macOS and Linux Planned, undated).
+
+Or open the folder yourself:
+
 1. Open `vault/` as a Foam workspace (VS Code) or a SilverBullet space, starting at `Home`.
 2. Rebuild after a data change: `python3 tools/build_notes_vault.py`. Check it: `python3 tools/build_notes_vault.py --check` and `python3 tools/test_notes_vault.py`.
 3. Do not edit generated pages. Put your own notes in a separate folder.
