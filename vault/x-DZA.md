@@ -1,0 +1,40 @@
+---
+title: "Algeria"
+id: "x-DZA"
+type: "Organisation"
+workflow: "Turbopump supply and buying"
+evidence_grade: "Reported"
+as_at: "2024 data"
+handling: "Unclassified — public"
+tags: ["map", "type/org", "workflow/tp"]
+---
+
+# Algeria
+
+Handling: Unclassified — public
+
+Country as an exporter in the Atlas of Economic Complexity, 2024.
+
+## Record
+
+- Type: Organisation
+- Workflow: [[Workflow-1-turbopump-supply-and-buying|Turbopump supply and buying]]
+- Evidence grade: Reported
+- As at: 2024 data
+- Source: Harvard Growth Lab Atlas of Economic Complexity, CC0 1.0, HS92 6-digit, 2024, retrieved 7 Dec 2026; family grouping by Element Ventures (tier S)
+- Ownership and control: Exporting economy in Atlas trade data. Says nothing about the ownership or control of any firm there.
+
+## Build, Partner or Buy reading
+
+Unscored: no public basis recorded for a Build, Partner or Buy reading.
+
+## Links from this record
+
+- Supply: [[hs6-271112|Petroleum gases and other gaseous hydrocarbons: liquefied, propane · HS 271112]] — exports 3% of world total (US$1.35B) (Reported)
+- Supply: [[hs6-271119|Petroleum gases and other gaseous hydrocarbons: liquefied (n.e.c. in · HS 271119]] — exports 12% of world total (US$0.86B) (Reported)
+- Supply: [[hs6-271121|Natural gas, gaseous · HS 271121]] — exports 8% of world total (US$10.43B) (Reported)
+- Supply: [[hs6-280429|Gases, rare: other than argon · HS 280429]] — exports 17% of world total (US$0.47B) (Reported)
+
+---
+
+Indicator, not a determination. Corrections welcome: https://github.com/element-ventures-canada-ltd/space-supply-chain-galaxy/issues
