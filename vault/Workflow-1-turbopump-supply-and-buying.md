@@ -37,7 +37,7 @@ An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A sign
 - [[crcw17|Supply Chain and Procurement Manager]]: Low simulation fit. Source and make-or-buy decisions: table-top decision simulation on route candidates.
 - [[crcw01|Head, Propulsion (includes supplier and subcontractor management)]]: Low simulation fit. Supplier and subcontractor management.
 
-## All records in this workflow (742)
+## All records in this workflow (747)
 
 ### Gap or unnamed slot (12)
 
@@ -268,7 +268,7 @@ An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A sign
 - [[tp-7601|Unwrought aluminum]]
 - [[hs6-848120|Valves for hydraulic or pneumatic systems · HS 848120]]
 
-### Organisation (492)
+### Organisation (497)
 
 - [[b-rg-0145|5N Plus (incl. AZUR SPACE)]]
 - [[b-sa-0058|A & J VACUUM SERVICES INC]]
@@ -309,6 +309,7 @@ An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A sign
 - [[b-sa-0055|ASRC FEDERAL FACILITIES LOGISTICS, LLC]]
 - [[b-sa-0061|ASTRA SPACE OPERATIONS, LLC]]
 - [[b-sa-0334|ASTROBOTIC TECHNOLOGY INC]]
+- [[b-sa-0411|ATAP INC]]
 - [[b-sa-0027|ATLANTIC DIVING SUPPLY, INC.]]
 - [[b-sa-0183|ATVIROTECH INC.]]
 - [[b-sa-0283|AZENTA, INC.]]
@@ -357,6 +358,7 @@ An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A sign
 - [[b-sa-0257|CHEMRING ENERGETIC DEVICES INC]]
 - [[x-CHL|CHL]]
 - [[b-sa-0272|CHROMALLOY GAS TURBINE LLC]]
+- [[b-sa-0412|CINTRASUPPLY LLC]]
 - [[b-sa-0051|CLORDISYS SOLUTIONS INC]]
 - [[b-sa-0230|COASTAL RAIL SOLUTIONS, LLC]]
 - [[b-sa-0275|COFFIN TURBO PUMP INC]]
@@ -476,6 +478,7 @@ An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A sign
 - [[b-sa-0149|INLAND CONTROL SYSTEMS LLC]]
 - [[b-sa-0157|INNOVATIVE IMAGING & RESEARCH CORP]]
 - [[b-sa-0174|INNOVATIVE SCIENTIFIC SOLUTIONS INC]]
+- [[b-sa-0413|INTEGRITY PUMP SOLUTIONS, INC]]
 - [[b-sa-0057|INTELLIGENT FIBER OPTIC SYSTEMS CORPORATION]]
 - [[b-sa-0210|INTELLIGENT TOOL CORP]]
 - [[b-sa-0019|INTER-CITY MANUFACTURING, INC.]]
@@ -522,6 +525,7 @@ An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A sign
 - [[b-sa-0059|M B INDUSTRIAL SUPPLY]]
 - [[b-sa-0052|MAGNA-POWER ELECTRONICS INC]]
 - [[b-sa-0229|MALMROSE HELI SERVICES INC]]
+- [[b-sa-0409|MALVERN PANALYTICAL INC]]
 - [[b-sa-0150|MATHER & SONS PUMP SERVICE, INC.]]
 - [[b-sa-0049|MB&A LOGISTICS, LLC]]
 - [[b-sa-0194|MCCLAIN CONTRACTING CO INC]]
@@ -717,6 +721,7 @@ An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A sign
 - [[x-TUR|Turkey]]
 - [[x-UKR|UKR]]
 - [[b-sa-0076|ULTRAMET]]
+- [[b-sa-0410|UNIQUE TECHNOLOGY SYSTEMS LLC]]
 - [[b-sa-0301|UNITED SUPPORT SOLUTIONS - LMT INC.]]
 - [[b-sa-0163|URS GROUP, INC.]]
 - [[b-sa-0177|URSA MAJOR TECHNOLOGIES, INC.]]

@@ -4040,6 +4040,56 @@
    "source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A619PB407_9700_-NONE-_-NONE-",
    "jurisdiction": null,
    "ultimate_parent": null
+  },
+  {
+   "id": "SA-0409",
+   "name": "MALVERN PANALYTICAL INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-12-05",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0024426P0075_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0410",
+   "name": "UNIQUE TECHNOLOGY SYSTEMS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-12-05",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0017326P5248_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0411",
+   "name": "ATAP INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-12-05",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W50S9J26PA010_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0412",
+   "name": "CINTRASUPPLY LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-12-05",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N26PA087_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0413",
+   "name": "INTEGRITY PUMP SOLUTIONS, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-12-05",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N26PA099_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
   }
  ]
 }
