@@ -44,7 +44,20 @@ button{font:inherit;background:var(--panel);color:var(--ink);border:1px solid va
 #leg2 button{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:4px 8px;font:inherit;color:var(--ink);cursor:pointer}#leg2 button.on{background:#EEF2FF;border-color:var(--poke)}
 #leg2 .sw{width:18px;height:18px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff}#leg2 .sep{width:1px;align-self:stretch;background:var(--line);margin:0 4px}
 #leg2 .rg{display:inline-block;width:11px;height:11px;border-radius:50%;border:3px solid;margin-right:3px;vertical-align:-2px}#leg2 .rg.u{border:1px dashed #5B6B7F}
-.tpt{display:flex;gap:4px;margin:6px 0}.tpt button{flex:1;border:1px solid var(--line);background:#fff;border-radius:7px;padding:5px 6px;font:600 12px Inter,Arial;color:var(--ink);cursor:pointer}.tpt button.on{background:#EEF2FF;border-color:var(--poke);color:var(--poke)}.vrb{border-left:3px solid var(--poke)}.vrb .fit.H{background:#B3261E}.vrb .fit.M{background:#C77700}.vrb .fit.L{background:#1F8A5B}@media(max-width:900px){#leg2{display:none}}</style></head><body>
+.tpt{display:flex;gap:4px;margin:6px 0}.tpt button{flex:1;border:1px solid var(--line);background:#fff;border-radius:7px;padding:5px 6px;font:600 12px Inter,Arial;color:var(--ink);cursor:pointer}.tpt button.on{background:#EEF2FF;border-color:var(--poke);color:var(--poke)}.vrb{border-left:3px solid var(--poke)}.vrb .fit.H{background:#B3261E}.vrb .fit.M{background:#C77700}.vrb .fit.L{background:#1F8A5B}@media(max-width:900px){#leg2{display:none}}
+/* Top bar in the Dossier Water palette: title top right, workflow bar compact beneath it */
+@media(min-width:901px){
+#wm{display:flex!important;flex-direction:column;align-items:flex-end;justify-content:center;position:fixed;left:200px;right:360px;top:0;height:52px;padding:0 18px;background:#051C2C;border-bottom:2px solid #00A9F4;color:#fff;text-align:right;text-shadow:none;font:700 15px Inter,Arial,sans-serif;white-space:nowrap;z-index:8}
+#wm small{color:#8FB0FF;font:600 10.5px Inter,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+#wfbar{top:52px!important;height:78px;overflow-x:auto;overflow-y:hidden}
+#wfbar button{display:flex;gap:8px;align-items:center;flex:1 0 156px;min-width:156px;padding:6px 10px}
+#wfbar button div{min-width:0}
+#wfbar button div>b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.2;font-size:12.5px}#wfbar button div>span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#sq,#main #ctl{top:140px!important}
+#tour{top:190px!important;max-height:calc(100% - 330px)}
+#leg,#main #ctl.b{bottom:calc(var(--crh,46px) + 4px)!important}#tl{bottom:calc(var(--crh,46px) + 70px)!important}
+}
+</style></head><body>
 <nav id="rail"><h4>Palette</h4><div id="pal"></div><h4>Source layers</h4><div id="flt"></div><h4>Lens</h4><div id="lensbox"></div><h4>Launch</h4><div id="launchbox"></div><h4>Time</h4><div id="timebox"></div><h4>Explorer loop</h4><button class="lp" data-k="sense">1 Sense · Built</button><button class="lp" data-k="make">2 Make sense · Built</button><button class="lp" data-k="decide">3 Decide · In build</button><button class="lp" data-k="act">4 Act · Planned</button><button class="lp" data-k="learn">5 Learn · Planned</button><h4>Arranging</h4><div class="pl">Moving or filtering never changes a record.</div></nav><div id="main"><canvas id="c" aria-label="Knowledge-graph galaxy of launch-company supply chains"></canvas>
 <div id="top"><h1><span class="tag">Public preview</span>Middle Powers Space Supply Chain Map</h1><p>Seed map from public sources, as at 6 Dec 2026. Layout illustrative. Not a determination of ownership or control. No endorsement by any company shown.</p></div>
 <div id="leg" style="display:none!important"><span><i style="background:var(--C)"></i>Confirmed</span><span><i style="background:var(--R)"></i>Reported</span><span><i style="background:var(--I)"></i>Inferred</span><span><i style="background:var(--S)"></i>Speculative</span><span><i style="border:2px solid var(--ox);background:none"></i>Foreign parent on record</span><span>Dashed = inferred link · dotted = funder</span><span>Square = input with customs (HS) code</span></div>
@@ -402,4 +415,4 @@ const b=document.createElement('button');b.textContent='Guided walk';b.onclick=w
 addEventListener('keydown',e=>{if(!active)return;if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1);if(e.key==='Escape')end()});
 window.startTour();
 })();
-</script></body></html>
+</script><script>(function(){const f=()=>{const c=document.getElementById('cr');if(c)document.documentElement.style.setProperty('--crh',c.offsetHeight+'px')};addEventListener('resize',f);addEventListener('load',()=>{f();setTimeout(f,600)})})()</script></body></html>
