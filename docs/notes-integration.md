@@ -2,9 +2,19 @@ Handling: Unclassified — public
 
 # Using the Galaxy with Foam and SilverBullet
 
-Status (7 Dec 2026): Markdown export Built; deeper integration Planned.
+Status (9 Dec 2026): single-object Markdown export Built; full linked-notes vault Built (generated, checked in CI); live integration with either tool Planned.
 
 Foam and SilverBullet are open-source (MIT) note tools that read plain Markdown with `[[wiki links]]`. The Galaxy page can export any object and its linked objects as Markdown notes, so a team can keep its own working notes next to the map.
+
+## The vault in this repository
+
+The `vault/` folder holds the whole map as linked notes: one page per record and a Home page per workflow, with a `[[wikilink]]` for every link on the map. It is generated from the map data in `index.html` only, and CI fails if it drifts from that data.
+
+1. Open `vault/` as a Foam workspace (VS Code) or a SilverBullet space, starting at `Home`.
+2. Rebuild after a data change: `python3 tools/build_notes_vault.py`. Check it: `python3 tools/build_notes_vault.py --check` and `python3 tools/test_notes_vault.py`.
+3. Do not edit generated pages. Put your own notes in a separate folder.
+
+## Export one object
 
 1. Select an object, then click the notes icon in the drill-down strip. The page downloads one `.md` file.
 2. Split it on the `# ` headings into one file per note, and put the files in a Foam workspace or a SilverBullet space. Links between notes resolve by title.
