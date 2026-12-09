@@ -50,5 +50,5 @@ if (-not (Get-Reader)) {
     }
 }
 $link = "http://localhost:$Port/"
-Write-Host "Supply Chain Galaxy notes are at $link (this computer only, read-only). Stop: tools\start-galaxy.ps1 -Stop"
+Write-Host "Milky Way notes are at $link (this computer only, read-only). Stop: tools\start-galaxy.ps1 -Stop"
 if (-not $NoBrowser) { Start-Process $link }

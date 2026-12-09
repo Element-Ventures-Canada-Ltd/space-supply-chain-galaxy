@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "index.html"
 OUT = ROOT / "vault"
 HANDLING = "Handling: Unclassified — public"
-TITLE = "Middle Powers Space Supply Chain Map"
+TITLE = "Milky Way"
 LEGAL = "Element Ventures (Canada) Ltd."
 REPO = "https://github.com/element-ventures-canada-ltd/space-supply-chain-galaxy"
 DEFAULT_ASOF = "7 Dec 2026"  # as-at date the viewer prints on every Build/Partner/Buy reading
@@ -200,7 +200,7 @@ def build():
 
     home = fm(title=TITLE, handling="Unclassified — public", tags=["map", "home"])
     home += "\n# %s\n\n%s\n\n" % (TITLE, HANDLING)
-    home += ("An open map of space and defence critical-input supply chains: who supplies what, the jurisdiction of "
+    home += ("Milky Way is the Middle Powers Space Supply Chain Map as linked notes. An open map of space and defence critical-input supply chains: who supplies what, the jurisdiction of "
              "ownership and control behind each supplier, and the dated, graded evidence. This folder is the same "
              "map as linked notes: %d pages, one per record, with a wikilink for each link on the map.\n\n"
              % len(nodes))
