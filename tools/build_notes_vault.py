@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Handling: Unclassified — public
 
-Builds the Middle Powers Space Supply Chain Map notes vault (`vault/`).
+Builds the Canada Space Supply Chain Map notes vault (`vault/`).
 
 The vault is a folder of plain Markdown pages with [[wikilinks]]. It opens in
 Foam (VS Code) or SilverBullet, and in any editor that reads Markdown.
@@ -200,7 +200,7 @@ def build():
 
     home = fm(title=TITLE, handling="Unclassified — public", tags=["map", "home"])
     home += "\n# %s\n\n%s\n\n" % (TITLE, HANDLING)
-    home += ("Milky Way is the Middle Powers Space Supply Chain Map as linked notes. An open map of space and defence critical-input supply chains: who supplies what, the jurisdiction of "
+    home += ("Milky Way is the Canada Space Supply Chain Map as linked notes. An open map of space and defence critical-input supply chains: who supplies what, the jurisdiction of "
              "ownership and control behind each supplier, and the dated, graded evidence. This folder is the same "
              "map as linked notes: %d pages, one per record, with a wikilink for each link on the map.\n\n"
              % len(nodes))

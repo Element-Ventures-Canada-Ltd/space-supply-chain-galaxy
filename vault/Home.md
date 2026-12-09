@@ -8,7 +8,7 @@ tags: ["map", "home"]
 
 Handling: Unclassified — public
 
-Milky Way is the Middle Powers Space Supply Chain Map as linked notes. An open map of space and defence critical-input supply chains: who supplies what, the jurisdiction of ownership and control behind each supplier, and the dated, graded evidence. This folder is the same map as linked notes: 867 pages, one per record, with a wikilink for each link on the map.
+Milky Way is the Canada Space Supply Chain Map as linked notes. An open map of space and defence critical-input supply chains: who supplies what, the jurisdiction of ownership and control behind each supplier, and the dated, graded evidence. This folder is the same map as linked notes: 867 pages, one per record, with a wikilink for each link on the map.
 
 ## Start from a workflow
 

@@ -1,5 +1,5 @@
 # Handling: Unclassified - public
-# One-click reader for the Middle Powers Space Supply Chain Map vault (Windows).
+# One-click reader for the Canada Space Supply Chain Map vault (Windows).
 #   Double-click "Start Supply Chain Galaxy.cmd" in the repository root.
 #   -Stop   stop the reader
 # Serves vault/ read-only on this computer only (127.0.0.1). No account, nothing uploaded.
