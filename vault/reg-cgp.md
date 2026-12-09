@@ -22,6 +22,7 @@ Registration regime under the Defence Production Act for people who examine, pos
 - Evidence grade: Confirmed
 - As at: 8 Dec 2026
 - Source: PSPC, Controlled Goods Program, item 5504 of group 5 guidance (canada.ca)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=reg-cgp) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Government of Canada (PSPC)
 
 ## Build, Partner or Buy reading

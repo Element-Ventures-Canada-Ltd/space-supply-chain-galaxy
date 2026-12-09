@@ -22,6 +22,7 @@ Small-satellite launch vehicle. Payload figure to verify before release. Class i
 - Evidence grade: Speculative
 - As at: 7 Dec 2026
 - Source: Element Ventures reading of public sources, tier S; payload to verify
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=veh-electron) (works while Start Supply Chain Galaxy is running)
 - Launch class: Light
 
 ## Build, Partner or Buy reading

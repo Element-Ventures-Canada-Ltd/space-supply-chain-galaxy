@@ -22,6 +22,7 @@ Federal review of foreign investments that could be injurious to national securi
 - Evidence grade: Confirmed
 - As at: 8 Dec 2026
 - Source: Investment Canada Act, Part IV.1 (laws-lois.justice.gc.ca); Element Ventures public-source intake
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=reg-ica) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Government of Canada
 
 ## Build, Partner or Buy reading

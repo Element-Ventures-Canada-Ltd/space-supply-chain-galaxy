@@ -22,6 +22,7 @@ Test-site lessor for the London static test facility. The federal-lands determin
 - Evidence grade: Confirmed
 - As at: 10 Nov 2026
 - Source: IAAC project 90880; airport release 1 Oct 2026 (P)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=gliaa) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Canada (ON)
 
 ## Build, Partner or Buy reading

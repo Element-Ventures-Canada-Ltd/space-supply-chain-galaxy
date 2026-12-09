@@ -22,6 +22,7 @@ Avionics test posting names design or procurement of boards. A search frame, not
 - Evidence grade: Inferred
 - As at: 28 Nov 2026
 - Source: Element Ventures public-source intake
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=fr-el) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

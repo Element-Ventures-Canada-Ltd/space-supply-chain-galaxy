@@ -22,6 +22,7 @@ Public sources show few Canadian metal additive-manufacturing firms. The one out
 - Evidence grade: Inferred
 - As at: 7 Dec 2026
 - Source: Element Ventures reading of public sources, tier S (self-assessed); not a determination
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=ck-am) (works while Start Supply Chain Galaxy is running)
 - Make, partner or buy (as stated): Options to examine, not a recommendation: partner with a Canadian additive firm, qualify more than one route, or build in-house capacity.
 
 ## Build, Partner or Buy reading

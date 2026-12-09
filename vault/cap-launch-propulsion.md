@@ -22,6 +22,7 @@ Capability named in the registry; 2 providers on record.
 - Evidence grade: Not graded
 - As at: 7 Oct 2026
 - Source: Registry extract, 7 Oct 2026
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=cap-launch-propulsion) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

@@ -7,6 +7,7 @@ Run after `python3 tools/build_notes_vault.py`.
 """
 import re
 import sys
+from urllib.parse import quote
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -23,6 +24,10 @@ def main():
     for n in data["nodes"]:
         if b.fname(n["id"]) not in pages:
             errs.append("no page for record " + n["id"])
+    for n in data["nodes"]:
+        text = pages.get(b.fname(n["id"]), "")
+        if "(%s#object=%s)" % (b.MAP_URL, quote(n["id"], safe="")) not in text:
+            errs.append("%s: no link back to the map" % n["id"])
     for name, text in pages.items():
         if not text.startswith("---\n"):
             errs.append(name + ": missing front matter")

@@ -22,6 +22,7 @@ Reference launcher. Vulcan Centaur has two BE-4 engines on the first stage, boug
 - Evidence grade: Reported
 - As at: 7 Dec 2026
 - Source: Wikipedia, United Launch Alliance, read 7 Dec 2026 (https://en.wikipedia.org/wiki/United_Launch_Alliance) (AS); Air & Space Forces Magazine, 10 Feb 2026 (AS); Defense Daily, 28 Sep 2018 (AS, older)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=l-ula) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Joint venture of Lockheed Martin and Boeing (50/50), based in Centennial, Colorado. State of formation not checked.
 
 ## Build, Partner or Buy reading

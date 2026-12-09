@@ -22,6 +22,7 @@ Canada is a leading exporter (WITS 2024). Canadian candidates graded Reported.
 - Evidence grade: Reported
 - As at: 3 Dec 2026
 - Source: Element Ventures analyst mapping (AS; HS mapping to verify)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=hs-ni) (works while Start Supply Chain Galaxy is running)
 - Customs code: 7504.00
 
 ## Build, Partner or Buy reading

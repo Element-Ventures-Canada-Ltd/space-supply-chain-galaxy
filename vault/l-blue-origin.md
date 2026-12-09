@@ -22,6 +22,7 @@ Reference launcher. New Glenn has seven BE-4 engines (liquefied natural gas and 
 - Evidence grade: Reported
 - As at: 7 Dec 2026
 - Source: Wikipedia, Blue Origin, read 7 Dec 2026 (https://en.wikipedia.org/wiki/Blue_Origin) (AS); newspaceeconomy.ca, 14 Nov 2026 (AS)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=l-blue-origin) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Privately held, founded by Jeff Bezos; headquartered in Kent, Washington. Country and state of incorporation not checked.
 
 ## Build, Partner or Buy reading

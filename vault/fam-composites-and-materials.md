@@ -22,6 +22,7 @@ Element Ventures grouping of space-relevant HS products. A reading aid, not a cl
 - Evidence grade: Not graded
 - As at: 7 Dec 2026
 - Source: Harvard Growth Lab Atlas of Economic Complexity, CC0 1.0, HS92 6-digit, 2024, retrieved 7 Dec 2026; family grouping by Element Ventures (tier S)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=fam-composites-and-materials) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

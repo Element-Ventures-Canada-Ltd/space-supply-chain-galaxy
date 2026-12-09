@@ -22,6 +22,7 @@ Roles seen on the company job board (Rippling, fetched 28 Nov 2026, P). Hiring g
 - Evidence grade: Not graded
 - As at: 28 Nov 2026
 - Source: Element Ventures public-source intake, 28 Nov 2026
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=crc-wf) (works while Start Supply Chain Galaxy is running)
 - Make, partner or buy (as stated): Roles show what CRC does in-house; they are not purchases
 
 ## Build, Partner or Buy reading

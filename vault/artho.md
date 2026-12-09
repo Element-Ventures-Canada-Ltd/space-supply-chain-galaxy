@@ -22,6 +22,7 @@ Gaskets and mechanical seals for pumps and rotating equipment (oil and gas, mini
 - Evidence grade: Inferred
 - As at: 5 Dec 2026
 - Source: Element Ventures public-source scan, 5 Dec 2026 (AS; no registry check); arthomson.com, 2025
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=artho) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Canadian owned and operated (stated by the firm); parent not stated
 
 ## Build, Partner or Buy reading

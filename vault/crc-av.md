@@ -22,6 +22,7 @@ Flight computing, GNC, electrical. Named partners have undisclosed scope.
 - Evidence grade: Not graded
 - As at: 28 Nov 2026
 - Source: Element Ventures public-source intake, 28 Nov 2026
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=crc-av) (works while Start Supply Chain Galaxy is running)
 - Make, partner or buy (as stated): Partner (named, scope undisclosed)
 
 ## Build, Partner or Buy reading

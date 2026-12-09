@@ -22,6 +22,7 @@ Space-sector organisation on record. Public digital-thread record in data/digita
 - Evidence grade: Confirmed
 - As at: 1 Mar 2026
 - Source: https://www.relativityspace.com/press-release/2023/9/5/relativity-space-signs-lease-on-historic-nasa-test-stand; https://www.nasa.gov/news-release/nasa-stennis-inks-expanded-test-complex-agreement-with-relativity-space/ (registry extract)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=r-relativity-space) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Incorporated: United States. Controlled from: United States.
 - Launch class: Medium, Heavy
 

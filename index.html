@@ -274,10 +274,11 @@ function addForm(type,link){const o=type||'supplier';sel=null;const base=link||(
 const STG=[['sub','Subsystem',n=>n.t==='sub'],['supplier','Supplier',n=>n.t==='org'||n.t==='co'],['input','Input',n=>n.t==='in'],['hs','Customs code',n=>n.hs&&n.hs.length],['part','Part',n=>n.t==='part'],['service','Service',n=>n.t==='svc'],['tech','Technology',n=>n.t==='tech']];
 window.drill=function(n){window.__lastSel=n.id;const here=[n,...nb[n.id].map(p=>p[0])];
  let h='<div class="row"><b>Drill down</b><div class="dr">'+STG.map(([k,l,f])=>{const m=here.filter(f);return '<button class="ub'+(m.length?'':' dis')+'" data-s="'+k+'" title="'+l+(m.length?' ('+m.length+')':' (none on record)')+'">'+ic(k,20)+(m.length?'<i>'+m.length+'</i>':'')+'</button>'}).join('')+
- '<button class="ub" data-s="export" title="Export status">'+ic('export',20)+'</button><button class="ub" data-s="compliance" title="Compliance">'+ic('compliance',20)+'</button><button class="ub" data-s="notes" title="Export as Markdown notes (Foam, SilverBullet)">'+ic('notes',20)+'</button><button class="ub" data-s="add" title="Add your data here">'+ic('add',20)+'</button></div><div id="drl"></div></div>';
+ '<button class="ub" data-s="export" title="Export status">'+ic('export',20)+'</button><button class="ub" data-s="compliance" title="Compliance">'+ic('compliance',20)+'</button><button class="ub" data-s="notes" title="Export as Markdown notes (Foam, SilverBullet)">'+ic('notes',20)+'</button>'+(window.__nb?'<button class="ub" data-s="nb-sb" title="Open this record\'s note in SilverBullet">'+ic('nbsb',20)+'</button>'+(window.__nb.vault?'<button class="ub" data-s="nb-foam" title="Open this record\'s note in Foam (VS Code)">'+ic('nbfoam',20)+'</button>':''):'')+'<button class="ub" data-s="add" title="Add your data here">'+ic('add',20)+'</button></div><div id="drl"></div></div>';
  setTimeout(()=>{document.querySelectorAll('.dr .ub').forEach(b=>b.onclick=()=>{const s=b.dataset.s,o=document.getElementById('drl');
   if(s==='add'){addForm('supplier',n.id);return}
   if(s==='notes'){exportNotes(n);return}
+  if(s==='nb-sb'||s==='nb-foam'){window.openNote(n,s==='nb-foam');return}
   if(s==='export')o.innerHTML='<span class="mut">Export status: '+XS[n.xs||0]+(n.xs?'':'. No record on this page; add one with the + icon.')+'</span>';
   else if(s==='compliance')o.innerHTML='<span class="mut">Compliance: '+CS[n.cs||0]+(n.cs?'':'. No record on this page; add one with the + icon.')+'</span>';
   else{const st=STG.find(x=>x[0]===s),m=here.filter(st[2]);o.innerHTML=m.length?m.map(x=>'<button class="nb" onclick="go(\''+x.id+'\')">'+esc(x.l.slice(0,70))+'</button>').join(''):'<span class="mut">None on record for '+st[1].toLowerCase()+'.</span>'}})},0);return h};
@@ -293,6 +294,23 @@ window.iconify=function(){document.querySelectorAll('#flt button,#lensbox button
 (function(){const r=document.getElementById('rail');const lps=[...r.querySelectorAll('.lp')];if(lps.length){const w=document.createElement('div');w.id='lpbox';lps[0].before(w);lps.forEach(b=>w.appendChild(b))}iconify()})();
 (function(){const tb=document.querySelector('#timebox button');if(!tb)return;const full=()=>tb.textContent;const fix=()=>{const t=tb.textContent.trim();if(!/^Time lens/.test(t))return;const on=/: on/.test(t);tb.title=t;mo.disconnect();tb.innerHTML=ic('time',22)+'<span>Time lens '+(on?'on':'off')+'</span>';tb.classList.toggle('tl-on',on);mo.observe(tb,{childList:true,characterData:true,subtree:true})};const mo=new MutationObserver(fix);fix()})();
 
+
+/* Live notes link (local only). Reads galaxy-config.json from the local map server started by
+   "Start Supply Chain Galaxy.cmd"; absent anywhere else, so nothing changes on a hosted copy. */
+(function(){
+ const fname=id=>id.replace(/[^A-Za-z0-9._-]+/g,'-').replace(/^-+|-+$/g,'');
+ Object.assign(IC,{nbsb:'<path d="M5 3h10l4 4v14H5z"/><path d="M15 3v4h4M8 12h8M8 16h5"/>',nbfoam:'<path d="M4 6h16M4 12h10M4 18h16"/><circle cx="19" cy="12" r="2"/>'});
+ window.openNote=function(n,foam){const c=window.__nb;if(!c)return;const f=fname(n.id);
+  if(foam){if(c.vault){location.href='vscode://file/'+encodeURI(c.vault.replace(/\\/g,'/').replace(/^\/+/,'')+'/'+f+'.md')}}
+  else window.open(c.notes.replace(/\/$/,'')+'/'+encodeURIComponent(f),'_blank','noopener')};
+ const fromHash=()=>{const m=/^#object=([^&]+)/.exec(location.hash);if(m){try{go(decodeURIComponent(m[1]))}catch(e){}}};
+ window.addEventListener('hashchange',fromHash);
+ if(/^https?:$/.test(location.protocol)&&/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
+  fetch('galaxy-config.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{
+   if(c&&typeof c.notes==='string'&&/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?\/?$/.test(c.notes)){window.__nb={notes:c.notes,vault:typeof c.vault==='string'?c.vault:''};if(window.__lastSel&&byId[window.__lastSel])select(byId[window.__lastSel])}
+   fromHash()}).catch(()=>{fromHash()})}
+ else fromHash();
+})();
 window.exportNotes=function(n){const nm=x=>x.l.replace(/[\[\]|#^]/g,' ').trim();const rec=[n,...nb[n.id].map(p=>p[0])];const seen=new Set();let md='<!-- Handling: Unclassified — public. Generated from the Space Supply Chain Galaxy. Split on the "# " headings to get one note per file for Foam or SilverBullet. -->\n\n';
  rec.forEach(x=>{if(seen.has(x.id))return;seen.add(x.id);md+='# '+nm(x)+'\n\n- type: '+(TN[x.t]||x.t)+'\n- evidence grade: '+(x.g?GN[x.g]:'none')+'\n- as at: '+x.a+'\n- source: '+x.s+'\n';if(x.hs.length)md+='- customs code: '+x.hs.map(p=>p[0]).join(', ')+'\n';if(x.xs)md+='- export status: '+XS[x.xs]+'\n';if(x.cs)md+='- compliance: '+CS[x.cs]+'\n';md+='\n'+x.d+'\n\nLinks: '+nb[x.id].map(p=>'[['+nm(p[0])+']]').join(' ')+'\n\nIndicator, not a determination. Corrections welcome.\n\n---\n\n'});
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md],{type:'text/markdown'}));a.download='galaxy-notes-'+n.id+'.md';a.click()};

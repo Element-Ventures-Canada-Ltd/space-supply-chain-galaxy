@@ -22,6 +22,7 @@ Precision parts, targets aerospace; C$4.7M FedDev Ontario (2023). No bearing or 
 - Evidence grade: Inferred
 - As at: 5 Dec 2026
 - Source: Element Ventures public-source scan, 5 Dec 2026 (AS; no registry check); FedDev Ontario page, Oct 2025
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=aberg) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Germany: subsidiary of Berger Group; plant in Brampton, ON
 
 ## Build, Partner or Buy reading

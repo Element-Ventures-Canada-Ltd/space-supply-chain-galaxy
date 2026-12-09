@@ -22,6 +22,7 @@ Public statement by the company CEO: about half government and half private capi
 - Evidence grade: Reported
 - As at: 3 Sep 2026
 - Source: Canadian Explorers, 3 Sep 2026 (AS; to verify at source)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=cap-need) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

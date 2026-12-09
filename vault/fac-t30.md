@@ -22,6 +22,7 @@ Modelled target (tier S) used by the pilot model: first orbital MLV launch by 20
 - Evidence grade: Speculative
 - As at: 7 Dec 2026
 - Source: Modelled by Element Ventures from the MLV reference model (tier S); not a company plan
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=fac-t30) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

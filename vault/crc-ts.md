@@ -22,6 +22,7 @@ Etobicoke engine shop (built, Jul 2026); London static test site (in build, grou
 - Evidence grade: Not graded
 - As at: 28 Nov 2026
 - Source: Element Ventures public-source intake, 28 Nov 2026
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=crc-ts) (works while Start Supply Chain Galaxy is running)
 - Make, partner or buy (as stated): Build and lease
 
 ## Build, Partner or Buy reading

@@ -22,6 +22,7 @@ Inferred from the propellant choice. A search frame, not a map.
 - Evidence grade: Inferred
 - As at: 28 Nov 2026
 - Source: Element Ventures public-source intake
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=fr-lng) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

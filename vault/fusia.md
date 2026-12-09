@@ -22,6 +22,7 @@ Metal additive parts for aero, space and defence; plant in Greater Montreal. Sou
 - Evidence grade: Inferred
 - As at: 5 Dec 2026
 - Source: Element Ventures public-source scan, 5 Dec 2026 (AS; no registry check); Metal AM article, 31 May 2018
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=fusia) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: To verify (control and current status not stated)
 
 ## Build, Partner or Buy reading

@@ -22,6 +22,7 @@ Public programme record. Aim: secure military satellite communications for the C
 - Evidence grade: Confirmed
 - As at: 7 Dec 2026
 - Source: Defence Investment Agency news release, 4 Aug 2026; PSPC news release, 9 Dec 2025 (both canada.ca); Breaking Defense, 4 Aug 2026
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=escp-p) (works while Start Supply Chain Galaxy is running)
 - Make, partner or buy (as stated): Public-source layer only. No supplier-level or bill-of-materials records are included.
 
 ## Build, Partner or Buy reading

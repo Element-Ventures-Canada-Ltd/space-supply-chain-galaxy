@@ -22,6 +22,7 @@ Modelled (tier S). Simulation-based assessment of workplace competence against t
 - Evidence grade: Speculative
 - As at: 6 Dec 2026
 - Source: Modelled pilot, tier S (analyst judgment)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=fac-tr) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 

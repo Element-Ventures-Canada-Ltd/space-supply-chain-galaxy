@@ -22,6 +22,7 @@ List made under the Export and Import Permits Act of countries to which exports 
 - Evidence grade: Confirmed
 - As at: 8 Dec 2026
 - Source: Export and Import Permits Act, Area Control List and Import Control List (laws-lois.justice.gc.ca)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=reg-aca) (works while Start Supply Chain Galaxy is running)
 - Ownership and control: Government of Canada
 
 ## Build, Partner or Buy reading

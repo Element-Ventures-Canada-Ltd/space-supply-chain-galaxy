@@ -22,6 +22,7 @@ A public scan on 5 Dec 2026 found no Canadian-controlled cryogenic bearing or ro
 - Evidence grade: Inferred
 - As at: 5 Dec 2026
 - Source: Element Ventures public scan, 5 Dec 2026 (AS, to verify)
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=ck-brg) (works while Start Supply Chain Galaxy is running)
 - Make, partner or buy (as stated): Options to examine: allied foreign source, partner to develop a Canadian source, or design around.
 
 ## Build, Partner or Buy reading

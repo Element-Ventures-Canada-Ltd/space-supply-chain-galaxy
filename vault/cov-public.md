@@ -22,6 +22,7 @@ Of 396 organisations in the public-source export, 4 have a control jurisdiction 
 - Evidence grade: Reported
 - As at: 6 Dec 2026
 - Source: Element Ventures registry, public-source records only; export of 6 Dec 2026
+- On the map: [Open this record on the map](http://127.0.0.1:3101/#object=cov-public) (works while Start Supply Chain Galaxy is running)
 
 ## Build, Partner or Buy reading
 
