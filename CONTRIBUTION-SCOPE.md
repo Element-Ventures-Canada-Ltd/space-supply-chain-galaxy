@@ -46,9 +46,9 @@ relationships**, not specifications. Examples:
 
 ## Data
 
-Data contributions follow DATA-CONTRIBUTIONS.md. Until a revised rule is
-published there, only synthetic data, or public data licensed for redistribution
-and model training, is accepted.
+Data contributions follow DATA-CONTRIBUTIONS.md. Real (non-synthetic) records
+are wanted: public, citable and licensed for redistribution, under `data/`.
+Synthetic data is accepted for examples and tests only.
 
 ## Clearance before contributing
 
