@@ -107,9 +107,10 @@ const TN={"cmp": "Milestone (modelled)","fund": "Funder or capital","card": "Ris
 const CN={C:'Worked example',G:'Registry',U:'US launchers',T:'Global trade',F:'Illustrative facility',B:'Backbone registry'};
 let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
 const nodes=D.nodes,links=D.links,byId={};nodes.forEach(n=>byId[n.id]=n);
-const ANC={C:[-130,-150],G:[380,-120],U:[-20,420],T:[520,430],F:[-40,-420],B:[-700,-500]};
+const ANC={C:[250,-170],G:[420,-100],U:[-20,420],T:[520,430],F:[-40,-420],B:[-700,-500]};
+const LPIN={'r-r-001':[470,-250],'r-r-002':[560,-130]};
 nodes.forEach(n=>{const a=ANC[n.c[0]],ang=rnd()*6.283,r=60+rnd()*200*(n.c[0]==='B'?2.6:1);n.x=a[0]+Math.cos(ang)*r;n.y=a[1]+Math.sin(ang)*r;n.vx=n.vy=0;n.ph=rnd()*6.28;
- n.size=n.t==='co'?15:n.t==='sub'||n.big?10:n.t==='card'?7:n.t==='pool'?10:n.t==='in'?5:n.t==='cmp'?7:5.5;n.pin=n.t==='co';if(n.pin){n.x=ANC[n.c[0]][0];n.y=ANC[n.c[0]][1]}
+ n.size=n.t==='co'||LPIN[n.id]?15:n.t==='sub'||n.big?10:n.t==='card'?7:n.t==='pool'?10:n.t==='in'?5:n.t==='cmp'?7:5.5;n.pin=n.t==='co'||!!LPIN[n.id];if(n.pin){const q=LPIN[n.id]||ANC[n.c[0]];n.x=q[0];n.y=q[1]}
  n.shared=n.c.length>1&&n.t!=='in'});
 links.forEach(l=>{l.A=byId[l.a];l.B=byId[l.b]});
 const nb={};nodes.forEach(n=>nb[n.id]=[]);links.forEach(l=>{nb[l.a].push([l.B,l]);nb[l.b].push([l.A,l])});
@@ -204,10 +205,10 @@ function frame(){t+=.016;easeNodes();cam.x+=(tgt.x-cam.x)*.3;cam.y+=(tgt.y-cam.y
   if(n.fx){x.strokeStyle='#7B2232';x.lineWidth=2;x.beginPath();x.arc(px,py,r+4,0,7);x.stroke()}
   if(sel===n){x.strokeStyle='#051C2C';x.lineWidth=1.5;x.beginPath();x.arc(px,py,r+8,0,7);x.stroke()}
   if(RM&&window.BN&&window.BN.has(n.id)&&vis(n)){const bx=px+r*.75,by=py-r*.75;x.globalAlpha=1;x.fillStyle='#B3261E';x.beginPath();x.arc(bx,by,7,0,7);x.fill();x.strokeStyle='#fff';x.lineWidth=1.5;x.stroke();x.fillStyle='#fff';x.font='700 10px Inter,Arial';x.textAlign='center';x.fillText('!',bx,by+3.5);x.textAlign='left'}
-  const showL=(window.LBL&&window.NOGHOST&&n.t!=='role'&&n.t!=='in')||(flt==='T'&&n.id.startsWith('x-'))||n.t==='co'||n.t==='sub'||n.t==='pool'||sel===n||hov===n||(cam.z>1.5&&n.t!=='in')||(n.t==='in'&&cam.z>.8)||(sel&&nb[sel.id].some(q=>q[0]===n));
-  if(showL&&vis(n))LQ.push([n,px,py,r,(sel===n||hov===n?4:n.t==='co'?3:(sel&&nb[sel.id].some(q=>q[0]===n))?2:n.t==='sub'||n.t==='pool'?1:0)]);
+  const showL=(window.LBL&&window.NOGHOST&&n.t!=='role'&&n.t!=='in')||(flt==='T'&&n.id.startsWith('x-'))||n.t==='co'||!!LPIN[n.id]||n.t==='sub'||n.t==='pool'||sel===n||hov===n||(cam.z>1.5&&n.t!=='in')||(n.t==='in'&&cam.z>.8)||(sel&&nb[sel.id].some(q=>q[0]===n));
+  if(showL&&vis(n))LQ.push([n,px,py,r,(sel===n||hov===n?4:n.t==='co'||LPIN[n.id]?3:(sel&&nb[sel.id].some(q=>q[0]===n))?2:n.t==='sub'||n.t==='pool'?1:0)]);
   x.globalAlpha=1});
- x.globalAlpha=1;const PL=[];LQ.sort((a,b)=>b[4]-a[4]).forEach(([n,px,py,r,pr])=>{const tx0=(n.t==='in'&&n.hs.length&&cam.z>1?'HS '+n.hs.map(p=>p[0]).join(' · ')+'  ':'')+(n.l.length>34?n.l.slice(0,32)+'…':n.l)+(window.VM!=='ledger'&&VR[n.id]?'  · '+VR[n.id][0]+' · '+BANDN[VR[n.id][1]]:'');x.font=(n.t==='co'?'700 13px':'500 11px')+' Inter,Arial';const w=x.measureText(tx0).width,L=px+r+6,T=py-6;if(pr<3&&PL.some(q=>L<q[2]&&L+w>q[0]&&T<q[3]&&T+13>q[1]))return;PL.push([L,T,L+w,T+13]);x.fillStyle='rgba(250,251,252,.78)';x.fillRect(L-2,T-1,w+4,15);x.fillStyle='#051C2C';x.textAlign='left';x.fillText(tx0,L,py+4)});
+ x.globalAlpha=1;const PL=[];LQ.sort((a,b)=>b[4]-a[4]).forEach(([n,px,py,r,pr])=>{const tx0=(n.t==='in'&&n.hs.length&&cam.z>1?'HS '+n.hs.map(p=>p[0]).join(' · ')+'  ':'')+(n.l.length>34?n.l.slice(0,32)+'…':n.l)+(window.VM!=='ledger'&&VR[n.id]?'  · '+VR[n.id][0]+' · '+BANDN[VR[n.id][1]]:'');x.font=(n.t==='co'||LPIN[n.id]?'700 13px':'500 11px')+' Inter,Arial';const w=x.measureText(tx0).width,L=px+r+6,T=py-6;if(pr<3&&PL.some(q=>L<q[2]&&L+w>q[0]&&T<q[3]&&T+13>q[1]))return;PL.push([L,T,L+w,T+13]);x.fillStyle='rgba(250,251,252,.78)';x.fillRect(L-2,T-1,w+4,15);x.fillStyle='#051C2C';x.textAlign='left';x.fillText(tx0,L,py+4)});
  requestAnimationFrame(frame)}frame();
 document.getElementById('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,1)],{type:'application/json'}));a.download='supply-chain-galaxy-data.json';a.click()};
 
