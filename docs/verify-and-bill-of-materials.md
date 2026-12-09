@@ -2,7 +2,7 @@ Handling: Unclassified — public
 
 # Verify before you run
 
-Status (9 Dec 2026): signed build provenance and checksum on each release Built (release workflow); signed launcher script (Authenticode) Planned, undated; bundled SilverBullet binary for offline use Planned, undated.
+Status (9 Dec 2026): signed build provenance and checksum on each release Built (release workflow); signed launcher script (Authenticode) Planned, undated; bundled SilverBullet binary (no download on first run) Planned, undated.
 
 The map is open and the launcher is a short, readable script. You do not need to trust a download: check it.
 
@@ -10,7 +10,7 @@ The map is open and the launcher is a short, readable script. You do not need to
 
 1. Download the zip and its `.sha256` file from the [Releases page](https://github.com/element-ventures-canada-ltd/space-supply-chain-galaxy/releases).
 2. Compare the hash. In PowerShell: `Get-FileHash .\<file>.zip -Algorithm SHA256`, then compare with the `.sha256` file.
-3. Check the build provenance, which proves the zip was built by this repository's release workflow from the tagged commit: `gh attestation verify .\<file>.zip --repo Element-Ventures-Canada-Ltd/space-supply-chain-galaxy`.
+3. Check the build provenance, which shows the zip was built by this repository's release workflow from the tagged commit: `gh attestation verify .\<file>.zip --repo Element-Ventures-Canada-Ltd/space-supply-chain-galaxy`.
 4. Windows marks files downloaded through a browser and may warn about an unknown publisher, because the scripts are not yet code-signed. After steps 2 and 3 pass, run `Get-ChildItem -Recurse . | Unblock-File` in the unzipped folder. A `git clone` does not trigger the warning.
 
 ## What the launcher does
