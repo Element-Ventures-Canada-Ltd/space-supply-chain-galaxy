@@ -95,6 +95,28 @@ Open (Apache-2.0 code, OGL-Canada-2.0 data): grammar, schema, validator, this vi
 
 The code and the data licences are separate. See NOTICE and LICENSING.md. The code has no AGPL dependency: it is plain JavaScript in one file.
 
+## Acknowledgements and sources
+
+**Data.**
+- Harvard Growth Lab, *The Atlas of Economic Complexity* (CC0 1.0): trade context. Cite as: Growth Lab at Harvard University, The Atlas of Economic Complexity.
+- Global Legal Entity Identifier Foundation (GLEIF), Level 1 and Level 2 records (CC0 1.0): legal entity names and parent readings.
+- U.S. Securities and Exchange Commission, EDGAR: filings used for parent and subsidiary readings.
+- USAspending.gov, U.S. Department of the Treasury: federal award records.
+- Companies House (UK): company records. Contains public sector information licensed under the Open Government Licence v3.0.
+- Government of Canada open data (open.canada.ca), Corporations Canada (ISED) and OrgBook BC: Canadian registry records, cited per record.
+
+Each record carries its own source link and as-at date. Full attribution text: [NOTICE](NOTICE) and [docs/ownership-layer.md](docs/ownership-layer.md).
+
+**Software.**
+- [Foam](https://github.com/foambubble/foam) and [SilverBullet](https://github.com/silverbulletmd/silverbullet) (both MIT): the linked notes vault. SilverBullet 3.0.1 is fetched from its official release by the Windows launcher.
+- [three.js](https://threejs.org) r128 and OrbitControls (MIT): the reference turbopump viewer. Licence text in `data/reference/tp-mlv-ref/LICENSE-three.txt`.
+
+**Standards and background reading.**
+- [FollowTheMoney](https://followthemoney.tech), [Beneficial Ownership Data Standard](https://standard.openownership.org) (Open Ownership) and the [Legal Entity Identifier](https://www.gleif.org) (ISO 17442): the identifier and ownership vocabularies this map lines up with. See [docs/crosswalk.md](docs/crosswalk.md).
+- Open Government Licence – Canada 2.0, which covers this repository's data.
+
+Trademarks and names belong to their owners.
+
 See also [docs/crosswalk.md](docs/crosswalk.md) (mapping to FollowTheMoney, the Beneficial Ownership Data Standard and the Legal Entity Identifier) and [docs/positioning-and-outreach.md](docs/positioning-and-outreach.md).
 
 ## The trade
