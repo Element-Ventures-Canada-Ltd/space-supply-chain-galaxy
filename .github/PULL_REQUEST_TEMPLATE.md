@@ -9,7 +9,8 @@ Refs #
 
 ## Checklist
 
-- [ ] Records are synthetic only; no real organizations, people, figures or confidential material
+- [ ] Records are real and public: each cites a public https source and is graded confirmed or reported (under `data/`), or is clearly marked synthetic (under `examples/`)
+- [ ] No confidential, non-public, personal or export-controlled material, and nothing shared in confidence
 - [ ] Every new or changed file carries a `Handling:` marking
 - [ ] `python3 tools/validate.py` passes locally
 

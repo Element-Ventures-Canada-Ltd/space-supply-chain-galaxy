@@ -7,6 +7,14 @@ Handling: Unclassified — public
 3. **Open a pull request** from a branch on your fork. CI runs the validator and the data-handling guard; the CLA bot checks your signature. A maintainer approves the first CI run of a first-time contributor.
 4. **Commit signing is optional.** Pull requests are squash-merged, and GitHub signs the resulting commit on `main`.
 
+## What we are asking for
+
+Real records, not synthetic ones. The map is only as useful as the real, dated, graded evidence in it: who supplies what, who owns and controls each supplier, and the public source for each fact. Synthetic records exist only to show how the map works.
+
+In return you get the open map, the validator and the viewer to use as you like, your own records layered on top of it and kept local, and the right to correct any record that names you. Contributions are unpaid.
+
+Only public material can be contributed here, because this repository is public: sources you can cite by https URL and that permit redistribution of the facts. Non-public supplier files, shared-in-confidence material and anything controlled are not accepted here. Write to the address in [SECURITY.md](SECURITY.md) if you hold material like that and want to discuss another route.
+
 ## Rules
 
 - Real-world records are accepted only under `data/`, built from public, citable sources with a complete `provenance.yaml` ([DATA-CONTRIBUTIONS.md](DATA-CONTRIBUTIONS.md)). Everywhere else, synthetic data only.
