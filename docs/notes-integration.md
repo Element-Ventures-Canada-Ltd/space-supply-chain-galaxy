@@ -2,7 +2,7 @@ Handling: Unclassified — public
 
 # Using the Galaxy with Foam and SilverBullet
 
-Status (9 Dec 2026): single-object Markdown export Built; full linked-notes vault Built (generated, checked in CI); live two-way link between the map and the notes, through the Windows launcher, In build (code merged on approval; first run on a Windows computer not yet done). Live link on macOS and Linux Planned, undated. Live link with a hosted copy of the map: not offered.
+Status (14 Dec 2026): single-object Markdown export Built; full linked-notes vault Built (generated, checked in CI); live two-way link between the map and the notes, through the Windows launcher, Built (first run on a Windows computer confirmed by the owner, 14 Dec 2026). Live link on macOS and Linux Planned, undated. Live link with a hosted copy of the map: not offered.
 
 Foam and SilverBullet are open-source (MIT) note tools that read plain Markdown with `[[wiki links]]`. The Galaxy page can export any object and its linked objects as Markdown notes, so a team can keep its own working notes next to the map.
 
