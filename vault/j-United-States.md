@@ -33,6 +33,8 @@ Unscored: no public basis recorded for a Build, Partner or Buy reading.
 - Ownership, control or family: [[l-blue-origin|Blue Origin]] — controlled from (our reading) (Reported)
 - Ownership, control or family: [[l-spacex|SpaceX (Space Exploration Technologies Corp.)]] — controlled from (our reading) (Reported)
 - Ownership, control or family: [[l-ula|United Launch Alliance (ULA)]] — controlled from (our reading) (Reported)
+- Ownership, control or family: [[o-anthropic|Anthropic]] — controlled from (our reading, to verify) (Inferred)
+- Ownership, control or family: [[o-google|Google (Alphabet Inc.)]] — controlled from (our reading, to verify) (Inferred)
 - Ownership, control or family: [[r-r-011|Honeywell Aerospace Canada (ex-COM DEV)]] — controlled from (Reported)
 - Ownership, control or family: [[r-r-014|Sinclair Interplanetary (Rocket Lab)]] — controlled from (Reported)
 - Ownership, control or family: [[r-r-023|exactEarth (Spire Global)]] — controlled from (Reported)

@@ -37,7 +37,7 @@ An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A sign
 - [[crcw17|Supply Chain and Procurement Manager]]: Low simulation fit. Source and make-or-buy decisions: table-top decision simulation on route candidates.
 - [[crcw01|Head, Propulsion (includes supplier and subcontractor management)]]: Low simulation fit. Supplier and subcontractor management.
 
-## All records in this workflow (747)
+## All records in this workflow (749)
 
 ### Gap or unnamed slot (12)
 
@@ -268,7 +268,7 @@ An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A sign
 - [[tp-7601|Unwrought aluminum]]
 - [[hs6-848120|Valves for hydraulic or pneumatic systems · HS 848120]]
 
-### Organisation (497)
+### Organisation (499)
 
 - [[b-rg-0145|5N Plus (incl. AZUR SPACE)]]
 - [[b-sa-0058|A & J VACUUM SERVICES INC]]
@@ -314,6 +314,7 @@ An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A sign
 - [[b-sa-0183|ATVIROTECH INC.]]
 - [[b-sa-0283|AZENTA, INC.]]
 - [[x-DZA|Algeria]]
+- [[o-anthropic|Anthropic]]
 - [[r-r-074|Arcfield Canada]]
 - [[x-AUS|Australia]]
 - [[x-AUT|Austria]]
@@ -453,6 +454,7 @@ An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A sign
 - [[x-GRC|GRC]]
 - [[b-rg-0171|General Dynamics OTS Canada]]
 - [[x-DEU|Germany]]
+- [[o-google|Google (Alphabet Inc.)]]
 - [[b-sa-0339|H & H ELECTRIC CO INC]]
 - [[b-sa-0325|HAGLER SYSTEMS, INC.]]
 - [[b-sa-0179|HARRY MAYER GMBH]]
