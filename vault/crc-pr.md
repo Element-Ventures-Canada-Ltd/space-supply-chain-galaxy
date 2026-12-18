@@ -30,7 +30,7 @@ Engine. Design in-house (observed). Valves, regulators and pressure vessels: mak
 - Reading: **Build**
 - Value at risk: Medium
 - Basis: Engine design in-house (stated). Valves, regulators and pressure vessels: make or buy undisclosed.
-- An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
+- An Element Ventures (Canada) Ltd. reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
 
 ## Links to this record
 

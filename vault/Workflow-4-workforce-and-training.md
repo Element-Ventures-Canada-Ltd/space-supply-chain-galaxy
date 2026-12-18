@@ -16,7 +16,7 @@ Hub record: [[crc-wf|Workforce]]
 
 - [[ck-sim|Workforce training and simulation enablement]]: **Partner**, Low value at risk. Safety-critical roles are the best candidates for simulation-based training; partner with an accreditation body or buy capacity.
 
-An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
+An Element Ventures (Canada) Ltd. reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
 
 ## Workforce roles and simulation fit
 

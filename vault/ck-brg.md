@@ -30,7 +30,7 @@ A public scan on 5 Dec 2026 found no Canadian-controlled cryogenic bearing or ro
 - Reading: **Buy**
 - Value at risk: High
 - Basis: No Canadian-controlled cryogenic bearing or rocket-grade seal maker found in a public scan on 5 Dec 2026 (AS).
-- An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
+- An Element Ventures (Canada) Ltd. reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
 
 ## Links from this record
 

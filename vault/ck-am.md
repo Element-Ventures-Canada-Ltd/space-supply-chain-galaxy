@@ -30,7 +30,7 @@ Public sources show few Canadian metal additive-manufacturing firms. The one out
 - Reading: **Partner**
 - Value at risk: High
 - Basis: Few Canadian metal additive firms. The one outside capability candidate on record changed owner on 12 May 2026 and is now US-controlled (Reported).
-- An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
+- An Element Ventures (Canada) Ltd. reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
 
 ## Links from this record
 

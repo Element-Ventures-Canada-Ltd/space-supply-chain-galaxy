@@ -8,13 +8,13 @@ Status: phase 1 (file drop) built; the `API feed` tile reads **In build**. Phase
 
 The API feed runs on the user's own computer and never leaves it. A small connector on that computer reads the organisation's own database, writes records in the map's existing record format to a local folder, and the existing local server (`tools/serve-map.ps1`) serves that folder to the map at `127.0.0.1`. Element Ventures runs no hosted API, receives no data and holds no credentials.
 
-This keeps the map's current promise ("never uploaded, nothing sent anywhere") true, and keeps Element Ventures out of custody of anyone's supply data and any export-controlled detail in it.
+This keeps the map's current promise ("never uploaded, nothing sent anywhere") true, and keeps Element Ventures (Canada) Ltd. out of custody of anyone's supply data and any export-controlled detail in it.
 
 ## Why this shape
 
 | Option | Verdict | Reason |
 |---|---|---|
-| Hosted EV API that receives uploads | Rejected for now | EV becomes custodian of third-party supply data; export-control, privacy and breach liability; breaks the published promise. |
+| Hosted API run by Element Ventures (Canada) Ltd. that receives uploads | Rejected for now | Element Ventures (Canada) Ltd. becomes custodian of third-party supply data; export-control, privacy and breach liability; breaks the published promise. |
 | Browser connects straight to the database | Rejected | Puts database credentials in a web page; browsers cannot speak most database protocols; widens the attack surface. |
 | **Local connector writes files; local server serves them read-only** | **Recommended** | Database credentials stay in the connector; the map only reads files; works with any database that can run a query or export CSV; reuses the existing server. |
 
@@ -90,19 +90,19 @@ Unknown fields are dropped. Records that fail validation are listed in a "Reject
 | 1. File drop | Server route, `.gitignore`, `feeds/template.csv`, CSV and JSON loader and validator, "Rejected" panel. Users fill the template or export CSV from Excel or their ERP. | Any organisation can load its own data the same day. |
 | 2. Connector kit | `tools/feed-connector.py` with a sample query file; writes `galaxy-feed/v1`; adds Excel (.xlsx) input. Sources in priority order below. Tests in `tools/`. | Repeatable pulls straight from their database. |
 | 3. Live refresh | Map re-reads `index.json` on a timer (ETag); the connector runs on a schedule. The Time lens shows what changed. | Feeds the planned **Learn** stage: re-graded links with new as-at dates. |
-| Later | Optional, consented contribution of selected records to the public map, by pull request as today. Still no hosted API. | Community growth without EV holding data. |
+| Later | Optional, consented contribution of selected records to the public map, by pull request as today. Still no hosted API. | Community growth without Element Ventures (Canada) Ltd. holding data. |
 
 ## Decisions (owner, 9 Dec 2026)
 
 1. **Formats.** Phase 1 accepts CSV and JSON. CSV is the default, with a blank template. Excel (.xlsx) follows in phase 2.
 2. **Default handling mark.** `Unclassified — internal`, changeable per file by the owner.
-3. **Connector sources, in order.** Order reflects the expected users (Canadian launch firms, mid-size suppliers and machine shops, government buyers); it is an Element Ventures judgment, not market-share data.
+3. **Connector sources, in order.** Order reflects the expected users (Canadian launch firms, mid-size suppliers and machine shops, government buyers); it is an Element Ventures (Canada) Ltd. judgment, not market-share data.
 
 | Priority | Source | Why |
 |---|---|---|
 | 1 | Excel / CSV export | Every supplier can produce it, whatever system they run. Phase 1. |
 | 2 | Microsoft SQL Server | Common database behind mid-market manufacturing ERP systems (for example Dynamics, Epicor, SYSPRO, SAP Business One), where supplier, part and purchase-order data usually sits. |
-| 3 | PostgreSQL | Common in newer firms' own systems and the likely choice for Element Ventures tools. |
+| 3 | PostgreSQL | Common in newer firms' own systems and the likely choice for Element Ventures (Canada) Ltd. tools. |
 | 4 | Generic ODBC | One driver path for Oracle, MySQL and others without per-database code. |
 | Later | Cloud systems (for example SAP S/4HANA Cloud, NetSuite, Salesforce) | Web APIs with their own sign-in handling, not databases. Deferred until a user asks. |
 

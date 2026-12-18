@@ -30,7 +30,7 @@ Roles that are safety-critical or costly to practise live (test, flight safety, 
 - Reading: **Partner**
 - Value at risk: Low
 - Basis: Safety-critical roles are the best candidates for simulation-based training; partner with an accreditation body or buy capacity.
-- An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
+- An Element Ventures (Canada) Ltd. reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
 
 ## Links from this record
 

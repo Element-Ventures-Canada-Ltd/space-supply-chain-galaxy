@@ -125,7 +125,7 @@ def node_page(n, by_id, nb, cat, ex):
     out += "\n## Build, Partner or Buy reading\n\n"
     if v:
         out += ("- Reading: **%s**\n- Value at risk: %s\n- Basis: %s\n"
-                "- An Element Ventures reading (tier S, analyst judgment), as at %s. "
+                "- An Element Ventures (Canada) Ltd. reading (tier S, analyst judgment), as at %s. "
                 "A signal of value at risk, not a determination, a rating or advice. Open to correction.\n"
                 % (v[0], BAND[v[1]], v[2], DEFAULT_ASOF))
     else:
@@ -185,7 +185,7 @@ def build():
             for n in scored:
                 v = vr[n["id"]]
                 page += "- %s: **%s**, %s value at risk. %s\n" % (wl(by_id, n["id"]), v[0], BAND[v[1]], v[2])
-            page += "\nAn Element Ventures reading (tier S, analyst judgment), as at %s. A signal of value at risk, not a determination, a rating or advice. Open to correction.\n\n" % DEFAULT_ASOF
+            page += "\nAn Element Ventures (Canada) Ltd. reading (tier S, analyst judgment), as at %s. A signal of value at risk, not a determination, a rating or advice. Open to correction.\n\n" % DEFAULT_ASOF
         else:
             page += "None: no public basis recorded.\n\n"
         page += "## Workforce roles and simulation fit\n\n"

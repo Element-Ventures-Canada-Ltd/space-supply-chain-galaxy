@@ -16,7 +16,7 @@ Hub record: [[crc-pr|Propulsion]]
 
 - [[crc-pr|Propulsion]]: **Build**, Medium value at risk. Engine design in-house (stated). Valves, regulators and pressure vessels: make or buy undisclosed.
 
-An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
+An Element Ventures (Canada) Ltd. reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
 
 ## Workforce roles and simulation fit
 

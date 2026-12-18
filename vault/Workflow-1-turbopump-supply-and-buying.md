@@ -27,7 +27,7 @@ Hub record: [[crc-tp|Turbopump]]
 - [[tpm-220|TP-220 LOX impeller]]: **Partner**, Medium value at risk. No supplier on record. Canadian metal additive leads exist; control of two is not confirmed.
 - [[tpm-310|TP-310 Blisk]]: **Partner**, Medium value at risk. No supplier on record. Canadian metal additive leads exist; control of two is not confirmed.
 
-An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
+An Element Ventures (Canada) Ltd. reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
 
 ## Workforce roles and simulation fit
 
