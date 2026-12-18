@@ -249,7 +249,7 @@ const UT={supplier:'org',part:'part',service:'svc',tech:'tech',input:'in',compli
 const XS=['Not recorded','No licence needed','Licence required','Controlled item','Under review'],CS=['Not recorded','Evidence on file','Gap found','Under review'];
 const UREC=[];let uflt=false;
 function addUser(r){const t=UT[r.type]||'org';const base=r.link&&byId[r.link]?byId[r.link]:byId['crc'];
- const n={id:'u-'+(UREC.length+1)+'-'+Math.random().toString(36).slice(2,6),l:r.name,t,c:['M'],g:r.grade||'S',ctl:'',fx:0,d:'Added by you in this browser session. Not verified by anyone. Not a determination.',di:'',s:r.source||'No source given',a:r.asat,hs:r.hs?[[r.hs,'user-supplied']]:[],mb:'',big:0,cards:[],xs:r.xs||0,cs:r.cs||0,wf:r.wf||'',utype:r.type};
+ const n={id:'u-'+(UREC.length+1)+'-'+Math.random().toString(36).slice(2,6),l:r.name,t,c:['M'],g:r.grade||'S',ctl:'',fx:0,d:'Added by you in this browser session. Not checked by anyone. Not a determination.',di:'',s:r.source||'No source given',a:r.asat,hs:r.hs?[[r.hs,'user-supplied']]:[],mb:'',big:0,cards:[],xs:r.xs||0,cs:r.cs||0,wf:r.wf||'',utype:r.type};
  const ang=Math.random()*6.283;n.x=base.x+Math.cos(ang)*70;n.y=base.y+Math.sin(ang)*70;n.vx=n.vy=0;n.ph=0;n.size=6.5;n.pin=false;n.shared=false;
  const d=pd(n.a);n.gx=n.x;n.gy=n.y;n.tx=(d?TT(d):UNDATED)+(Math.random()-.5)*20;n.ty=LY(6)+(Math.random()-.5)*95;
  nodes.push(n);byId[n.id]=n;nb[n.id]=[];UREC.push(n);
@@ -467,7 +467,7 @@ window.ingestRecords=function(parsed,origin){
   const first=e.to.find(x=>!x.t||tgt(x.t));if(!first)return true;
   const base=first.t?tgt(first.t):null;
   const n=addUser(Object.assign({},e.r,{link:base?base.id:''}));
-  n.d='From '+origin+'. Supplied by your organisation; not verified by Element Ventures. Not a determination.';n.feed=origin;n.fid=e.id;n.mark=mark;
+  n.d='From '+origin+'. Supplied by your organisation; not checked by Element Ventures (Canada) Ltd. Not a determination.';n.feed=origin;n.fid=e.id;n.mark=mark;
   const L0=links.find(l=>l.a===n.id&&(!base||l.b===base.id));if(L0)L0.lab=first.rel;
   e.n=n;e.done=[first];placed.set(e.id,n);FEED.ids.set(e.id,n);out.ok++;prog=true;return false})}
  todo.forEach(e=>{const miss=e.to.filter(x=>x.t&&!G.has(x.t)&&!FEED.ids.has(x.t)&&!byId[x.t]);

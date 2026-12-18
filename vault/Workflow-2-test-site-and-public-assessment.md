@@ -16,7 +16,7 @@ Hub record: [[crc-ts|Test and ground]]
 
 - [[crc-ts|Test and ground]]: **Build**, Low value at risk. Etobicoke shop built (Jul 2026); London static test site in build.
 
-An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
+An Element Ventures (Canada) Ltd. reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
 
 ## Workforce roles and simulation fit
 

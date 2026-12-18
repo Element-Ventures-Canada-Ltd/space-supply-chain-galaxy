@@ -30,7 +30,7 @@ No supplier of alloys or powders is established for CRC in public sources. Trade
 - Reading: **Buy**
 - Value at risk: Medium
 - Basis: No alloy or powder supplier established in public sources. Exporter concentration is on the Global trade layer.
-- An Element Ventures reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
+- An Element Ventures (Canada) Ltd. reading (tier S, analyst judgment), as at 7 Dec 2026. A signal of value at risk, not a determination, a rating or advice. Open to correction.
 
 ## Links from this record
 

@@ -200,7 +200,7 @@
     {
       "organization_id": "GCC",
       "name": "Regional anchor site",
-      "role": "planning anchor in a regional site; operation not verified",
+      "role": "planning anchor in a regional site; operation not confirmed",
       "commitment": "planning_assumption",
       "source_id": "U01"
     },
@@ -2031,7 +2031,7 @@
       "function": "student/space practice benchmark",
       "portability_priority": "2",
       "benchmark_priority": "pending",
-      "limitation": "Candidate investigation only; no specific requirement or acceptance verified",
+      "limitation": "Candidate investigation only; no specific requirement or acceptance confirmed",
       "source_id": "U01",
       "recognition_status": "unconfirmed",
       "commitment": "none"

@@ -20,7 +20,7 @@ Risk to the argument: coverage outside Canada and the US is thin, and a seed map
 
 Three pillars, mutually exclusive, together covering what a reader needs to decide. Lead with the first; use the others to answer the next question.
 
-| Pillar | Question it answers | Proof point | Never say |
+| Pillar | Question it answers | Evidence point | Never say |
 |---|---|---|---|
 | **Evidence** | Can I trust a record? | Grade, as-at date and source on every object | "verified", "audited", "complete" |
 | **Control** | Who really owns this supplier? | Jurisdiction diamonds; foreign parents ringed | "risk score", "rating", "determination" |
@@ -42,7 +42,7 @@ Three pillars, mutually exclusive, together covering what a reader needs to deci
 4. **Prefer one verifiable number to an adjective.** Use counts the repository can reproduce (51 registry organisations, 16 product classes, 19 competency models).
 5. **Date everything.** Posts and pages carry an as-at date that matches the README.
 6. **Keep the closed/open line sharp.** Open: grammar, schema, validator, viewer, mapping data. Closed: evidence engine and criteria, decision platform, ratings, prices, client work. Never imply the closed layer is available here.
-7. **Correct in public.** Treat each correction as proof of the right-of-correction promise: acknowledge, fix, log in the repository history.
+7. **Correct in public.** Treat each correction as evidence of the right-of-correction promise: acknowledge, fix, log in the repository history.
 
 ## 5. SEO, bot and social operating procedure
 
@@ -65,7 +65,7 @@ Three pillars, mutually exclusive, together covering what a reader needs to deci
 
 | Step | Rule | Owner |
 |---|---|---|
-| 1. Draft | One claim per post, one source, one as-at date. Pyramid: finding first, proof second | Drafter |
+| 1. Draft | One claim per post, one source, one as-at date. Pyramid: finding first, evidence second | Drafter |
 | 2. Scrub | Run the public-safe check: no ratings, prices, client material, export-controlled data or non-public term. Candidate names carry "candidate stakeholder" | Drafter |
 | 3. Voice | Plain, active, quantified; no "leverage", "unlock", "robust"; no emoji | Drafter |
 | 4. Approve | Owner approves every post that names an organisation or states a number | Owner |
@@ -85,7 +85,7 @@ Three pillars, mutually exclusive, together covering what a reader needs to deci
 
 ## 6. Demo reel (v11)
 
-- **Role:** the v11 reel is the one-minute proof for Runners and Readers. It follows the guided walk: Canada, the five workflows (Sense, Make sense, Decide, Act, Learn), then the AutoSpace Pilot (modelled) and the reference launchers.
+- **Role:** the v11 reel is the one-minute walkthrough for Runners and Readers. It follows the guided walk: Canada, the five workflows (Sense, Make sense, Decide, Act, Learn), then the AutoSpace Pilot (modelled) and the reference launchers.
 - **Hosting:** the reel is hosted in this repository at `docs/media/v12-demo-reel.mp4` (7 MB, 4 min 37 s, 1280 by 720, no audio track). Do not link a private address from this repository.
 - **Cut rules:** show only public-source records; keep the "modelled, tier S" label on screen for the pilot; end on the "not a census" line and the repository address.
 - **Status:** file added 7 Dec 2026. It still shows the earlier pilot name and a named host company in some frames; re-record or caption before external promotion.
